@@ -1,0 +1,87 @@
+[2026-11-06 07:08:24,384] [INFO] engine_econometric: Initialized TrackAForecaster | Horizons: [1, 4, 13] | Refit Every: 4 weeks
+[2026-11-06 07:08:24,385] [INFO] engine_econometric: ======================================================================
+[2026-11-06 07:08:24,385] [INFO] engine_econometric: EXECUTING TRACK A ECONOMETRIC FORECAST ENGINES (M1, M2, M3, M4, M5, M6)
+[2026-11-06 07:08:24,385] [INFO] engine_econometric: ======================================================================
+[2026-11-06 07:08:24,536] [INFO] engine_econometric: Test evaluation period: 156 origins (2022-12-16 to 2025-12-05)
+[2026-11-06 07:08:24,537] [INFO] engine_econometric: Starting M1 walk-forward across 156 test origins...
+[2026-11-06 07:08:24,658] [INFO] engine_econometric:   [M1] Progress: 20/156 origins processed.
+[2026-11-06 07:08:24,757] [INFO] engine_econometric:   [M1] Progress: 40/156 origins processed.
+[2026-11-06 07:08:24,849] [INFO] engine_econometric:   [M1] Progress: 60/156 origins processed.
+[2026-11-06 07:08:24,956] [INFO] engine_econometric:   [M1] Progress: 80/156 origins processed.
+[2026-11-06 07:08:25,071] [INFO] engine_econometric:   [M1] Progress: 100/156 origins processed.
+[2026-11-06 07:08:25,214] [INFO] engine_econometric:   [M1] Progress: 120/156 origins processed.
+[2026-11-06 07:08:25,315] [INFO] engine_econometric:   [M1] Progress: 140/156 origins processed.
+[2026-11-06 07:08:25,385] [INFO] engine_econometric:   [M1] Progress: 156/156 origins processed.
+[2026-11-06 07:08:25,405] [INFO] engine_econometric: Master forecast file for M1 written successfully: results\forecasts\M1.parquet (906 rows)
+[2026-11-06 07:08:25,405] [INFO] engine_econometric: Model M1 completed in 0.9s (0.01 min).
+[2026-11-06 07:08:25,405] [INFO] engine_econometric: Starting M2 walk-forward across 156 test origins...
+[2026-11-06 07:10:12,094] [INFO] engine_econometric:   [M2] Progress: 20/156 origins processed.
+[2026-11-06 07:12:15,693] [INFO] engine_econometric:   [M2] Progress: 40/156 origins processed.
+[2026-11-06 07:14:22,003] [INFO] engine_econometric:   [M2] Progress: 60/156 origins processed.
+[2026-11-06 07:16:43,181] [INFO] engine_econometric:   [M2] Progress: 80/156 origins processed.
+[2026-11-06 07:18:09,064] [INFO] engine_econometric:   [M2] Progress: 100/156 origins processed.
+[2026-11-06 07:20:25,972] [INFO] engine_econometric:   [M2] Progress: 120/156 origins processed.
+[2026-11-06 07:22:46,435] [INFO] engine_econometric:   [M2] Progress: 140/156 origins processed.
+[2026-11-06 07:24:05,978] [INFO] engine_econometric:   [M2] Progress: 156/156 origins processed.
+[2026-11-06 07:24:06,011] [INFO] engine_econometric: Master forecast file for M2 written successfully: results\forecasts\M2.parquet (906 rows)
+[2026-11-06 07:24:06,273] [INFO] engine_econometric: Model M2 completed in 940.9s (15.68 min).
+[2026-11-06 07:24:06,274] [INFO] engine_econometric: Starting M3 walk-forward across 156 test origins...
+[2026-11-06 07:24:14,921] [INFO] engine_econometric:   [M3] Progress: 20/156 origins processed.
+[2026-11-06 07:24:22,977] [INFO] engine_econometric:   [M3] Progress: 40/156 origins processed.
+[2026-11-06 07:24:28,917] [INFO] engine_econometric:   [M3] Progress: 60/156 origins processed.
+[2026-11-06 07:24:36,964] [INFO] engine_econometric:   [M3] Progress: 80/156 origins processed.
+[2026-11-06 07:24:45,332] [INFO] engine_econometric:   [M3] Progress: 100/156 origins processed.
+[2026-11-06 07:24:52,426] [INFO] engine_econometric:   [M3] Progress: 120/156 origins processed.
+[2026-11-06 07:25:02,216] [INFO] engine_econometric:   [M3] Progress: 140/156 origins processed.
+[2026-11-06 07:25:10,369] [INFO] engine_econometric:   [M3] Progress: 156/156 origins processed.
+[2026-11-06 07:25:10,394] [INFO] engine_econometric: Master forecast file for M3 written successfully: results\forecasts\M3.parquet (906 rows)
+[2026-11-06 07:25:10,397] [INFO] engine_econometric: Model M3 completed in 64.1s (1.07 min).
+[2026-11-06 07:25:10,398] [INFO] engine_econometric: Starting M4 walk-forward across 156 test origins...
+[2026-11-06 07:25:13,700] [INFO] engine_econometric:   [M4] Progress: 20/156 origins processed.
+[2026-11-06 07:25:17,189] [INFO] engine_econometric:   [M4] Progress: 40/156 origins processed.
+[2026-11-06 07:25:20,180] [INFO] engine_econometric:   [M4] Progress: 60/156 origins processed.
+[2026-11-06 07:25:23,322] [INFO] engine_econometric:   [M4] Progress: 80/156 origins processed.
+[2026-11-06 07:25:26,604] [INFO] engine_econometric:   [M4] Progress: 100/156 origins processed.
+[2026-11-06 07:25:29,902] [INFO] engine_econometric:   [M4] Progress: 120/156 origins processed.
+[2026-11-06 07:25:33,652] [INFO] engine_econometric:   [M4] Progress: 140/156 origins processed.
+[2026-11-06 07:25:36,378] [INFO] engine_econometric:   [M4] Progress: 156/156 origins processed.
+[2026-11-06 07:25:36,399] [INFO] engine_econometric: Master forecast file for M4 written successfully: results\forecasts\M4.parquet (906 rows)
+[2026-11-06 07:25:36,400] [INFO] engine_econometric: Model M4 completed in 26.0s (0.43 min).
+[2026-11-06 07:25:36,400] [INFO] engine_econometric: Starting M5 walk-forward across 156 test origins...
+[2026-11-06 07:25:38,473] [INFO] engine_econometric:   [M5] Progress: 20/156 origins processed.
+[2026-11-06 07:25:40,173] [INFO] engine_econometric:   [M5] Progress: 40/156 origins processed.
+[2026-11-06 07:25:42,010] [INFO] engine_econometric:   [M5] Progress: 60/156 origins processed.
+[2026-11-06 07:25:43,789] [INFO] engine_econometric:   [M5] Progress: 80/156 origins processed.
+[2026-11-06 07:25:45,455] [INFO] engine_econometric:   [M5] Progress: 100/156 origins processed.
+[2026-11-06 07:25:47,287] [INFO] engine_econometric:   [M5] Progress: 120/156 origins processed.
+[2026-11-06 07:25:48,892] [INFO] engine_econometric:   [M5] Progress: 140/156 origins processed.
+[2026-11-06 07:25:50,107] [INFO] engine_econometric:   [M5] Progress: 156/156 origins processed.
+[2026-11-06 07:25:50,124] [INFO] engine_econometric: Master forecast file for M5 written successfully: results\forecasts\M5.parquet (906 rows)
+[2026-11-06 07:25:50,135] [INFO] engine_econometric: Model M5 completed in 13.7s (0.23 min).
+[2026-11-06 07:25:50,136] [INFO] engine_econometric: Starting M6 walk-forward across 156 test origins...
+[2026-11-06 07:25:52,995] [INFO] engine_econometric:   [M6] Progress: 20/156 origins processed.
+[2026-11-06 07:25:55,999] [INFO] engine_econometric:   [M6] Progress: 40/156 origins processed.
+[2026-11-06 07:25:58,798] [INFO] engine_econometric:   [M6] Progress: 60/156 origins processed.
+[2026-11-06 07:26:01,606] [INFO] engine_econometric:   [M6] Progress: 80/156 origins processed.
+[2026-11-06 07:26:04,399] [INFO] engine_econometric:   [M6] Progress: 100/156 origins processed.
+[2026-11-06 07:26:07,040] [INFO] engine_econometric:   [M6] Progress: 120/156 origins processed.
+[2026-11-06 07:26:09,468] [INFO] engine_econometric:   [M6] Progress: 140/156 origins processed.
+[2026-11-06 07:26:11,334] [INFO] engine_econometric:   [M6] Progress: 156/156 origins processed.
+[2026-11-06 07:26:11,353] [INFO] engine_econometric: Master forecast file for M6 written successfully: results\forecasts\M6.parquet (906 rows)
+[2026-11-06 07:26:11,353] [INFO] engine_econometric: Model M6 completed in 21.2s (0.35 min).
+[2026-11-06 07:26:11,354] [INFO] engine_econometric: ======================================================================
+[2026-11-06 07:26:11,354] [INFO] engine_econometric: ALL TRACK A MODELS (M1–M6) SUCCESSFULLY COMPLETED
+[2026-11-06 07:26:11,354] [INFO] engine_econometric: ======================================================================
+[2026-11-06 07:28:51,252] [INFO] engine_econometric: Initialized TrackAForecaster | Horizons: [1, 4, 13] | Refit Every: 4 weeks
+[2026-11-06 07:29:32,969] [INFO] engine_econometric: Initialized TrackAForecaster | Horizons: [1, 4, 13] | Refit Every: 4 weeks
+[2026-11-06 07:30:00,341] [INFO] engine_econometric: Initialized TrackAForecaster | Horizons: [1, 4, 13] | Refit Every: 4 weeks
+[2026-11-06 07:30:00,475] [INFO] engine_econometric: Starting M3 walk-forward across 156 test origins...
+[2026-11-06 07:30:08,087] [INFO] engine_econometric:   [M3] Progress: 20/156 origins processed.
+[2026-11-06 07:30:14,490] [INFO] engine_econometric:   [M3] Progress: 40/156 origins processed.
+[2026-11-06 07:30:20,266] [INFO] engine_econometric:   [M3] Progress: 60/156 origins processed.
+[2026-11-06 07:30:26,597] [INFO] engine_econometric:   [M3] Progress: 80/156 origins processed.
+[2026-11-06 07:30:34,986] [INFO] engine_econometric:   [M3] Progress: 100/156 origins processed.
+[2026-11-06 07:30:42,577] [INFO] engine_econometric:   [M3] Progress: 120/156 origins processed.
+[2026-11-06 07:30:53,090] [INFO] engine_econometric:   [M3] Progress: 140/156 origins processed.
+[2026-11-06 07:31:01,892] [INFO] engine_econometric:   [M3] Progress: 156/156 origins processed.
+[2026-11-06 07:31:01,912] [INFO] engine_econometric: Master forecast file for M3 written successfully: results\forecasts\M3.parquet (906 rows)

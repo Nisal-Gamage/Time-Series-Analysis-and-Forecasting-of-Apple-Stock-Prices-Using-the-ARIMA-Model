@@ -1,0 +1,16 @@
+{
+  "ticker": "AAPL",
+  "download_timestamp_utc": "2026-11-05T09:33:50.028075Z",
+  "start_date": "2000-01-03",
+  "end_date": "2025-12-12",
+  "row_count": 6527,
+  "columns": [
+    "Open",
+    "High",
+    "Low",
+    "Close",
+    "Volume"
+  ],
+  "sha256_checksum": "2dda11237ad9de3ce304ba2c7a0152fdee16245fbdeb8274b5a19133180985cb",
+  "source": "Yahoo Finance (auto_adjust=True)"
+}

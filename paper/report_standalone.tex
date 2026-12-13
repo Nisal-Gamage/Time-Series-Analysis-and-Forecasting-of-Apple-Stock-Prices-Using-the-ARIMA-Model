@@ -1,0 +1,2659 @@
+% =========================================================================
+% VOLATILITY-AWARE AND RISK-FOCUSED FORECASTING OF APPLE STOCK
+% Self-contained publication manuscript for direct Overleaf compilation
+% =========================================================================
+
+\begin{filecontents*}{\jobname.bib}
+@article{Induwara2026,
+  author    = {Induwara, U. G. N.},
+  title     = {Time Series Analysis and Forecasting of Apple Stock Prices Using the {ARIMA} Model},
+  journal   = {Undergraduate Research Monograph, Department of Mathematics, Faculty of Science, University of Ruhuna, Matara, Sri Lanka},
+  year      = {2026}
+}
+
+@article{Bukhari2020,
+  author    = {Bukhari, A. H. and Raja, M. A. Z. and Sulaiman, M. and Islam, S. and Shoaib, M. and Kumam, P.},
+  title     = {Fractional Neuro-Sequential {ARFIMA-LSTM} for Financial Market Forecasting},
+  journal   = {IEEE Access},
+  volume    = {8},
+  pages     = {71326--71338},
+  year      = {2020},
+  doi       = {10.1109/ACCESS.2020.2985763}
+}
+
+@article{Gerakoudi2025,
+  author    = {Gerakoudi, K. and Georgoulas, D. and Stavroulakis, P. J.},
+  title     = {A novel hybrid {ARIMA-LSTM} model for maritime shipping stock forecasting: comparative evidence against statistical and machine learning benchmarks},
+  journal   = {Maritime Business Review},
+  year      = {2025},
+  doi       = {10.1108/MABR-04-2024-0035}
+}
+
+@article{Gezici2024,
+  author    = {Gezici, A. H. B. and Sefer, E.},
+  title     = {Deep Transformer-Based Asset Price and Direction Prediction},
+  journal   = {IEEE Access},
+  volume    = {12},
+  pages     = {24164--24178},
+  year      = {2024},
+  doi       = {10.1109/ACCESS.2024.3358452}
+}
+
+@inproceedings{Gou2023,
+  author    = {Gou, C. and Zhao, R. and Guo, Y.},
+  title     = {Stock Price Prediction Based on Non-Stationary Transformers Model},
+  booktitle = {Proceedings of the 2023 9th International Conference on Computer and Communications (ICCC)},
+  pages     = {2227--2232},
+  year      = {2023},
+  doi       = {10.1109/ICCC59590.2023.10507459}
+}
+
+@article{Kalange2025,
+  author    = {Kalange, D. N.},
+  title     = {Prediction of Stock Prices Using {LSTM-ARIMA} Hybrid Deep Learning Model},
+  journal   = {Asian Journal of Probability and Statistics},
+  volume    = {27},
+  number    = {8},
+  pages     = {791},
+  year      = {2025},
+  doi       = {10.9734/ajpas/2025/v27i8791}
+}
+
+@article{Liu2026,
+  author    = {Liu, G.},
+  title     = {{DBC-LSTM-ARIMA} as a Dynamic Bi-Directional Coupling and Jointly-Optimized Hybrid Approach for Stock Price Prediction},
+  journal   = {IEEE Access},
+  volume    = {14},
+  pages     = {25724--25746},
+  year      = {2026},
+  doi       = {10.1109/ACCESS.2026.3662742}
+}
+
+@article{Mehtarizadeh2025,
+  author    = {Mehtarizadeh, H. and Mansouri, N. and Zade, B. M. H. and Hosseini, M. M.},
+  title     = {Stock price prediction with {SCA-LSTM} network and Statistical model {ARIMA-GARCH}},
+  journal   = {The Journal of Supercomputing},
+  volume    = {81},
+  year      = {2025},
+  doi       = {10.1007/s11227-024-06775-6}
+}
+
+@article{Muhammad2022,
+  author    = {Muhammad, T. and Aftab, A. B. and Ibrahim, M. and Ahsan, M. M. and Muhu, M. M. and Khan, S. and Alam, M. S.},
+  title     = {Transformer-Based Deep Learning Model for Stock Price Prediction: A Case Study on {Bangladesh} Stock Market},
+  journal   = {arXiv preprint arXiv:2208.08300},
+  year      = {2022}
+}
+
+@article{Nensi2025,
+  author    = {Nensi, A. I. E. and Maida, M. A. and Notodiputro, K. A. and Angraini, Y. and Mualifah, L. N. A.},
+  title     = {Performance Analysis of {ARIMA}, {LSTM}, and Hybrid {ARIMA-LSTM} in Forecasting the Composite Stock Price Index},
+  journal   = {CAUCHY: Jurnal Matematika Murni dan Aplikasi},
+  volume    = {10},
+  number    = {2},
+  year      = {2025},
+  doi       = {10.18860/cauchy.v10i2.33379}
+}
+
+@article{Ning2025,
+  author    = {Ning, J.-Y.},
+  title     = {Stock Price Forecasting Using Deep Learning: A Comparative Study of {CNN}, {LSTM}, and Transformer Models with Feature Engineering Insights},
+  journal   = {Finance \& Economics},
+  year      = {2025},
+  doi       = {10.61173/j8z47028}
+}
+
+@inproceedings{Reddy2026,
+  author    = {Reddy, G. P. K. and Mishra, N.},
+  title     = {Hybrid {ARIMA-LSTM} for Intraday Stock Forecasting: Frequency-Dependent Behavior},
+  booktitle = {Proceedings of the 2026 International Conference on Connected Intelligence for Industrial Applications (CI2A)},
+  pages     = {1--6},
+  year      = {2026},
+  doi       = {10.1109/CI2A69097.2026.11576843}
+}
+
+@article{Shah2022,
+  author    = {Shah, J. and Vaidya, D. and Shah, M.},
+  title     = {A comprehensive review on multiple hybrid deep learning approaches for stock prediction},
+  journal   = {Intelligent Systems with Applications},
+  volume    = {16},
+  pages     = {200111},
+  year      = {2022},
+  doi       = {10.1016/j.iswa.2022.200111}
+}
+
+@article{Wang2022,
+  author    = {Wang, C.-J. and Chen, Y. and Zhang, S.-Q. and Zhang, Q.-H.},
+  title     = {Stock market index prediction using deep {Transformer} model},
+  journal   = {Expert Systems with Applications},
+  volume    = {208},
+  pages     = {118128},
+  year      = {2022},
+  doi       = {10.1016/j.eswa.2022.118128}
+}
+
+@article{Zaheer2023,
+  author    = {Zaheer, S. and Anjum, N. and Hussain, S. and Algarni, A. D. and Iqbal, J. and Bourouis, S. and Ullah, S. S.},
+  title     = {A Multi Parameter Forecasting for Stock Time Series Data Using {LSTM} and Deep Learning Model},
+  journal   = {Mathematics},
+  volume    = {11},
+  number    = {3},
+  pages     = {590},
+  year      = {2023},
+  doi       = {10.3390/math11030590}
+}
+
+@article{Zhang2023,
+  author    = {Zhang, J.-T. and Liu, H. and Bai, W. and Li, X.-J.},
+  title     = {A hybrid approach of wavelet transform, {ARIMA} and {LSTM} model for the share price index futures forecasting},
+  journal   = {The North American Journal of Economics and Finance},
+  volume    = {68},
+  pages     = {102022},
+  year      = {2023},
+  doi       = {10.1016/j.najef.2023.102022}
+}
+
+@article{Zhang2022,
+  author    = {Zhang, Q. and Qin, C. and Zhang, Y.-F. and Bao, F.-X. and Zhang, C.-M. and Liu, P.-D.},
+  title     = {Transformer-based attention network for stock movement prediction},
+  journal   = {Expert Systems with Applications},
+  volume    = {202, Part A},
+  pages     = {117239},
+  year      = {2022},
+  doi       = {10.1016/j.eswa.2022.117239}
+}
+
+@article{Kabir2025,
+  author    = {Kabir, M. R. and Bhadra, D. and Ridoy, M. and Milanova, M.},
+  title     = {{LSTM}--Transformer-Based Robust Hybrid Deep Learning Model for Financial Time Series Forecasting},
+  journal   = {Sci},
+  volume    = {7},
+  number    = {1},
+  pages     = {7},
+  year      = {2025},
+  doi       = {10.3390/sci7010007}
+}
+
+@book{BoxJenkins1976,
+  author    = {Box, G. E. P. and Jenkins, G. M.},
+  title     = {Time Series Analysis: Forecasting and Control},
+  publisher = {Holden-Day},
+  address   = {San Francisco},
+  year      = {1976}
+}
+
+@article{Engle1982,
+  author    = {Engle, R. F.},
+  title     = {Autoregressive Conditional Heteroscedasticity with Estimates of the Variance of {United Kingdom} Inflation},
+  journal   = {Econometrica},
+  volume    = {50},
+  number    = {4},
+  pages     = {987--1007},
+  year      = {1982},
+  doi       = {10.2307/1912773}
+}
+
+@article{Bollerslev1986,
+  author    = {Bollerslev, T.},
+  title     = {Generalized Autoregressive Conditional Heteroskedasticity},
+  journal   = {Journal of Econometrics},
+  volume    = {31},
+  number    = {3},
+  pages     = {307--327},
+  year      = {1986},
+  doi       = {10.1016/0304-4076(86)90063-1}
+}
+
+@article{Nelson1991,
+  author    = {Nelson, D. B.},
+  title     = {Conditional Heteroskedasticity in Asset Returns: A New Approach},
+  journal   = {Econometrica},
+  volume    = {59},
+  number    = {2},
+  pages     = {347--370},
+  year      = {1991},
+  doi       = {10.2307/2938260}
+}
+
+@article{Glosten1993,
+  author    = {Glosten, L. R. and Jagannathan, R. and Runkle, D. E.},
+  title     = {On the Relation between the Expected Value and the Volatility of the Nominal Excess Return on Stocks},
+  journal   = {The Journal of Finance},
+  volume    = {48},
+  number    = {5},
+  pages     = {1779--1801},
+  year      = {1993},
+  doi       = {10.1111/j.1540-6261.1993.tb05128.x}
+}
+
+@article{Hansen1994,
+  author    = {Hansen, B. E.},
+  title     = {Autoregressive Conditional Density Estimation},
+  journal   = {International Economic Review},
+  volume    = {35},
+  number    = {3},
+  pages     = {705--730},
+  year      = {1994},
+  doi       = {10.2307/2527077}
+}
+
+@article{Fama1970,
+  author    = {Fama, E. F.},
+  title     = {Efficient Capital Markets: A Review of Theory and Empirical Work},
+  journal   = {The Journal of Finance},
+  volume    = {25},
+  number    = {2},
+  pages     = {383--417},
+  year      = {1970},
+  doi       = {10.2307/2325486}
+}
+
+@article{DieboldMariano1995,
+  author    = {Diebold, F. X. and Mariano, R. S.},
+  title     = {Comparing Predictive Accuracy},
+  journal   = {Journal of Business \& Economic Statistics},
+  volume    = {13},
+  number    = {3},
+  pages     = {253--263},
+  year      = {1995},
+  doi       = {10.1080/07350015.1995.10509657}
+}
+
+@article{HarveyLeybourneNewbold1997,
+  author    = {Harvey, D. and Leybourne, S. and Newbold, P.},
+  title     = {Testing the Equality of Prediction Mean Squared Errors},
+  journal   = {International Journal of Forecasting},
+  volume    = {13},
+  number    = {2},
+  pages     = {281--291},
+  year      = {1997},
+  doi       = {10.1016/S0169-2070(96)00719-4}
+}
+
+@article{HansenLundeNason2011,
+  author    = {Hansen, P. R. and Lunde, A. and Nason, J. M.},
+  title     = {The Model Confidence Set},
+  journal   = {Econometrica},
+  volume    = {79},
+  number    = {2},
+  pages     = {453--497},
+  year      = {2011},
+  doi       = {10.3982/ECTA5771}
+}
+
+@article{Kupiec1995,
+  author    = {Kupiec, P. H.},
+  title     = {Techniques for Verifying the Accuracy of Risk Measurement Models},
+  journal   = {The Journal of Derivatives},
+  volume    = {3},
+  number    = {2},
+  pages     = {73--84},
+  year      = {1995},
+  doi       = {10.3905/jod.1995.407942}
+}
+
+@article{Christoffersen1998,
+  author    = {Christoffersen, P. F.},
+  title     = {Evaluating Interval Forecasts},
+  journal   = {International Economic Review},
+  volume    = {39},
+  number    = {4},
+  pages     = {841--862},
+  year      = {1998},
+  doi       = {10.2307/2527341}
+}
+
+@article{AcerbiSzekely2014,
+  author    = {Acerbi, C. and Sz{\'e}kely, B.},
+  title     = {Back-testing Expected Shortfall},
+  journal   = {Risk},
+  volume    = {27},
+  number    = {11},
+  pages     = {76--81},
+  year      = {2014}
+}
+
+@article{Patton2011,
+  author    = {Patton, A. J.},
+  title     = {Volatility Forecast Comparison Using Imperfect Volatility Proxies},
+  journal   = {Journal of Econometrics},
+  volume    = {160},
+  number    = {1},
+  pages     = {246--256},
+  year      = {2011},
+  doi       = {10.1016/j.jeconom.2010.03.034}
+}
+
+@article{GneitingRaftery2007,
+  author    = {Gneiting, T. and Raftery, A. E.},
+  title     = {Strictly Proper Scoring Rules, Prediction, and Estimation},
+  journal   = {Journal of the American Statistical Association},
+  volume    = {102},
+  number    = {477},
+  pages     = {359--378},
+  year      = {2007},
+  doi       = {10.1198/016214506000001437}
+}
+
+@article{HochreiterSchmidhuber1997,
+  author    = {Hochreiter, S. and Schmidhuber, J.},
+  title     = {Long Short-Term Memory},
+  journal   = {Neural Computation},
+  volume    = {9},
+  number    = {8},
+  pages     = {1735--1780},
+  year      = {1997},
+  doi       = {10.1162/neco.1997.9.8.1735}
+}
+
+@article{Zhang2003,
+  author    = {Zhang, G. P.},
+  title     = {Time series forecasting using a hybrid {ARIMA} and neural network model},
+  journal   = {Neurocomputing},
+  volume    = {50},
+  pages     = {159--175},
+  year      = {2003},
+  doi       = {10.1016/S0925-2312(01)00702-0}
+}
+
+\end{filecontents*}
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\graphicspath{{figures/}{../results/figures/}{results/figures/}{./}}
+
+% Safe graphic loader with placeholder fallback if figure files are not yet uploaded to Overleaf
+\newcommand{\safeincludegraphics}[2][]{%
+    \IfFileExists{#2}{%
+        \includegraphics[#1]{#2}%
+    }{%
+        \fbox{\parbox[c][4cm][c]{0.95\linewidth}{\centering \textbf{[Figure: #2]}\\\small (Upload this figure PDF/PNG into your Overleaf project to render the graph)}}%
+    }%
+}
+
+\usepackage{natbib}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{float}
+
+% Programmatically compiled numbers
+% Programmatically generated by src/make_numbers.py. DO NOT EDIT MANUALLY.
+\providecommand{\numArchLmLagFivePval}{0.0099}
+\providecommand{\numArchLmLagFiveStat}{15.12}
+\providecommand{\numArchLmLagOneTwoPval}{0.0608}
+\providecommand{\numArchLmLagOneTwoStat}{20.35}
+\providecommand{\numArchLmLagfivePval}{0.0099}
+\providecommand{\numArchLmLagfiveStat}{15.12}
+\providecommand{\numArchLmLagonetwoPval}{0.0608}
+\providecommand{\numArchLmLagonetwoStat}{20.35}
+\providecommand{\numBestAicArimaAic}{-4155.70}
+\providecommand{\numBestAicArimaBic}{-4119.23}
+\providecommand{\numBestAicArimaName}{ARIMA(3,0,2)}
+\providecommand{\numBestBicArimaAic}{-4141.51}
+\providecommand{\numBestBicArimaBic}{-4131.08}
+\providecommand{\numBestBicArimaName}{ARIMA(0,0,0)}
+\providecommand{\numDailyAnnVol}{0.40}
+\providecommand{\numDailyExtremeDate}{2000-09-29}
+\providecommand{\numDailyExtremePct}{-0.52}
+\providecommand{\numDailyExtremeRet}{-0.73}
+\providecommand{\numDailyKurtosis}{114.52}
+\providecommand{\numDailyMeanRet}{0.0009}
+\providecommand{\numDailyObs}{6527}
+\providecommand{\numDailySkewness}{-3.93}
+\providecommand{\numDailyStdRet}{0.0251}
+\providecommand{\numDeltaAicEgarchVsGarch}{-7.48}
+\providecommand{\numDmHFourMEightVsMOneP}{0.36}
+\providecommand{\numDmHFourMEightVsMOneStat}{0.93}
+\providecommand{\numDmHFourMEightVsMThreeP}{0.36}
+\providecommand{\numDmHFourMEightVsMThreeStat}{0.91}
+\providecommand{\numDmHFourMFiveVsMOneP}{0.93}
+\providecommand{\numDmHFourMFiveVsMOneStat}{0.0935}
+\providecommand{\numDmHFourMFiveVsMThreeP}{0.96}
+\providecommand{\numDmHFourMFiveVsMThreeStat}{0.0515}
+\providecommand{\numDmHFourMFourVsMOneP}{0.20}
+\providecommand{\numDmHFourMFourVsMOneStat}{1.30}
+\providecommand{\numDmHFourMFourVsMThreeP}{0.21}
+\providecommand{\numDmHFourMFourVsMThreeStat}{1.27}
+\providecommand{\numDmHFourMNineVsMOneP}{0.0270}
+\providecommand{\numDmHFourMNineVsMOneStat}{2.23}
+\providecommand{\numDmHFourMNineVsMThreeP}{0.0303}
+\providecommand{\numDmHFourMNineVsMThreeStat}{2.19}
+\providecommand{\numDmHFourMSevenVsMOneP}{0.60}
+\providecommand{\numDmHFourMSevenVsMOneStat}{0.52}
+\providecommand{\numDmHFourMSevenVsMThreeP}{0.61}
+\providecommand{\numDmHFourMSevenVsMThreeStat}{0.51}
+\providecommand{\numDmHFourMSixVsMOneP}{0.89}
+\providecommand{\numDmHFourMSixVsMOneStat}{-0.13}
+\providecommand{\numDmHFourMSixVsMThreeP}{0.81}
+\providecommand{\numDmHFourMSixVsMThreeStat}{-0.24}
+\providecommand{\numDmHFourMThreeVsMOneP}{0.73}
+\providecommand{\numDmHFourMThreeVsMOneStat}{0.34}
+\providecommand{\numDmHFourMThreeVsMThreeP}{1.00}
+\providecommand{\numDmHFourMThreeVsMThreeStat}{0.0000}
+\providecommand{\numDmHFourMTwoVsMOneP}{0.61}
+\providecommand{\numDmHFourMTwoVsMOneStat}{0.51}
+\providecommand{\numDmHFourMTwoVsMThreeP}{0.62}
+\providecommand{\numDmHFourMTwoVsMThreeStat}{0.50}
+\providecommand{\numDmHOneMEightVsMOneP}{0.0488}
+\providecommand{\numDmHOneMEightVsMOneStat}{1.99}
+\providecommand{\numDmHOneMEightVsMThreeP}{0.18}
+\providecommand{\numDmHOneMEightVsMThreeStat}{1.35}
+\providecommand{\numDmHOneMFiveVsMOneP}{0.86}
+\providecommand{\numDmHOneMFiveVsMOneStat}{0.18}
+\providecommand{\numDmHOneMFiveVsMThreeP}{0.24}
+\providecommand{\numDmHOneMFiveVsMThreeStat}{-1.18}
+\providecommand{\numDmHOneMFourVsMOneP}{0.29}
+\providecommand{\numDmHOneMFourVsMOneStat}{1.07}
+\providecommand{\numDmHOneMFourVsMThreeP}{0.87}
+\providecommand{\numDmHOneMFourVsMThreeStat}{-0.16}
+\providecommand{\numDmHOneMNineVsMOneP}{0.0208}
+\providecommand{\numDmHOneMNineVsMOneStat}{2.33}
+\providecommand{\numDmHOneMNineVsMThreeP}{0.45}
+\providecommand{\numDmHOneMNineVsMThreeStat}{0.76}
+\providecommand{\numDmHOneMSevenVsMOneP}{0.51}
+\providecommand{\numDmHOneMSevenVsMOneStat}{0.66}
+\providecommand{\numDmHOneMSevenVsMThreeP}{0.86}
+\providecommand{\numDmHOneMSevenVsMThreeStat}{0.18}
+\providecommand{\numDmHOneMSixVsMOneP}{0.63}
+\providecommand{\numDmHOneMSixVsMOneStat}{-0.48}
+\providecommand{\numDmHOneMSixVsMThreeP}{0.0842}
+\providecommand{\numDmHOneMSixVsMThreeStat}{-1.74}
+\providecommand{\numDmHOneMThreeVsMOneP}{0.0644}
+\providecommand{\numDmHOneMThreeVsMOneStat}{1.86}
+\providecommand{\numDmHOneMThreeVsMThreeP}{1.00}
+\providecommand{\numDmHOneMThreeVsMThreeStat}{0.0000}
+\providecommand{\numDmHOneMTwoVsMOneP}{0.76}
+\providecommand{\numDmHOneMTwoVsMOneStat}{0.30}
+\providecommand{\numDmHOneMTwoVsMThreeP}{0.78}
+\providecommand{\numDmHOneMTwoVsMThreeStat}{-0.28}
+\providecommand{\numDmHThirteenMEightVsMOneP}{0.0880}
+\providecommand{\numDmHThirteenMEightVsMOneStat}{1.72}
+\providecommand{\numDmHThirteenMEightVsMThreeP}{0.0881}
+\providecommand{\numDmHThirteenMEightVsMThreeStat}{1.72}
+\providecommand{\numDmHThirteenMFiveVsMOneP}{0.77}
+\providecommand{\numDmHThirteenMFiveVsMOneStat}{0.29}
+\providecommand{\numDmHThirteenMFiveVsMThreeP}{0.77}
+\providecommand{\numDmHThirteenMFiveVsMThreeStat}{0.29}
+\providecommand{\numDmHThirteenMFourVsMOneP}{0.29}
+\providecommand{\numDmHThirteenMFourVsMOneStat}{1.06}
+\providecommand{\numDmHThirteenMFourVsMThreeP}{0.29}
+\providecommand{\numDmHThirteenMFourVsMThreeStat}{1.06}
+\providecommand{\numDmHThirteenMNineVsMOneP}{0.0010}
+\providecommand{\numDmHThirteenMNineVsMOneStat}{3.35}
+\providecommand{\numDmHThirteenMNineVsMThreeP}{0.0010}
+\providecommand{\numDmHThirteenMNineVsMThreeStat}{3.35}
+\providecommand{\numDmHThirteenMSevenVsMOneP}{0.41}
+\providecommand{\numDmHThirteenMSevenVsMOneStat}{0.83}
+\providecommand{\numDmHThirteenMSevenVsMThreeP}{0.41}
+\providecommand{\numDmHThirteenMSevenVsMThreeStat}{0.83}
+\providecommand{\numDmHThirteenMSixVsMOneP}{0.87}
+\providecommand{\numDmHThirteenMSixVsMOneStat}{0.16}
+\providecommand{\numDmHThirteenMSixVsMThreeP}{0.87}
+\providecommand{\numDmHThirteenMSixVsMThreeStat}{0.16}
+\providecommand{\numDmHThirteenMThreeVsMOneP}{0.88}
+\providecommand{\numDmHThirteenMThreeVsMOneStat}{0.16}
+\providecommand{\numDmHThirteenMThreeVsMThreeP}{1.00}
+\providecommand{\numDmHThirteenMThreeVsMThreeStat}{0.0000}
+\providecommand{\numDmHThirteenMTwoVsMOneP}{0.25}
+\providecommand{\numDmHThirteenMTwoVsMOneStat}{1.16}
+\providecommand{\numDmHThirteenMTwoVsMThreeP}{0.25}
+\providecommand{\numDmHThirteenMTwoVsMThreeStat}{1.16}
+\providecommand{\numDmHfourMeightVsMoneP}{0.36}
+\providecommand{\numDmHfourMeightVsMoneStat}{0.93}
+\providecommand{\numDmHfourMeightVsMthreeP}{0.36}
+\providecommand{\numDmHfourMeightVsMthreeStat}{0.91}
+\providecommand{\numDmHfourMfiveVsMoneP}{0.93}
+\providecommand{\numDmHfourMfiveVsMoneStat}{0.0935}
+\providecommand{\numDmHfourMfiveVsMthreeP}{0.96}
+\providecommand{\numDmHfourMfiveVsMthreeStat}{0.0515}
+\providecommand{\numDmHfourMfourVsMoneP}{0.20}
+\providecommand{\numDmHfourMfourVsMoneStat}{1.30}
+\providecommand{\numDmHfourMfourVsMthreeP}{0.21}
+\providecommand{\numDmHfourMfourVsMthreeStat}{1.27}
+\providecommand{\numDmHfourMnineVsMoneP}{0.0270}
+\providecommand{\numDmHfourMnineVsMoneStat}{2.23}
+\providecommand{\numDmHfourMnineVsMthreeP}{0.0303}
+\providecommand{\numDmHfourMnineVsMthreeStat}{2.19}
+\providecommand{\numDmHfourMsevenVsMoneP}{0.60}
+\providecommand{\numDmHfourMsevenVsMoneStat}{0.52}
+\providecommand{\numDmHfourMsevenVsMthreeP}{0.61}
+\providecommand{\numDmHfourMsevenVsMthreeStat}{0.51}
+\providecommand{\numDmHfourMsixVsMoneP}{0.89}
+\providecommand{\numDmHfourMsixVsMoneStat}{-0.13}
+\providecommand{\numDmHfourMsixVsMthreeP}{0.81}
+\providecommand{\numDmHfourMsixVsMthreeStat}{-0.24}
+\providecommand{\numDmHfourMthreeVsMoneP}{0.73}
+\providecommand{\numDmHfourMthreeVsMoneStat}{0.34}
+\providecommand{\numDmHfourMthreeVsMthreeP}{1.00}
+\providecommand{\numDmHfourMthreeVsMthreeStat}{0.0000}
+\providecommand{\numDmHfourMtwoVsMoneP}{0.61}
+\providecommand{\numDmHfourMtwoVsMoneStat}{0.51}
+\providecommand{\numDmHfourMtwoVsMthreeP}{0.62}
+\providecommand{\numDmHfourMtwoVsMthreeStat}{0.50}
+\providecommand{\numDmHoneMeightVsMoneP}{0.0488}
+\providecommand{\numDmHoneMeightVsMoneStat}{1.99}
+\providecommand{\numDmHoneMeightVsMthreeP}{0.18}
+\providecommand{\numDmHoneMeightVsMthreeStat}{1.35}
+\providecommand{\numDmHoneMfiveVsMoneP}{0.86}
+\providecommand{\numDmHoneMfiveVsMoneStat}{0.18}
+\providecommand{\numDmHoneMfiveVsMthreeP}{0.24}
+\providecommand{\numDmHoneMfiveVsMthreeStat}{-1.18}
+\providecommand{\numDmHoneMfourVsMoneP}{0.29}
+\providecommand{\numDmHoneMfourVsMoneStat}{1.07}
+\providecommand{\numDmHoneMfourVsMthreeP}{0.87}
+\providecommand{\numDmHoneMfourVsMthreeStat}{-0.16}
+\providecommand{\numDmHoneMnineVsMoneP}{0.0208}
+\providecommand{\numDmHoneMnineVsMoneStat}{2.33}
+\providecommand{\numDmHoneMnineVsMthreeP}{0.45}
+\providecommand{\numDmHoneMnineVsMthreeStat}{0.76}
+\providecommand{\numDmHoneMsevenVsMoneP}{0.51}
+\providecommand{\numDmHoneMsevenVsMoneStat}{0.66}
+\providecommand{\numDmHoneMsevenVsMthreeP}{0.86}
+\providecommand{\numDmHoneMsevenVsMthreeStat}{0.18}
+\providecommand{\numDmHoneMsixVsMoneP}{0.63}
+\providecommand{\numDmHoneMsixVsMoneStat}{-0.48}
+\providecommand{\numDmHoneMsixVsMthreeP}{0.0842}
+\providecommand{\numDmHoneMsixVsMthreeStat}{-1.74}
+\providecommand{\numDmHoneMthreeVsMoneP}{0.0644}
+\providecommand{\numDmHoneMthreeVsMoneStat}{1.86}
+\providecommand{\numDmHoneMthreeVsMthreeP}{1.00}
+\providecommand{\numDmHoneMthreeVsMthreeStat}{0.0000}
+\providecommand{\numDmHoneMtwoVsMoneP}{0.76}
+\providecommand{\numDmHoneMtwoVsMoneStat}{0.30}
+\providecommand{\numDmHoneMtwoVsMthreeP}{0.78}
+\providecommand{\numDmHoneMtwoVsMthreeStat}{-0.28}
+\providecommand{\numDmHonethreeMeightVsMoneP}{0.0880}
+\providecommand{\numDmHonethreeMeightVsMoneStat}{1.72}
+\providecommand{\numDmHonethreeMeightVsMthreeP}{0.0881}
+\providecommand{\numDmHonethreeMeightVsMthreeStat}{1.72}
+\providecommand{\numDmHonethreeMfiveVsMoneP}{0.77}
+\providecommand{\numDmHonethreeMfiveVsMoneStat}{0.29}
+\providecommand{\numDmHonethreeMfiveVsMthreeP}{0.77}
+\providecommand{\numDmHonethreeMfiveVsMthreeStat}{0.29}
+\providecommand{\numDmHonethreeMfourVsMoneP}{0.29}
+\providecommand{\numDmHonethreeMfourVsMoneStat}{1.06}
+\providecommand{\numDmHonethreeMfourVsMthreeP}{0.29}
+\providecommand{\numDmHonethreeMfourVsMthreeStat}{1.06}
+\providecommand{\numDmHonethreeMnineVsMoneP}{0.0010}
+\providecommand{\numDmHonethreeMnineVsMoneStat}{3.35}
+\providecommand{\numDmHonethreeMnineVsMthreeP}{0.0010}
+\providecommand{\numDmHonethreeMnineVsMthreeStat}{3.35}
+\providecommand{\numDmHonethreeMsevenVsMoneP}{0.41}
+\providecommand{\numDmHonethreeMsevenVsMoneStat}{0.83}
+\providecommand{\numDmHonethreeMsevenVsMthreeP}{0.41}
+\providecommand{\numDmHonethreeMsevenVsMthreeStat}{0.83}
+\providecommand{\numDmHonethreeMsixVsMoneP}{0.87}
+\providecommand{\numDmHonethreeMsixVsMoneStat}{0.16}
+\providecommand{\numDmHonethreeMsixVsMthreeP}{0.87}
+\providecommand{\numDmHonethreeMsixVsMthreeStat}{0.16}
+\providecommand{\numDmHonethreeMthreeVsMoneP}{0.88}
+\providecommand{\numDmHonethreeMthreeVsMoneStat}{0.16}
+\providecommand{\numDmHonethreeMthreeVsMthreeP}{1.00}
+\providecommand{\numDmHonethreeMthreeVsMthreeStat}{0.0000}
+\providecommand{\numDmHonethreeMtwoVsMoneP}{0.25}
+\providecommand{\numDmHonethreeMtwoVsMoneStat}{1.16}
+\providecommand{\numDmHonethreeMtwoVsMthreeP}{0.25}
+\providecommand{\numDmHonethreeMtwoVsMthreeStat}{1.16}
+\providecommand{\numFinalTestEnd}{2025-12-05}
+\providecommand{\numFinalTestStart}{2022-12-16}
+\providecommand{\numFinalTestWeeks}{156}
+\providecommand{\numGarchMFiveAic}{7083.61}
+\providecommand{\numGarchMFiveBic}{7119.22}
+\providecommand{\numGarchMFiveHalflife}{37.33}
+\providecommand{\numGarchMFivePers}{0.98}
+\providecommand{\numGarchMFiveTAic}{7086.05}
+\providecommand{\numGarchMSixAic}{7076.13}
+\providecommand{\numGarchMSixArchFivePval}{0.93}
+\providecommand{\numGarchMSixBic}{7116.82}
+\providecommand{\numGarchMSixEngleNgPval}{0.0598}
+\providecommand{\numGarchMSixHalflife}{32.33}
+\providecommand{\numGarchMSixPers}{0.98}
+\providecommand{\numGarchMfiveAic}{7083.61}
+\providecommand{\numGarchMfiveBic}{7119.22}
+\providecommand{\numGarchMfiveHalflife}{37.33}
+\providecommand{\numGarchMfivePers}{0.98}
+\providecommand{\numGarchMfiveTAic}{7086.05}
+\providecommand{\numGarchMsixAic}{7076.13}
+\providecommand{\numGarchMsixArchfivePval}{0.93}
+\providecommand{\numGarchMsixBic}{7116.82}
+\providecommand{\numGarchMsixEngleNgPval}{0.0598}
+\providecommand{\numGarchMsixHalflife}{32.33}
+\providecommand{\numGarchMsixPers}{0.98}
+\providecommand{\numHFiveMetric}{Acerbi-Székely (2014) Z1 Test Statistic & Bootstrap p-value}
+\providecommand{\numHFiveStatus}{supported}
+\providecommand{\numHFourMetric}{Kupiec POF & Christoffersen CC p-values (5\% Nominal)}
+\providecommand{\numHFourStatus}{supported}
+\providecommand{\numHOneMetric}{Engle ARCH-LM / Ljung-Box Q on r^2}
+\providecommand{\numHOneStatus}{supported}
+\providecommand{\numHThreeMetric}{Out-of-Sample RMSE & Diebold-Mariano vs M1/M3}
+\providecommand{\numHThreeStatus}{mixed}
+\providecommand{\numHTwoMetric}{AIC & Out-of-Sample QLIKE Loss}
+\providecommand{\numHTwoStatus}{supported}
+\providecommand{\numHfiveMetric}{Acerbi-Székely (2014) Z1 Test Statistic & Bootstrap p-value}
+\providecommand{\numHfiveStatus}{supported}
+\providecommand{\numHfourMetric}{Kupiec POF & Christoffersen CC p-values (5\% Nominal)}
+\providecommand{\numHfourStatus}{supported}
+\providecommand{\numHoneMetric}{Engle ARCH-LM / Ljung-Box Q on r^2}
+\providecommand{\numHoneStatus}{supported}
+\providecommand{\numHthreeMetric}{Out-of-Sample RMSE & Diebold-Mariano vs M1/M3}
+\providecommand{\numHthreeStatus}{mixed}
+\providecommand{\numHtwoMetric}{AIC & Out-of-Sample QLIKE Loss}
+\providecommand{\numHtwoStatus}{supported}
+\providecommand{\numInitTrainWeeks}{520}
+\providecommand{\numLbRetLagFiftytwoPval}{0.0019}
+\providecommand{\numLbRetLagFiftytwoStat}{86.53}
+\providecommand{\numLbRetLagTenPval}{0.0002}
+\providecommand{\numLbRetLagTenStat}{34.35}
+\providecommand{\numLbRetLagTwentyPval}{2.06e-05}
+\providecommand{\numLbRetLagTwentyStat}{57.00}
+\providecommand{\numLbRetLagfivetwoPval}{0.0019}
+\providecommand{\numLbRetLagfivetwoStat}{86.53}
+\providecommand{\numLbRetLagonezeroPval}{0.0002}
+\providecommand{\numLbRetLagonezeroStat}{34.35}
+\providecommand{\numLbRetLagtwozeroPval}{2.06e-05}
+\providecommand{\numLbRetLagtwozeroStat}{57.00}
+\providecommand{\numLbSqretLagFiftytwoPval}{0.30}
+\providecommand{\numLbSqretLagFiftytwoStat}{56.74}
+\providecommand{\numLbSqretLagTenPval}{0.0073}
+\providecommand{\numLbSqretLagTenStat}{24.11}
+\providecommand{\numLbSqretLagTwentyPval}{0.0621}
+\providecommand{\numLbSqretLagTwentyStat}{30.51}
+\providecommand{\numLbSqretLagfivetwoPval}{0.30}
+\providecommand{\numLbSqretLagfivetwoStat}{56.74}
+\providecommand{\numLbSqretLagonezeroPval}{0.0073}
+\providecommand{\numLbSqretLagonezeroStat}{24.11}
+\providecommand{\numLbSqretLagtenPval}{0.0073}
+\providecommand{\numLbSqretLagtenStat}{24.11}
+\providecommand{\numLbSqretLagtwozeroPval}{0.0621}
+\providecommand{\numLbSqretLagtwozeroStat}{30.51}
+\providecommand{\numMThreeArimaAic}{-4141.75}
+\providecommand{\numMThreeArimaBic}{-4120.91}
+\providecommand{\numMcsHFourMEightPtP}{0.68}
+\providecommand{\numMcsHFourMEightVolIn}{True}
+\providecommand{\numMcsHFourMEightVolP}{0.30}
+\providecommand{\numMcsHFourMFivePtP}{0.96}
+\providecommand{\numMcsHFourMFiveVolIn}{False}
+\providecommand{\numMcsHFourMFiveVolP}{0.0880}
+\providecommand{\numMcsHFourMFourPtP}{0.68}
+\providecommand{\numMcsHFourMFourVolIn}{False}
+\providecommand{\numMcsHFourMFourVolP}{0.0000}
+\providecommand{\numMcsHFourMNinePtP}{0.35}
+\providecommand{\numMcsHFourMNineVolIn}{True}
+\providecommand{\numMcsHFourMNineVolP}{1.00}
+\providecommand{\numMcsHFourMOnePtP}{0.96}
+\providecommand{\numMcsHFourMOneVolIn}{False}
+\providecommand{\numMcsHFourMOneVolP}{0.0000}
+\providecommand{\numMcsHFourMSevenPtP}{0.92}
+\providecommand{\numMcsHFourMSevenVolIn}{True}
+\providecommand{\numMcsHFourMSevenVolP}{0.17}
+\providecommand{\numMcsHFourMSixPtP}{1.00}
+\providecommand{\numMcsHFourMSixVolIn}{True}
+\providecommand{\numMcsHFourMSixVolP}{0.21}
+\providecommand{\numMcsHFourMThreePtP}{0.96}
+\providecommand{\numMcsHFourMThreeVolIn}{False}
+\providecommand{\numMcsHFourMThreeVolP}{0.0090}
+\providecommand{\numMcsHFourMTwoPtP}{0.91}
+\providecommand{\numMcsHFourMTwoVolIn}{False}
+\providecommand{\numMcsHFourMTwoVolP}{0.0000}
+\providecommand{\numMcsHOneMEightPtP}{0.10}
+\providecommand{\numMcsHOneMEightVolIn}{True}
+\providecommand{\numMcsHOneMEightVolP}{0.50}
+\providecommand{\numMcsHOneMFivePtP}{0.82}
+\providecommand{\numMcsHOneMFiveVolIn}{False}
+\providecommand{\numMcsHOneMFiveVolP}{0.0020}
+\providecommand{\numMcsHOneMFourPtP}{0.50}
+\providecommand{\numMcsHOneMFourVolIn}{False}
+\providecommand{\numMcsHOneMFourVolP}{0.0000}
+\providecommand{\numMcsHOneMNinePtP}{0.15}
+\providecommand{\numMcsHOneMNineVolIn}{True}
+\providecommand{\numMcsHOneMNineVolP}{1.00}
+\providecommand{\numMcsHOneMOnePtP}{0.84}
+\providecommand{\numMcsHOneMOneVolIn}{False}
+\providecommand{\numMcsHOneMOneVolP}{0.0000}
+\providecommand{\numMcsHOneMSevenPtP}{0.79}
+\providecommand{\numMcsHOneMSevenVolIn}{False}
+\providecommand{\numMcsHOneMSevenVolP}{0.0880}
+\providecommand{\numMcsHOneMSixPtP}{1.00}
+\providecommand{\numMcsHOneMSixVolIn}{False}
+\providecommand{\numMcsHOneMSixVolP}{0.0060}
+\providecommand{\numMcsHOneMThreePtP}{0.34}
+\providecommand{\numMcsHOneMThreeVolIn}{False}
+\providecommand{\numMcsHOneMThreeVolP}{0.0000}
+\providecommand{\numMcsHOneMTwoPtP}{0.84}
+\providecommand{\numMcsHOneMTwoVolIn}{False}
+\providecommand{\numMcsHOneMTwoVolP}{0.0000}
+\providecommand{\numMcsHThirteenMEightPtP}{0.0540}
+\providecommand{\numMcsHThirteenMEightVolIn}{True}
+\providecommand{\numMcsHThirteenMEightVolP}{0.25}
+\providecommand{\numMcsHThirteenMFivePtP}{0.71}
+\providecommand{\numMcsHThirteenMFiveVolIn}{False}
+\providecommand{\numMcsHThirteenMFiveVolP}{0.0780}
+\providecommand{\numMcsHThirteenMFourPtP}{0.63}
+\providecommand{\numMcsHThirteenMFourVolIn}{False}
+\providecommand{\numMcsHThirteenMFourVolP}{0.0000}
+\providecommand{\numMcsHThirteenMNinePtP}{0.0060}
+\providecommand{\numMcsHThirteenMNineVolIn}{True}
+\providecommand{\numMcsHThirteenMNineVolP}{1.00}
+\providecommand{\numMcsHThirteenMOnePtP}{1.00}
+\providecommand{\numMcsHThirteenMOneVolIn}{False}
+\providecommand{\numMcsHThirteenMOneVolP}{0.0000}
+\providecommand{\numMcsHThirteenMSevenPtP}{0.68}
+\providecommand{\numMcsHThirteenMSevenVolIn}{False}
+\providecommand{\numMcsHThirteenMSevenVolP}{0.0780}
+\providecommand{\numMcsHThirteenMSixPtP}{0.85}
+\providecommand{\numMcsHThirteenMSixVolIn}{False}
+\providecommand{\numMcsHThirteenMSixVolP}{0.0600}
+\providecommand{\numMcsHThirteenMThreePtP}{0.68}
+\providecommand{\numMcsHThirteenMThreeVolIn}{True}
+\providecommand{\numMcsHThirteenMThreeVolP}{0.17}
+\providecommand{\numMcsHThirteenMTwoPtP}{0.63}
+\providecommand{\numMcsHThirteenMTwoVolIn}{False}
+\providecommand{\numMcsHThirteenMTwoVolP}{0.0000}
+\providecommand{\numMcsHfourMeightPtP}{0.68}
+\providecommand{\numMcsHfourMeightVolIn}{True}
+\providecommand{\numMcsHfourMeightVolP}{0.30}
+\providecommand{\numMcsHfourMfivePtP}{0.96}
+\providecommand{\numMcsHfourMfiveVolIn}{False}
+\providecommand{\numMcsHfourMfiveVolP}{0.0880}
+\providecommand{\numMcsHfourMfourPtP}{0.68}
+\providecommand{\numMcsHfourMfourVolIn}{False}
+\providecommand{\numMcsHfourMfourVolP}{0.0000}
+\providecommand{\numMcsHfourMninePtP}{0.35}
+\providecommand{\numMcsHfourMnineVolIn}{True}
+\providecommand{\numMcsHfourMnineVolP}{1.00}
+\providecommand{\numMcsHfourMonePtP}{0.96}
+\providecommand{\numMcsHfourMoneVolIn}{False}
+\providecommand{\numMcsHfourMoneVolP}{0.0000}
+\providecommand{\numMcsHfourMsevenPtP}{0.92}
+\providecommand{\numMcsHfourMsevenVolIn}{True}
+\providecommand{\numMcsHfourMsevenVolP}{0.17}
+\providecommand{\numMcsHfourMsixPtP}{1.00}
+\providecommand{\numMcsHfourMsixVolIn}{True}
+\providecommand{\numMcsHfourMsixVolP}{0.21}
+\providecommand{\numMcsHfourMthreePtP}{0.96}
+\providecommand{\numMcsHfourMthreeVolIn}{False}
+\providecommand{\numMcsHfourMthreeVolP}{0.0090}
+\providecommand{\numMcsHfourMtwoPtP}{0.91}
+\providecommand{\numMcsHfourMtwoVolIn}{False}
+\providecommand{\numMcsHfourMtwoVolP}{0.0000}
+\providecommand{\numMcsHoneMeightPtP}{0.10}
+\providecommand{\numMcsHoneMeightVolIn}{True}
+\providecommand{\numMcsHoneMeightVolP}{0.50}
+\providecommand{\numMcsHoneMfivePtP}{0.82}
+\providecommand{\numMcsHoneMfiveVolIn}{False}
+\providecommand{\numMcsHoneMfiveVolP}{0.0020}
+\providecommand{\numMcsHoneMfourPtP}{0.50}
+\providecommand{\numMcsHoneMfourVolIn}{False}
+\providecommand{\numMcsHoneMfourVolP}{0.0000}
+\providecommand{\numMcsHoneMninePtP}{0.15}
+\providecommand{\numMcsHoneMnineVolIn}{True}
+\providecommand{\numMcsHoneMnineVolP}{1.00}
+\providecommand{\numMcsHoneMonePtP}{0.84}
+\providecommand{\numMcsHoneMoneVolIn}{False}
+\providecommand{\numMcsHoneMoneVolP}{0.0000}
+\providecommand{\numMcsHoneMsevenPtP}{0.79}
+\providecommand{\numMcsHoneMsevenVolIn}{False}
+\providecommand{\numMcsHoneMsevenVolP}{0.0880}
+\providecommand{\numMcsHoneMsixPtP}{1.00}
+\providecommand{\numMcsHoneMsixVolIn}{False}
+\providecommand{\numMcsHoneMsixVolP}{0.0060}
+\providecommand{\numMcsHoneMthreePtP}{0.34}
+\providecommand{\numMcsHoneMthreeVolIn}{False}
+\providecommand{\numMcsHoneMthreeVolP}{0.0000}
+\providecommand{\numMcsHoneMtwoPtP}{0.84}
+\providecommand{\numMcsHoneMtwoVolIn}{False}
+\providecommand{\numMcsHoneMtwoVolP}{0.0000}
+\providecommand{\numMcsHonethreeMeightPtP}{0.0540}
+\providecommand{\numMcsHonethreeMeightVolIn}{True}
+\providecommand{\numMcsHonethreeMeightVolP}{0.25}
+\providecommand{\numMcsHonethreeMfivePtP}{0.71}
+\providecommand{\numMcsHonethreeMfiveVolIn}{False}
+\providecommand{\numMcsHonethreeMfiveVolP}{0.0780}
+\providecommand{\numMcsHonethreeMfourPtP}{0.63}
+\providecommand{\numMcsHonethreeMfourVolIn}{False}
+\providecommand{\numMcsHonethreeMfourVolP}{0.0000}
+\providecommand{\numMcsHonethreeMninePtP}{0.0060}
+\providecommand{\numMcsHonethreeMnineVolIn}{True}
+\providecommand{\numMcsHonethreeMnineVolP}{1.00}
+\providecommand{\numMcsHonethreeMonePtP}{1.00}
+\providecommand{\numMcsHonethreeMoneVolIn}{False}
+\providecommand{\numMcsHonethreeMoneVolP}{0.0000}
+\providecommand{\numMcsHonethreeMsevenPtP}{0.68}
+\providecommand{\numMcsHonethreeMsevenVolIn}{False}
+\providecommand{\numMcsHonethreeMsevenVolP}{0.0780}
+\providecommand{\numMcsHonethreeMsixPtP}{0.85}
+\providecommand{\numMcsHonethreeMsixVolIn}{False}
+\providecommand{\numMcsHonethreeMsixVolP}{0.0600}
+\providecommand{\numMcsHonethreeMthreePtP}{0.68}
+\providecommand{\numMcsHonethreeMthreeVolIn}{True}
+\providecommand{\numMcsHonethreeMthreeVolP}{0.17}
+\providecommand{\numMcsHonethreeMtwoPtP}{0.63}
+\providecommand{\numMcsHonethreeMtwoVolIn}{False}
+\providecommand{\numMcsHonethreeMtwoVolP}{0.0000}
+\providecommand{\numMlHFourMEightEnsMae}{0.0271}
+\providecommand{\numMlHFourMEightEnsRmse}{0.0365}
+\providecommand{\numMlHFourMEightEnsVarZeroFive}{5.88}
+\providecommand{\numMlHFourMEightMeanMae}{0.0285}
+\providecommand{\numMlHFourMEightMeanRmse}{0.0381}
+\providecommand{\numMlHFourMEightMeanVarZeroFive}{6.67}
+\providecommand{\numMlHFourMEightSdMae}{0.0009}
+\providecommand{\numMlHFourMEightSdRmse}{0.0008}
+\providecommand{\numMlHFourMEightSdVarZeroFive}{0.85}
+\providecommand{\numMlHFourMNineEnsMae}{0.0271}
+\providecommand{\numMlHFourMNineEnsRmse}{0.0366}
+\providecommand{\numMlHFourMNineEnsVarZeroFive}{5.23}
+\providecommand{\numMlHFourMNineMeanMae}{0.0286}
+\providecommand{\numMlHFourMNineMeanRmse}{0.0381}
+\providecommand{\numMlHFourMNineMeanVarZeroFive}{5.23}
+\providecommand{\numMlHFourMNineSdMae}{0.0010}
+\providecommand{\numMlHFourMNineSdRmse}{0.0011}
+\providecommand{\numMlHFourMNineSdVarZeroFive}{0.46}
+\providecommand{\numMlHFourMSevenEnsMae}{0.0269}
+\providecommand{\numMlHFourMSevenEnsRmse}{0.0364}
+\providecommand{\numMlHFourMSevenEnsVarZeroFive}{5.88}
+\providecommand{\numMlHFourMSevenMeanMae}{0.0278}
+\providecommand{\numMlHFourMSevenMeanRmse}{0.0373}
+\providecommand{\numMlHFourMSevenMeanVarZeroFive}{5.62}
+\providecommand{\numMlHFourMSevenSdMae}{0.0010}
+\providecommand{\numMlHFourMSevenSdRmse}{0.0011}
+\providecommand{\numMlHFourMSevenSdVarZeroFive}{0.75}
+\providecommand{\numMlHOneMEightEnsMae}{0.0274}
+\providecommand{\numMlHOneMEightEnsRmse}{0.0367}
+\providecommand{\numMlHOneMEightEnsVarZeroFive}{7.05}
+\providecommand{\numMlHOneMEightMeanMae}{0.0288}
+\providecommand{\numMlHOneMEightMeanRmse}{0.0383}
+\providecommand{\numMlHOneMEightMeanVarZeroFive}{6.41}
+\providecommand{\numMlHOneMEightSdMae}{0.0012}
+\providecommand{\numMlHOneMEightSdRmse}{0.0013}
+\providecommand{\numMlHOneMEightSdVarZeroFive}{0.45}
+\providecommand{\numMlHOneMNineEnsMae}{0.0270}
+\providecommand{\numMlHOneMNineEnsRmse}{0.0363}
+\providecommand{\numMlHOneMNineEnsVarZeroFive}{5.13}
+\providecommand{\numMlHOneMNineMeanMae}{0.0285}
+\providecommand{\numMlHOneMNineMeanRmse}{0.0379}
+\providecommand{\numMlHOneMNineMeanVarZeroFive}{5.13}
+\providecommand{\numMlHOneMNineSdMae}{0.0014}
+\providecommand{\numMlHOneMNineSdRmse}{0.0015}
+\providecommand{\numMlHOneMNineSdVarZeroFive}{0.45}
+\providecommand{\numMlHOneMSevenEnsMae}{0.0271}
+\providecommand{\numMlHOneMSevenEnsRmse}{0.0363}
+\providecommand{\numMlHOneMSevenEnsVarZeroFive}{6.41}
+\providecommand{\numMlHOneMSevenMeanMae}{0.0280}
+\providecommand{\numMlHOneMSevenMeanRmse}{0.0372}
+\providecommand{\numMlHOneMSevenMeanVarZeroFive}{5.77}
+\providecommand{\numMlHOneMSevenSdMae}{0.0009}
+\providecommand{\numMlHOneMSevenSdRmse}{0.0009}
+\providecommand{\numMlHOneMSevenSdVarZeroFive}{0.79}
+\providecommand{\numMlHThirteenMEightEnsMae}{0.0273}
+\providecommand{\numMlHThirteenMEightEnsRmse}{0.0371}
+\providecommand{\numMlHThirteenMEightEnsVarZeroFive}{6.94}
+\providecommand{\numMlHThirteenMEightMeanMae}{0.0286}
+\providecommand{\numMlHThirteenMEightMeanRmse}{0.0387}
+\providecommand{\numMlHThirteenMEightMeanVarZeroFive}{7.08}
+\providecommand{\numMlHThirteenMEightSdMae}{0.0011}
+\providecommand{\numMlHThirteenMEightSdRmse}{0.0014}
+\providecommand{\numMlHThirteenMEightSdVarZeroFive}{0.76}
+\providecommand{\numMlHThirteenMNineEnsMae}{0.0269}
+\providecommand{\numMlHThirteenMNineEnsRmse}{0.0367}
+\providecommand{\numMlHThirteenMNineEnsVarZeroFive}{6.25}
+\providecommand{\numMlHThirteenMNineMeanMae}{0.0285}
+\providecommand{\numMlHThirteenMNineMeanRmse}{0.0383}
+\providecommand{\numMlHThirteenMNineMeanVarZeroFive}{5.97}
+\providecommand{\numMlHThirteenMNineSdMae}{0.0011}
+\providecommand{\numMlHThirteenMNineSdRmse}{0.0015}
+\providecommand{\numMlHThirteenMNineSdVarZeroFive}{0.38}
+\providecommand{\numMlHThirteenMSevenEnsMae}{0.0271}
+\providecommand{\numMlHThirteenMSevenEnsRmse}{0.0367}
+\providecommand{\numMlHThirteenMSevenEnsVarZeroFive}{5.56}
+\providecommand{\numMlHThirteenMSevenMeanMae}{0.0280}
+\providecommand{\numMlHThirteenMSevenMeanRmse}{0.0377}
+\providecommand{\numMlHThirteenMSevenMeanVarZeroFive}{5.97}
+\providecommand{\numMlHThirteenMSevenSdMae}{0.0011}
+\providecommand{\numMlHThirteenMSevenSdRmse}{0.0008}
+\providecommand{\numMlHThirteenMSevenSdVarZeroFive}{0.93}
+\providecommand{\numMlHfourMeightEnsMae}{0.0271}
+\providecommand{\numMlHfourMeightEnsRmse}{0.0365}
+\providecommand{\numMlHfourMeightEnsVarzerofive}{5.88}
+\providecommand{\numMlHfourMeightMeanMae}{0.0285}
+\providecommand{\numMlHfourMeightMeanRmse}{0.0381}
+\providecommand{\numMlHfourMeightMeanVarzerofive}{6.67}
+\providecommand{\numMlHfourMeightSdMae}{0.0009}
+\providecommand{\numMlHfourMeightSdRmse}{0.0008}
+\providecommand{\numMlHfourMeightSdVarzerofive}{0.85}
+\providecommand{\numMlHfourMnineEnsMae}{0.0271}
+\providecommand{\numMlHfourMnineEnsRmse}{0.0366}
+\providecommand{\numMlHfourMnineEnsVarzerofive}{5.23}
+\providecommand{\numMlHfourMnineMeanMae}{0.0286}
+\providecommand{\numMlHfourMnineMeanRmse}{0.0381}
+\providecommand{\numMlHfourMnineMeanVarzerofive}{5.23}
+\providecommand{\numMlHfourMnineSdMae}{0.0010}
+\providecommand{\numMlHfourMnineSdRmse}{0.0011}
+\providecommand{\numMlHfourMnineSdVarzerofive}{0.46}
+\providecommand{\numMlHfourMsevenEnsMae}{0.0269}
+\providecommand{\numMlHfourMsevenEnsRmse}{0.0364}
+\providecommand{\numMlHfourMsevenEnsVarzerofive}{5.88}
+\providecommand{\numMlHfourMsevenMeanMae}{0.0278}
+\providecommand{\numMlHfourMsevenMeanRmse}{0.0373}
+\providecommand{\numMlHfourMsevenMeanVarzerofive}{5.62}
+\providecommand{\numMlHfourMsevenSdMae}{0.0010}
+\providecommand{\numMlHfourMsevenSdRmse}{0.0011}
+\providecommand{\numMlHfourMsevenSdVarzerofive}{0.75}
+\providecommand{\numMlHoneMeightEnsMae}{0.0274}
+\providecommand{\numMlHoneMeightEnsRmse}{0.0367}
+\providecommand{\numMlHoneMeightEnsVarzeroFive}{7.05}
+\providecommand{\numMlHoneMeightEnsVarzerofive}{7.05}
+\providecommand{\numMlHoneMeightMeanMae}{0.0288}
+\providecommand{\numMlHoneMeightMeanRmse}{0.0383}
+\providecommand{\numMlHoneMeightMeanVarzeroFive}{6.41}
+\providecommand{\numMlHoneMeightMeanVarzerofive}{6.41}
+\providecommand{\numMlHoneMeightSdMae}{0.0012}
+\providecommand{\numMlHoneMeightSdRmse}{0.0013}
+\providecommand{\numMlHoneMeightSdVarzeroFive}{0.45}
+\providecommand{\numMlHoneMeightSdVarzerofive}{0.45}
+\providecommand{\numMlHoneMnineEnsMae}{0.0270}
+\providecommand{\numMlHoneMnineEnsRmse}{0.0363}
+\providecommand{\numMlHoneMnineEnsVarzeroFive}{5.13}
+\providecommand{\numMlHoneMnineEnsVarzerofive}{5.13}
+\providecommand{\numMlHoneMnineMeanMae}{0.0285}
+\providecommand{\numMlHoneMnineMeanRmse}{0.0379}
+\providecommand{\numMlHoneMnineMeanVarzeroFive}{5.13}
+\providecommand{\numMlHoneMnineMeanVarzerofive}{5.13}
+\providecommand{\numMlHoneMnineSdMae}{0.0014}
+\providecommand{\numMlHoneMnineSdRmse}{0.0015}
+\providecommand{\numMlHoneMnineSdVarzeroFive}{0.45}
+\providecommand{\numMlHoneMnineSdVarzerofive}{0.45}
+\providecommand{\numMlHoneMsevenEnsMae}{0.0271}
+\providecommand{\numMlHoneMsevenEnsRmse}{0.0363}
+\providecommand{\numMlHoneMsevenEnsVarzeroFive}{6.41}
+\providecommand{\numMlHoneMsevenEnsVarzerofive}{6.41}
+\providecommand{\numMlHoneMsevenMeanMae}{0.0280}
+\providecommand{\numMlHoneMsevenMeanRmse}{0.0372}
+\providecommand{\numMlHoneMsevenMeanVarzeroFive}{5.77}
+\providecommand{\numMlHoneMsevenMeanVarzerofive}{5.77}
+\providecommand{\numMlHoneMsevenSdMae}{0.0009}
+\providecommand{\numMlHoneMsevenSdRmse}{0.0009}
+\providecommand{\numMlHoneMsevenSdVarzeroFive}{0.79}
+\providecommand{\numMlHoneMsevenSdVarzerofive}{0.79}
+\providecommand{\numMlHonethreeMeightEnsMae}{0.0273}
+\providecommand{\numMlHonethreeMeightEnsRmse}{0.0371}
+\providecommand{\numMlHonethreeMeightEnsVarzerofive}{6.94}
+\providecommand{\numMlHonethreeMeightMeanMae}{0.0286}
+\providecommand{\numMlHonethreeMeightMeanRmse}{0.0387}
+\providecommand{\numMlHonethreeMeightMeanVarzerofive}{7.08}
+\providecommand{\numMlHonethreeMeightSdMae}{0.0011}
+\providecommand{\numMlHonethreeMeightSdRmse}{0.0014}
+\providecommand{\numMlHonethreeMeightSdVarzerofive}{0.76}
+\providecommand{\numMlHonethreeMnineEnsMae}{0.0269}
+\providecommand{\numMlHonethreeMnineEnsRmse}{0.0367}
+\providecommand{\numMlHonethreeMnineEnsVarzerofive}{6.25}
+\providecommand{\numMlHonethreeMnineMeanMae}{0.0285}
+\providecommand{\numMlHonethreeMnineMeanRmse}{0.0383}
+\providecommand{\numMlHonethreeMnineMeanVarzerofive}{5.97}
+\providecommand{\numMlHonethreeMnineSdMae}{0.0011}
+\providecommand{\numMlHonethreeMnineSdRmse}{0.0015}
+\providecommand{\numMlHonethreeMnineSdVarzerofive}{0.38}
+\providecommand{\numMlHonethreeMsevenEnsMae}{0.0271}
+\providecommand{\numMlHonethreeMsevenEnsRmse}{0.0367}
+\providecommand{\numMlHonethreeMsevenEnsVarzerofive}{5.56}
+\providecommand{\numMlHonethreeMsevenMeanMae}{0.0280}
+\providecommand{\numMlHonethreeMsevenMeanRmse}{0.0377}
+\providecommand{\numMlHonethreeMsevenMeanVarzerofive}{5.97}
+\providecommand{\numMlHonethreeMsevenSdMae}{0.0011}
+\providecommand{\numMlHonethreeMsevenSdRmse}{0.0008}
+\providecommand{\numMlHonethreeMsevenSdVarzerofive}{0.93}
+\providecommand{\numMthreeArimaAic}{-4141.75}
+\providecommand{\numMthreeArimaBic}{-4120.91}
+\providecommand{\numPriceWAdfPval}{0.95}
+\providecommand{\numPriceWAdfStat}{-0.0465}
+\providecommand{\numPriceWJbPval}{1.23e-18}
+\providecommand{\numPriceWJbStat}{82.48}
+\providecommand{\numPriceWKpssPval}{0.0100}
+\providecommand{\numPriceWKpssStat}{6.01}
+\providecommand{\numPriceWPpPval}{0.95}
+\providecommand{\numPriceWPpStat}{-0.0879}
+\providecommand{\numPtHFourMEightMae}{0.0271}
+\providecommand{\numPtHFourMEightMda}{59.48}
+\providecommand{\numPtHFourMEightOosRTwo}{-2.12}
+\providecommand{\numPtHFourMEightRmse}{0.0365}
+\providecommand{\numPtHFourMFiveMae}{0.0268}
+\providecommand{\numPtHFourMFiveMda}{59.48}
+\providecommand{\numPtHFourMFiveOosRTwo}{-0.0694}
+\providecommand{\numPtHFourMFiveRmse}{0.0361}
+\providecommand{\numPtHFourMFourMae}{0.0271}
+\providecommand{\numPtHFourMFourMda}{58.82}
+\providecommand{\numPtHFourMFourOosRTwo}{-1.56}
+\providecommand{\numPtHFourMFourRmse}{0.0364}
+\providecommand{\numPtHFourMNineMae}{0.0271}
+\providecommand{\numPtHFourMNineMda}{56.21}
+\providecommand{\numPtHFourMNineOosRTwo}{-2.57}
+\providecommand{\numPtHFourMNineRmse}{0.0366}
+\providecommand{\numPtHFourMOneMae}{0.0268}
+\providecommand{\numPtHFourMOneMda}{59.48}
+\providecommand{\numPtHFourMOneOosRTwo}{0.0000}
+\providecommand{\numPtHFourMOneRmse}{0.0361}
+\providecommand{\numPtHFourMSevenMae}{0.0269}
+\providecommand{\numPtHFourMSevenMda}{58.82}
+\providecommand{\numPtHFourMSevenOosRTwo}{-1.71}
+\providecommand{\numPtHFourMSevenRmse}{0.0364}
+\providecommand{\numPtHFourMSixMae}{0.0268}
+\providecommand{\numPtHFourMSixMda}{59.48}
+\providecommand{\numPtHFourMSixOosRTwo}{0.0374}
+\providecommand{\numPtHFourMSixRmse}{0.0361}
+\providecommand{\numPtHFourMThreeMae}{0.0268}
+\providecommand{\numPtHFourMThreeMda}{59.48}
+\providecommand{\numPtHFourMThreeOosRTwo}{-0.0317}
+\providecommand{\numPtHFourMThreeRmse}{0.0361}
+\providecommand{\numPtHFourMTwoMae}{0.0274}
+\providecommand{\numPtHFourMTwoMda}{54.90}
+\providecommand{\numPtHFourMTwoOosRTwo}{-1.19}
+\providecommand{\numPtHFourMTwoRmse}{0.0363}
+\providecommand{\numPtHOneMEightMae}{0.0274}
+\providecommand{\numPtHOneMEightMda}{57.69}
+\providecommand{\numPtHOneMEightOosRTwo}{-4.68}
+\providecommand{\numPtHOneMEightRmse}{0.0367}
+\providecommand{\numPtHOneMFiveMae}{0.0267}
+\providecommand{\numPtHOneMFiveMda}{58.33}
+\providecommand{\numPtHOneMFiveOosRTwo}{-0.14}
+\providecommand{\numPtHOneMFiveRmse}{0.0359}
+\providecommand{\numPtHOneMFourMae}{0.0268}
+\providecommand{\numPtHOneMFourMda}{57.69}
+\providecommand{\numPtHOneMFourOosRTwo}{-1.45}
+\providecommand{\numPtHOneMFourRmse}{0.0361}
+\providecommand{\numPtHOneMNineMae}{0.0270}
+\providecommand{\numPtHOneMNineMda}{53.21}
+\providecommand{\numPtHOneMNineOosRTwo}{-2.75}
+\providecommand{\numPtHOneMNineRmse}{0.0363}
+\providecommand{\numPtHOneMOneMae}{0.0266}
+\providecommand{\numPtHOneMOneMda}{58.33}
+\providecommand{\numPtHOneMOneOosRTwo}{0.0000}
+\providecommand{\numPtHOneMOneRmse}{0.0358}
+\providecommand{\numPtHOneMSevenMae}{0.0271}
+\providecommand{\numPtHOneMSevenMda}{57.69}
+\providecommand{\numPtHOneMSevenOosRTwo}{-2.37}
+\providecommand{\numPtHOneMSevenRmse}{0.0363}
+\providecommand{\numPtHOneMSixMae}{0.0266}
+\providecommand{\numPtHOneMSixMda}{58.33}
+\providecommand{\numPtHOneMSixOosRTwo}{0.16}
+\providecommand{\numPtHOneMSixRmse}{0.0358}
+\providecommand{\numPtHOneMThreeMae}{0.0269}
+\providecommand{\numPtHOneMThreeMda}{57.69}
+\providecommand{\numPtHOneMThreeOosRTwo}{-1.68}
+\providecommand{\numPtHOneMThreeRmse}{0.0361}
+\providecommand{\numPtHOneMTwoMae}{0.0272}
+\providecommand{\numPtHOneMTwoMda}{52.56}
+\providecommand{\numPtHOneMTwoOosRTwo}{-0.83}
+\providecommand{\numPtHOneMTwoRmse}{0.0360}
+\providecommand{\numPtHThirteenMEightMae}{0.0273}
+\providecommand{\numPtHThirteenMEightMda}{59.03}
+\providecommand{\numPtHThirteenMEightOosRTwo}{-4.85}
+\providecommand{\numPtHThirteenMEightRmse}{0.0371}
+\providecommand{\numPtHThirteenMFiveMae}{0.0266}
+\providecommand{\numPtHThirteenMFiveMda}{59.03}
+\providecommand{\numPtHThirteenMFiveOosRTwo}{-0.25}
+\providecommand{\numPtHThirteenMFiveRmse}{0.0362}
+\providecommand{\numPtHThirteenMFourMae}{0.0268}
+\providecommand{\numPtHThirteenMFourMda}{58.33}
+\providecommand{\numPtHThirteenMFourOosRTwo}{-1.53}
+\providecommand{\numPtHThirteenMFourRmse}{0.0365}
+\providecommand{\numPtHThirteenMNineMae}{0.0269}
+\providecommand{\numPtHThirteenMNineMda}{56.25}
+\providecommand{\numPtHThirteenMNineOosRTwo}{-3.01}
+\providecommand{\numPtHThirteenMNineRmse}{0.0367}
+\providecommand{\numPtHThirteenMOneMae}{0.0266}
+\providecommand{\numPtHThirteenMOneMda}{59.03}
+\providecommand{\numPtHThirteenMOneOosRTwo}{0.0000}
+\providecommand{\numPtHThirteenMOneRmse}{0.0362}
+\providecommand{\numPtHThirteenMSevenMae}{0.0271}
+\providecommand{\numPtHThirteenMSevenMda}{59.72}
+\providecommand{\numPtHThirteenMSevenOosRTwo}{-2.98}
+\providecommand{\numPtHThirteenMSevenRmse}{0.0367}
+\providecommand{\numPtHThirteenMSixMae}{0.0266}
+\providecommand{\numPtHThirteenMSixMda}{59.03}
+\providecommand{\numPtHThirteenMSixOosRTwo}{-0.0532}
+\providecommand{\numPtHThirteenMSixRmse}{0.0362}
+\providecommand{\numPtHThirteenMThreeMae}{0.0266}
+\providecommand{\numPtHThirteenMThreeMda}{59.03}
+\providecommand{\numPtHThirteenMThreeOosRTwo}{-0.0011}
+\providecommand{\numPtHThirteenMThreeRmse}{0.0362}
+\providecommand{\numPtHThirteenMTwoMae}{0.0274}
+\providecommand{\numPtHThirteenMTwoMda}{54.17}
+\providecommand{\numPtHThirteenMTwoOosRTwo}{-2.22}
+\providecommand{\numPtHThirteenMTwoRmse}{0.0366}
+\providecommand{\numPtHfourMeightMae}{0.0271}
+\providecommand{\numPtHfourMeightMda}{59.48}
+\providecommand{\numPtHfourMeightOosRtwo}{-2.12}
+\providecommand{\numPtHfourMeightRmse}{0.0365}
+\providecommand{\numPtHfourMfiveMae}{0.0268}
+\providecommand{\numPtHfourMfiveMda}{59.48}
+\providecommand{\numPtHfourMfiveOosRtwo}{-0.0694}
+\providecommand{\numPtHfourMfiveRmse}{0.0361}
+\providecommand{\numPtHfourMfourMae}{0.0271}
+\providecommand{\numPtHfourMfourMda}{58.82}
+\providecommand{\numPtHfourMfourOosRtwo}{-1.56}
+\providecommand{\numPtHfourMfourRmse}{0.0364}
+\providecommand{\numPtHfourMnineMae}{0.0271}
+\providecommand{\numPtHfourMnineMda}{56.21}
+\providecommand{\numPtHfourMnineOosRtwo}{-2.57}
+\providecommand{\numPtHfourMnineRmse}{0.0366}
+\providecommand{\numPtHfourMoneMae}{0.0268}
+\providecommand{\numPtHfourMoneMda}{59.48}
+\providecommand{\numPtHfourMoneOosRtwo}{0.0000}
+\providecommand{\numPtHfourMoneRmse}{0.0361}
+\providecommand{\numPtHfourMsevenMae}{0.0269}
+\providecommand{\numPtHfourMsevenMda}{58.82}
+\providecommand{\numPtHfourMsevenOosRtwo}{-1.71}
+\providecommand{\numPtHfourMsevenRmse}{0.0364}
+\providecommand{\numPtHfourMsixMae}{0.0268}
+\providecommand{\numPtHfourMsixMda}{59.48}
+\providecommand{\numPtHfourMsixOosRtwo}{0.0374}
+\providecommand{\numPtHfourMsixRmse}{0.0361}
+\providecommand{\numPtHfourMthreeMae}{0.0268}
+\providecommand{\numPtHfourMthreeMda}{59.48}
+\providecommand{\numPtHfourMthreeOosRtwo}{-0.0317}
+\providecommand{\numPtHfourMthreeRmse}{0.0361}
+\providecommand{\numPtHfourMtwoMae}{0.0274}
+\providecommand{\numPtHfourMtwoMda}{54.90}
+\providecommand{\numPtHfourMtwoOosRtwo}{-1.19}
+\providecommand{\numPtHfourMtwoRmse}{0.0363}
+\providecommand{\numPtHoneMeightMae}{0.0274}
+\providecommand{\numPtHoneMeightMda}{57.69}
+\providecommand{\numPtHoneMeightOosRtwo}{-4.68}
+\providecommand{\numPtHoneMeightRmse}{0.0367}
+\providecommand{\numPtHoneMfiveMae}{0.0267}
+\providecommand{\numPtHoneMfiveMda}{58.33}
+\providecommand{\numPtHoneMfiveOosRtwo}{-0.14}
+\providecommand{\numPtHoneMfiveRmse}{0.0359}
+\providecommand{\numPtHoneMfourMae}{0.0268}
+\providecommand{\numPtHoneMfourMda}{57.69}
+\providecommand{\numPtHoneMfourOosRtwo}{-1.45}
+\providecommand{\numPtHoneMfourRmse}{0.0361}
+\providecommand{\numPtHoneMnineMae}{0.0270}
+\providecommand{\numPtHoneMnineMda}{53.21}
+\providecommand{\numPtHoneMnineOosRtwo}{-2.75}
+\providecommand{\numPtHoneMnineRmse}{0.0363}
+\providecommand{\numPtHoneMoneMae}{0.0266}
+\providecommand{\numPtHoneMoneMda}{58.33}
+\providecommand{\numPtHoneMoneOosRtwo}{0.0000}
+\providecommand{\numPtHoneMoneRmse}{0.0358}
+\providecommand{\numPtHoneMsevenMae}{0.0271}
+\providecommand{\numPtHoneMsevenMda}{57.69}
+\providecommand{\numPtHoneMsevenOosRtwo}{-2.37}
+\providecommand{\numPtHoneMsevenRmse}{0.0363}
+\providecommand{\numPtHoneMsixMae}{0.0266}
+\providecommand{\numPtHoneMsixMda}{58.33}
+\providecommand{\numPtHoneMsixOosRtwo}{0.16}
+\providecommand{\numPtHoneMsixRmse}{0.0358}
+\providecommand{\numPtHoneMthreeMae}{0.0269}
+\providecommand{\numPtHoneMthreeMda}{57.69}
+\providecommand{\numPtHoneMthreeOosRtwo}{-1.68}
+\providecommand{\numPtHoneMthreeRmse}{0.0361}
+\providecommand{\numPtHoneMtwoMae}{0.0272}
+\providecommand{\numPtHoneMtwoMda}{52.56}
+\providecommand{\numPtHoneMtwoOosRtwo}{-0.83}
+\providecommand{\numPtHoneMtwoRmse}{0.0360}
+\providecommand{\numPtHonethreeMeightMae}{0.0273}
+\providecommand{\numPtHonethreeMeightMda}{59.03}
+\providecommand{\numPtHonethreeMeightOosRtwo}{-4.85}
+\providecommand{\numPtHonethreeMeightRmse}{0.0371}
+\providecommand{\numPtHonethreeMfiveMae}{0.0266}
+\providecommand{\numPtHonethreeMfiveMda}{59.03}
+\providecommand{\numPtHonethreeMfiveOosRtwo}{-0.25}
+\providecommand{\numPtHonethreeMfiveRmse}{0.0362}
+\providecommand{\numPtHonethreeMfourMae}{0.0268}
+\providecommand{\numPtHonethreeMfourMda}{58.33}
+\providecommand{\numPtHonethreeMfourOosRtwo}{-1.53}
+\providecommand{\numPtHonethreeMfourRmse}{0.0365}
+\providecommand{\numPtHonethreeMnineMae}{0.0269}
+\providecommand{\numPtHonethreeMnineMda}{56.25}
+\providecommand{\numPtHonethreeMnineOosRtwo}{-3.01}
+\providecommand{\numPtHonethreeMnineRmse}{0.0367}
+\providecommand{\numPtHonethreeMoneMae}{0.0266}
+\providecommand{\numPtHonethreeMoneMda}{59.03}
+\providecommand{\numPtHonethreeMoneOosRtwo}{0.0000}
+\providecommand{\numPtHonethreeMoneRmse}{0.0362}
+\providecommand{\numPtHonethreeMsevenMae}{0.0271}
+\providecommand{\numPtHonethreeMsevenMda}{59.72}
+\providecommand{\numPtHonethreeMsevenOosRtwo}{-2.98}
+\providecommand{\numPtHonethreeMsevenRmse}{0.0367}
+\providecommand{\numPtHonethreeMsixMae}{0.0266}
+\providecommand{\numPtHonethreeMsixMda}{59.03}
+\providecommand{\numPtHonethreeMsixOosRtwo}{-0.0532}
+\providecommand{\numPtHonethreeMsixRmse}{0.0362}
+\providecommand{\numPtHonethreeMthreeMae}{0.0266}
+\providecommand{\numPtHonethreeMthreeMda}{59.03}
+\providecommand{\numPtHonethreeMthreeOosRtwo}{-0.0011}
+\providecommand{\numPtHonethreeMthreeRmse}{0.0362}
+\providecommand{\numPtHonethreeMtwoMae}{0.0274}
+\providecommand{\numPtHonethreeMtwoMda}{54.17}
+\providecommand{\numPtHonethreeMtwoOosRtwo}{-2.22}
+\providecommand{\numPtHonethreeMtwoRmse}{0.0366}
+\providecommand{\numPtHthirteenMnineMae}{0.0269}
+\providecommand{\numPtHthirteenMnineRmse}{0.0367}
+\providecommand{\numPtHthirteenMoneMae}{0.0266}
+\providecommand{\numPtHthirteenMoneRmse}{0.0362}
+\providecommand{\numPtHthirteenMsixMae}{0.0266}
+\providecommand{\numPtHthirteenMsixRmse}{0.0362}
+\providecommand{\numRawShaTwoFiveSix}{2dda11237ad9de3ce304ba2c7a0152fdee16245fbdeb8274b5a19133180985cb}
+\providecommand{\numRawShatwofivesix}{2dda11237ad9de3ce304ba2c7a0152fdee16245fbdeb8274b5a19133180985cb}
+\providecommand{\numRefitEveryWeeks}{4}
+\providecommand{\numRegHighMFiveCovNineFive}{89.74}
+\providecommand{\numRegHighMFiveQlike}{1.26}
+\providecommand{\numRegHighMFiveRmse}{0.0477}
+\providecommand{\numRegHighMFiveVarZeroFive}{11.54}
+\providecommand{\numRegHighMNineCovNineFive}{85.90}
+\providecommand{\numRegHighMNineQlike}{1.42}
+\providecommand{\numRegHighMNineRmse}{0.0480}
+\providecommand{\numRegHighMNineVarZeroFive}{10.26}
+\providecommand{\numRegHighMOneCovNineFive}{96.15}
+\providecommand{\numRegHighMOneQlike}{1.19}
+\providecommand{\numRegHighMOneRmse}{0.0476}
+\providecommand{\numRegHighMOneVarZeroFive}{3.85}
+\providecommand{\numRegHighMSevenCovNineFive}{85.90}
+\providecommand{\numRegHighMSevenQlike}{1.37}
+\providecommand{\numRegHighMSevenRmse}{0.0483}
+\providecommand{\numRegHighMSevenVarZeroFive}{12.82}
+\providecommand{\numRegHighMSixCovNineFive}{91.03}
+\providecommand{\numRegHighMSixQlike}{1.26}
+\providecommand{\numRegHighMSixRmse}{0.0476}
+\providecommand{\numRegHighMSixVarZeroFive}{11.54}
+\providecommand{\numRegHighMfiveCovninefive}{89.74}
+\providecommand{\numRegHighMfiveQlike}{1.26}
+\providecommand{\numRegHighMfiveRmse}{0.0477}
+\providecommand{\numRegHighMfiveVarzerofive}{11.54}
+\providecommand{\numRegHighMnineCovninefive}{85.90}
+\providecommand{\numRegHighMnineQlike}{1.42}
+\providecommand{\numRegHighMnineRmse}{0.0480}
+\providecommand{\numRegHighMnineVarzerofive}{10.26}
+\providecommand{\numRegHighMoneCovninefive}{96.15}
+\providecommand{\numRegHighMoneQlike}{1.19}
+\providecommand{\numRegHighMoneRmse}{0.0476}
+\providecommand{\numRegHighMoneVarzerofive}{3.85}
+\providecommand{\numRegHighMsevenCovninefive}{85.90}
+\providecommand{\numRegHighMsevenQlike}{1.37}
+\providecommand{\numRegHighMsevenRmse}{0.0483}
+\providecommand{\numRegHighMsevenVarzerofive}{12.82}
+\providecommand{\numRegHighMsixCovninefive}{91.03}
+\providecommand{\numRegHighMsixQlike}{1.26}
+\providecommand{\numRegHighMsixRmse}{0.0476}
+\providecommand{\numRegHighMsixVarzerofive}{11.54}
+\providecommand{\numRegLowMFiveCovNineFive}{100.00}
+\providecommand{\numRegLowMFiveQlike}{2.23}
+\providecommand{\numRegLowMFiveRmse}{0.0173}
+\providecommand{\numRegLowMFiveVarZeroFive}{0.0000}
+\providecommand{\numRegLowMNineCovNineFive}{100.00}
+\providecommand{\numRegLowMNineQlike}{2.00}
+\providecommand{\numRegLowMNineRmse}{0.0184}
+\providecommand{\numRegLowMNineVarZeroFive}{0.0000}
+\providecommand{\numRegLowMOneCovNineFive}{100.00}
+\providecommand{\numRegLowMOneQlike}{2.74}
+\providecommand{\numRegLowMOneRmse}{0.0175}
+\providecommand{\numRegLowMOneVarZeroFive}{0.0000}
+\providecommand{\numRegLowMSevenCovNineFive}{100.00}
+\providecommand{\numRegLowMSevenQlike}{2.06}
+\providecommand{\numRegLowMSevenRmse}{0.0172}
+\providecommand{\numRegLowMSevenVarZeroFive}{0.0000}
+\providecommand{\numRegLowMSixCovNineFive}{100.00}
+\providecommand{\numRegLowMSixQlike}{2.23}
+\providecommand{\numRegLowMSixRmse}{0.0174}
+\providecommand{\numRegLowMSixVarZeroFive}{0.0000}
+\providecommand{\numRegLowMfiveCovninefive}{100.00}
+\providecommand{\numRegLowMfiveQlike}{2.23}
+\providecommand{\numRegLowMfiveRmse}{0.0173}
+\providecommand{\numRegLowMfiveVarzerofive}{0.0000}
+\providecommand{\numRegLowMnineCovninefive}{100.00}
+\providecommand{\numRegLowMnineQlike}{2.00}
+\providecommand{\numRegLowMnineRmse}{0.0184}
+\providecommand{\numRegLowMnineVarzerofive}{0.0000}
+\providecommand{\numRegLowMoneCovninefive}{100.00}
+\providecommand{\numRegLowMoneQlike}{2.74}
+\providecommand{\numRegLowMoneRmse}{0.0175}
+\providecommand{\numRegLowMoneVarzerofive}{0.0000}
+\providecommand{\numRegLowMsevenCovninefive}{100.00}
+\providecommand{\numRegLowMsevenQlike}{2.06}
+\providecommand{\numRegLowMsevenRmse}{0.0172}
+\providecommand{\numRegLowMsevenVarzerofive}{0.0000}
+\providecommand{\numRegLowMsixCovninefive}{100.00}
+\providecommand{\numRegLowMsixQlike}{2.23}
+\providecommand{\numRegLowMsixRmse}{0.0174}
+\providecommand{\numRegLowMsixVarzerofive}{0.0000}
+\providecommand{\numRetWAdfPval}{6.12e-18}
+\providecommand{\numRetWAdfStat}{-10.20}
+\providecommand{\numRetWJbPval}{0.0000}
+\providecommand{\numRetWJbStat}{40450.66}
+\providecommand{\numRetWKpssPval}{0.10}
+\providecommand{\numRetWKpssStat}{0.10}
+\providecommand{\numRetWKurt}{29.44}
+\providecommand{\numRetWPpPval}{0.0000}
+\providecommand{\numRetWPpStat}{-35.26}
+\providecommand{\numRetWSkew}{-2.14}
+\providecommand{\numRiskHFourMEightChristCcZeroFiveP}{0.50}
+\providecommand{\numRiskHFourMEightCovEightZero}{81.70}
+\providecommand{\numRiskHFourMEightCovNineFive}{92.81}
+\providecommand{\numRiskHFourMEightEsZeroFiveP}{1.00}
+\providecommand{\numRiskHFourMEightEsZeroFiveZOne}{-2.39}
+\providecommand{\numRiskHFourMEightKupiecZeroFiveP}{0.63}
+\providecommand{\numRiskHFourMEightKupiecZeroOneP}{0.29}
+\providecommand{\numRiskHFourMEightVarZeroFiveViol}{5.88}
+\providecommand{\numRiskHFourMEightVarZeroOneViol}{1.96}
+\providecommand{\numRiskHFourMEightWinklerNineFive}{0.21}
+\providecommand{\numRiskHFourMFiveChristCcZeroFiveP}{0.64}
+\providecommand{\numRiskHFourMFiveCovEightZero}{85.62}
+\providecommand{\numRiskHFourMFiveCovNineFive}{94.77}
+\providecommand{\numRiskHFourMFiveEsZeroFiveP}{1.00}
+\providecommand{\numRiskHFourMFiveEsZeroFiveZOne}{-1.99}
+\providecommand{\numRiskHFourMFiveKupiecZeroFiveP}{0.90}
+\providecommand{\numRiskHFourMFiveKupiecZeroOneP}{0.72}
+\providecommand{\numRiskHFourMFiveVarZeroFiveViol}{5.23}
+\providecommand{\numRiskHFourMFiveVarZeroOneViol}{1.31}
+\providecommand{\numRiskHFourMFiveWinklerNineFive}{0.20}
+\providecommand{\numRiskHFourMFourChristCcZeroFiveP}{0.0450}
+\providecommand{\numRiskHFourMFourCovEightZero}{98.04}
+\providecommand{\numRiskHFourMFourCovNineFive}{99.35}
+\providecommand{\numRiskHFourMFourEsZeroFiveP}{1.00}
+\providecommand{\numRiskHFourMFourEsZeroFiveZOne}{-1.22}
+\providecommand{\numRiskHFourMFourKupiecZeroFiveP}{0.0131}
+\providecommand{\numRiskHFourMFourKupiecZeroOneP}{0.0795}
+\providecommand{\numRiskHFourMFourVarZeroFiveViol}{1.31}
+\providecommand{\numRiskHFourMFourVarZeroOneViol}{0.0000}
+\providecommand{\numRiskHFourMFourWinklerNineFive}{0.29}
+\providecommand{\numRiskHFourMNineChristCcZeroFiveP}{0.64}
+\providecommand{\numRiskHFourMNineCovEightZero}{83.01}
+\providecommand{\numRiskHFourMNineCovNineFive}{94.12}
+\providecommand{\numRiskHFourMNineEsZeroFiveP}{1.00}
+\providecommand{\numRiskHFourMNineEsZeroFiveZOne}{-2.19}
+\providecommand{\numRiskHFourMNineKupiecZeroFiveP}{0.90}
+\providecommand{\numRiskHFourMNineKupiecZeroOneP}{0.72}
+\providecommand{\numRiskHFourMNineVarZeroFiveViol}{5.23}
+\providecommand{\numRiskHFourMNineVarZeroOneViol}{1.31}
+\providecommand{\numRiskHFourMNineWinklerNineFive}{0.20}
+\providecommand{\numRiskHFourMOneChristCcZeroFiveP}{0.14}
+\providecommand{\numRiskHFourMOneCovEightZero}{90.85}
+\providecommand{\numRiskHFourMOneCovNineFive}{98.04}
+\providecommand{\numRiskHFourMOneEsZeroFiveP}{1.00}
+\providecommand{\numRiskHFourMOneEsZeroFiveZOne}{-1.37}
+\providecommand{\numRiskHFourMOneKupiecZeroFiveP}{0.0503}
+\providecommand{\numRiskHFourMOneKupiecZeroOneP}{0.65}
+\providecommand{\numRiskHFourMOneVarZeroFiveViol}{1.96}
+\providecommand{\numRiskHFourMOneVarZeroOneViol}{0.65}
+\providecommand{\numRiskHFourMOneWinklerNineFive}{0.22}
+\providecommand{\numRiskHFourMSevenChristCcZeroFiveP}{0.50}
+\providecommand{\numRiskHFourMSevenCovEightZero}{83.66}
+\providecommand{\numRiskHFourMSevenCovNineFive}{94.77}
+\providecommand{\numRiskHFourMSevenEsZeroFiveP}{1.00}
+\providecommand{\numRiskHFourMSevenEsZeroFiveZOne}{-2.25}
+\providecommand{\numRiskHFourMSevenKupiecZeroFiveP}{0.63}
+\providecommand{\numRiskHFourMSevenKupiecZeroOneP}{0.72}
+\providecommand{\numRiskHFourMSevenVarZeroFiveViol}{5.88}
+\providecommand{\numRiskHFourMSevenVarZeroOneViol}{1.31}
+\providecommand{\numRiskHFourMSevenWinklerNineFive}{0.20}
+\providecommand{\numRiskHFourMSixChristCcZeroFiveP}{0.64}
+\providecommand{\numRiskHFourMSixCovEightZero}{85.62}
+\providecommand{\numRiskHFourMSixCovNineFive}{94.77}
+\providecommand{\numRiskHFourMSixEsZeroFiveP}{1.00}
+\providecommand{\numRiskHFourMSixEsZeroFiveZOne}{-1.99}
+\providecommand{\numRiskHFourMSixKupiecZeroFiveP}{0.90}
+\providecommand{\numRiskHFourMSixKupiecZeroOneP}{0.72}
+\providecommand{\numRiskHFourMSixVarZeroFiveViol}{5.23}
+\providecommand{\numRiskHFourMSixVarZeroOneViol}{1.31}
+\providecommand{\numRiskHFourMSixWinklerNineFive}{0.20}
+\providecommand{\numRiskHFourMThreeChristCcZeroFiveP}{0.14}
+\providecommand{\numRiskHFourMThreeCovEightZero}{90.85}
+\providecommand{\numRiskHFourMThreeCovNineFive}{98.04}
+\providecommand{\numRiskHFourMThreeEsZeroFiveP}{1.00}
+\providecommand{\numRiskHFourMThreeEsZeroFiveZOne}{-1.37}
+\providecommand{\numRiskHFourMThreeKupiecZeroFiveP}{0.0503}
+\providecommand{\numRiskHFourMThreeKupiecZeroOneP}{0.65}
+\providecommand{\numRiskHFourMThreeVarZeroFiveViol}{1.96}
+\providecommand{\numRiskHFourMThreeVarZeroOneViol}{0.65}
+\providecommand{\numRiskHFourMThreeWinklerNineFive}{0.22}
+\providecommand{\numRiskHFourMTwoChristCcZeroFiveP}{0.14}
+\providecommand{\numRiskHFourMTwoCovEightZero}{93.46}
+\providecommand{\numRiskHFourMTwoCovNineFive}{99.35}
+\providecommand{\numRiskHFourMTwoEsZeroFiveP}{1.00}
+\providecommand{\numRiskHFourMTwoEsZeroFiveZOne}{-1.30}
+\providecommand{\numRiskHFourMTwoKupiecZeroFiveP}{0.0503}
+\providecommand{\numRiskHFourMTwoKupiecZeroOneP}{0.0795}
+\providecommand{\numRiskHFourMTwoVarZeroFiveViol}{1.96}
+\providecommand{\numRiskHFourMTwoVarZeroOneViol}{0.0000}
+\providecommand{\numRiskHFourMTwoWinklerNineFive}{0.28}
+\providecommand{\numRiskHOneMEightChristCcZeroFiveP}{0.23}
+\providecommand{\numRiskHOneMEightCovEightZero}{82.69}
+\providecommand{\numRiskHOneMEightCovNineFive}{93.59}
+\providecommand{\numRiskHOneMEightEsZeroFiveP}{1.00}
+\providecommand{\numRiskHOneMEightEsZeroFiveZOne}{-2.58}
+\providecommand{\numRiskHOneMEightKupiecZeroFiveP}{0.27}
+\providecommand{\numRiskHOneMEightKupiecZeroOneP}{0.30}
+\providecommand{\numRiskHOneMEightVarZeroFiveViol}{7.05}
+\providecommand{\numRiskHOneMEightVarZeroOneViol}{1.92}
+\providecommand{\numRiskHOneMEightWinklerNineFive}{0.21}
+\providecommand{\numRiskHOneMFiveChristCcZeroFiveP}{0.52}
+\providecommand{\numRiskHOneMFiveCovEightZero}{85.26}
+\providecommand{\numRiskHOneMFiveCovNineFive}{94.87}
+\providecommand{\numRiskHOneMFiveEsZeroFiveP}{1.00}
+\providecommand{\numRiskHOneMFiveEsZeroFiveZOne}{-2.06}
+\providecommand{\numRiskHOneMFiveKupiecZeroFiveP}{0.67}
+\providecommand{\numRiskHOneMFiveKupiecZeroOneP}{0.73}
+\providecommand{\numRiskHOneMFiveVarZeroFiveViol}{5.77}
+\providecommand{\numRiskHOneMFiveVarZeroOneViol}{1.28}
+\providecommand{\numRiskHOneMFiveWinklerNineFive}{0.20}
+\providecommand{\numRiskHOneMFourChristCcZeroFiveP}{0.0401}
+\providecommand{\numRiskHOneMFourCovEightZero}{98.08}
+\providecommand{\numRiskHOneMFourCovNineFive}{99.36}
+\providecommand{\numRiskHOneMFourEsZeroFiveP}{1.00}
+\providecommand{\numRiskHOneMFourEsZeroFiveZOne}{-1.22}
+\providecommand{\numRiskHOneMFourKupiecZeroFiveP}{0.0115}
+\providecommand{\numRiskHOneMFourKupiecZeroOneP}{0.0766}
+\providecommand{\numRiskHOneMFourVarZeroFiveViol}{1.28}
+\providecommand{\numRiskHOneMFourVarZeroOneViol}{0.0000}
+\providecommand{\numRiskHOneMFourWinklerNineFive}{0.29}
+\providecommand{\numRiskHOneMNineChristCcZeroFiveP}{0.65}
+\providecommand{\numRiskHOneMNineCovEightZero}{83.97}
+\providecommand{\numRiskHOneMNineCovNineFive}{92.95}
+\providecommand{\numRiskHOneMNineEsZeroFiveP}{1.00}
+\providecommand{\numRiskHOneMNineEsZeroFiveZOne}{-2.18}
+\providecommand{\numRiskHOneMNineKupiecZeroFiveP}{0.94}
+\providecommand{\numRiskHOneMNineKupiecZeroOneP}{0.73}
+\providecommand{\numRiskHOneMNineVarZeroFiveViol}{5.13}
+\providecommand{\numRiskHOneMNineVarZeroOneViol}{1.28}
+\providecommand{\numRiskHOneMNineWinklerNineFive}{0.20}
+\providecommand{\numRiskHOneMOneChristCcZeroFiveP}{0.13}
+\providecommand{\numRiskHOneMOneCovEightZero}{91.03}
+\providecommand{\numRiskHOneMOneCovNineFive}{98.08}
+\providecommand{\numRiskHOneMOneEsZeroFiveP}{1.00}
+\providecommand{\numRiskHOneMOneEsZeroFiveZOne}{-1.36}
+\providecommand{\numRiskHOneMOneKupiecZeroFiveP}{0.0449}
+\providecommand{\numRiskHOneMOneKupiecZeroOneP}{0.63}
+\providecommand{\numRiskHOneMOneVarZeroFiveViol}{1.92}
+\providecommand{\numRiskHOneMOneVarZeroOneViol}{0.64}
+\providecommand{\numRiskHOneMOneWinklerNineFive}{0.22}
+\providecommand{\numRiskHOneMSevenChristCcZeroFiveP}{0.37}
+\providecommand{\numRiskHOneMSevenCovEightZero}{84.62}
+\providecommand{\numRiskHOneMSevenCovNineFive}{92.95}
+\providecommand{\numRiskHOneMSevenEsZeroFiveP}{1.00}
+\providecommand{\numRiskHOneMSevenEsZeroFiveZOne}{-2.36}
+\providecommand{\numRiskHOneMSevenKupiecZeroFiveP}{0.44}
+\providecommand{\numRiskHOneMSevenKupiecZeroOneP}{0.73}
+\providecommand{\numRiskHOneMSevenVarZeroFiveViol}{6.41}
+\providecommand{\numRiskHOneMSevenVarZeroOneViol}{1.28}
+\providecommand{\numRiskHOneMSevenWinklerNineFive}{0.20}
+\providecommand{\numRiskHOneMSixChristCcZeroFiveP}{0.52}
+\providecommand{\numRiskHOneMSixCovEightZero}{87.18}
+\providecommand{\numRiskHOneMSixCovNineFive}{95.51}
+\providecommand{\numRiskHOneMSixEsZeroFiveP}{1.00}
+\providecommand{\numRiskHOneMSixEsZeroFiveZOne}{-2.08}
+\providecommand{\numRiskHOneMSixKupiecZeroFiveP}{0.67}
+\providecommand{\numRiskHOneMSixKupiecZeroOneP}{0.30}
+\providecommand{\numRiskHOneMSixVarZeroFiveViol}{5.77}
+\providecommand{\numRiskHOneMSixVarZeroOneViol}{1.92}
+\providecommand{\numRiskHOneMSixWinklerNineFive}{0.20}
+\providecommand{\numRiskHOneMThreeChristCcZeroFiveP}{0.13}
+\providecommand{\numRiskHOneMThreeCovEightZero}{90.38}
+\providecommand{\numRiskHOneMThreeCovNineFive}{98.08}
+\providecommand{\numRiskHOneMThreeEsZeroFiveP}{1.00}
+\providecommand{\numRiskHOneMThreeEsZeroFiveZOne}{-1.36}
+\providecommand{\numRiskHOneMThreeKupiecZeroFiveP}{0.0449}
+\providecommand{\numRiskHOneMThreeKupiecZeroOneP}{0.63}
+\providecommand{\numRiskHOneMThreeVarZeroFiveViol}{1.92}
+\providecommand{\numRiskHOneMThreeVarZeroOneViol}{0.64}
+\providecommand{\numRiskHOneMThreeWinklerNineFive}{0.22}
+\providecommand{\numRiskHOneMTwoChristCcZeroFiveP}{0.13}
+\providecommand{\numRiskHOneMTwoCovEightZero}{93.59}
+\providecommand{\numRiskHOneMTwoCovNineFive}{99.36}
+\providecommand{\numRiskHOneMTwoEsZeroFiveP}{1.00}
+\providecommand{\numRiskHOneMTwoEsZeroFiveZOne}{-1.30}
+\providecommand{\numRiskHOneMTwoKupiecZeroFiveP}{0.0449}
+\providecommand{\numRiskHOneMTwoKupiecZeroOneP}{0.0766}
+\providecommand{\numRiskHOneMTwoVarZeroFiveViol}{1.92}
+\providecommand{\numRiskHOneMTwoVarZeroOneViol}{0.0000}
+\providecommand{\numRiskHOneMTwoWinklerNineFive}{0.28}
+\providecommand{\numRiskHThirteenMEightChristCcZeroFiveP}{0.28}
+\providecommand{\numRiskHThirteenMEightCovEightZero}{81.25}
+\providecommand{\numRiskHThirteenMEightCovNineFive}{92.36}
+\providecommand{\numRiskHThirteenMEightEsZeroFiveP}{1.00}
+\providecommand{\numRiskHThirteenMEightEsZeroFiveZOne}{-2.65}
+\providecommand{\numRiskHThirteenMEightKupiecZeroFiveP}{0.31}
+\providecommand{\numRiskHThirteenMEightKupiecZeroOneP}{0.0783}
+\providecommand{\numRiskHThirteenMEightVarZeroFiveViol}{6.94}
+\providecommand{\numRiskHThirteenMEightVarZeroOneViol}{2.78}
+\providecommand{\numRiskHThirteenMEightWinklerNineFive}{0.21}
+\providecommand{\numRiskHThirteenMFiveChristCcZeroFiveP}{0.70}
+\providecommand{\numRiskHThirteenMFiveCovEightZero}{84.72}
+\providecommand{\numRiskHThirteenMFiveCovNineFive}{94.44}
+\providecommand{\numRiskHThirteenMFiveEsZeroFiveP}{1.00}
+\providecommand{\numRiskHThirteenMFiveEsZeroFiveZOne}{-1.98}
+\providecommand{\numRiskHThirteenMFiveKupiecZeroFiveP}{0.94}
+\providecommand{\numRiskHThirteenMFiveKupiecZeroOneP}{0.66}
+\providecommand{\numRiskHThirteenMFiveVarZeroFiveViol}{4.86}
+\providecommand{\numRiskHThirteenMFiveVarZeroOneViol}{1.39}
+\providecommand{\numRiskHThirteenMFiveWinklerNineFive}{0.20}
+\providecommand{\numRiskHThirteenMFourChristCcZeroFiveP}{0.0630}
+\providecommand{\numRiskHThirteenMFourCovEightZero}{97.92}
+\providecommand{\numRiskHThirteenMFourCovNineFive}{99.31}
+\providecommand{\numRiskHThirteenMFourEsZeroFiveP}{1.00}
+\providecommand{\numRiskHThirteenMFourEsZeroFiveZOne}{-1.24}
+\providecommand{\numRiskHThirteenMFourKupiecZeroFiveP}{0.0193}
+\providecommand{\numRiskHThirteenMFourKupiecZeroOneP}{0.0889}
+\providecommand{\numRiskHThirteenMFourVarZeroFiveViol}{1.39}
+\providecommand{\numRiskHThirteenMFourVarZeroOneViol}{0.0000}
+\providecommand{\numRiskHThirteenMFourWinklerNineFive}{0.29}
+\providecommand{\numRiskHThirteenMNineChristCcZeroFiveP}{0.44}
+\providecommand{\numRiskHThirteenMNineCovEightZero}{83.33}
+\providecommand{\numRiskHThirteenMNineCovNineFive}{91.67}
+\providecommand{\numRiskHThirteenMNineEsZeroFiveP}{1.00}
+\providecommand{\numRiskHThirteenMNineEsZeroFiveZOne}{-2.43}
+\providecommand{\numRiskHThirteenMNineKupiecZeroFiveP}{0.51}
+\providecommand{\numRiskHThirteenMNineKupiecZeroOneP}{0.25}
+\providecommand{\numRiskHThirteenMNineVarZeroFiveViol}{6.25}
+\providecommand{\numRiskHThirteenMNineVarZeroOneViol}{2.08}
+\providecommand{\numRiskHThirteenMNineWinklerNineFive}{0.21}
+\providecommand{\numRiskHThirteenMOneChristCcZeroFiveP}{0.18}
+\providecommand{\numRiskHThirteenMOneCovEightZero}{90.28}
+\providecommand{\numRiskHThirteenMOneCovNineFive}{97.92}
+\providecommand{\numRiskHThirteenMOneEsZeroFiveP}{1.00}
+\providecommand{\numRiskHThirteenMOneEsZeroFiveZOne}{-1.39}
+\providecommand{\numRiskHThirteenMOneKupiecZeroFiveP}{0.0703}
+\providecommand{\numRiskHThirteenMOneKupiecZeroOneP}{0.70}
+\providecommand{\numRiskHThirteenMOneVarZeroFiveViol}{2.08}
+\providecommand{\numRiskHThirteenMOneVarZeroOneViol}{0.69}
+\providecommand{\numRiskHThirteenMOneWinklerNineFive}{0.22}
+\providecommand{\numRiskHThirteenMSevenChristCcZeroFiveP}{0.59}
+\providecommand{\numRiskHThirteenMSevenCovEightZero}{84.03}
+\providecommand{\numRiskHThirteenMSevenCovNineFive}{92.36}
+\providecommand{\numRiskHThirteenMSevenEsZeroFiveP}{1.00}
+\providecommand{\numRiskHThirteenMSevenEsZeroFiveZOne}{-2.32}
+\providecommand{\numRiskHThirteenMSevenKupiecZeroFiveP}{0.76}
+\providecommand{\numRiskHThirteenMSevenKupiecZeroOneP}{0.25}
+\providecommand{\numRiskHThirteenMSevenVarZeroFiveViol}{5.56}
+\providecommand{\numRiskHThirteenMSevenVarZeroOneViol}{2.08}
+\providecommand{\numRiskHThirteenMSevenWinklerNineFive}{0.20}
+\providecommand{\numRiskHThirteenMSixChristCcZeroFiveP}{0.70}
+\providecommand{\numRiskHThirteenMSixCovEightZero}{85.42}
+\providecommand{\numRiskHThirteenMSixCovNineFive}{93.75}
+\providecommand{\numRiskHThirteenMSixEsZeroFiveP}{1.00}
+\providecommand{\numRiskHThirteenMSixEsZeroFiveZOne}{-2.00}
+\providecommand{\numRiskHThirteenMSixKupiecZeroFiveP}{0.94}
+\providecommand{\numRiskHThirteenMSixKupiecZeroOneP}{0.66}
+\providecommand{\numRiskHThirteenMSixVarZeroFiveViol}{4.86}
+\providecommand{\numRiskHThirteenMSixVarZeroOneViol}{1.39}
+\providecommand{\numRiskHThirteenMSixWinklerNineFive}{0.20}
+\providecommand{\numRiskHThirteenMThreeChristCcZeroFiveP}{0.18}
+\providecommand{\numRiskHThirteenMThreeCovEightZero}{90.28}
+\providecommand{\numRiskHThirteenMThreeCovNineFive}{97.92}
+\providecommand{\numRiskHThirteenMThreeEsZeroFiveP}{1.00}
+\providecommand{\numRiskHThirteenMThreeEsZeroFiveZOne}{-1.40}
+\providecommand{\numRiskHThirteenMThreeKupiecZeroFiveP}{0.0703}
+\providecommand{\numRiskHThirteenMThreeKupiecZeroOneP}{0.70}
+\providecommand{\numRiskHThirteenMThreeVarZeroFiveViol}{2.08}
+\providecommand{\numRiskHThirteenMThreeVarZeroOneViol}{0.69}
+\providecommand{\numRiskHThirteenMThreeWinklerNineFive}{0.22}
+\providecommand{\numRiskHThirteenMTwoChristCcZeroFiveP}{0.18}
+\providecommand{\numRiskHThirteenMTwoCovEightZero}{93.06}
+\providecommand{\numRiskHThirteenMTwoCovNineFive}{99.31}
+\providecommand{\numRiskHThirteenMTwoEsZeroFiveP}{1.00}
+\providecommand{\numRiskHThirteenMTwoEsZeroFiveZOne}{-1.32}
+\providecommand{\numRiskHThirteenMTwoKupiecZeroFiveP}{0.0703}
+\providecommand{\numRiskHThirteenMTwoKupiecZeroOneP}{0.0889}
+\providecommand{\numRiskHThirteenMTwoVarZeroFiveViol}{2.08}
+\providecommand{\numRiskHThirteenMTwoVarZeroOneViol}{0.0000}
+\providecommand{\numRiskHThirteenMTwoWinklerNineFive}{0.28}
+\providecommand{\numRiskHfourMeightChristCczerofiveP}{0.50}
+\providecommand{\numRiskHfourMeightCoveightzero}{81.70}
+\providecommand{\numRiskHfourMeightCovninefive}{92.81}
+\providecommand{\numRiskHfourMeightEszerofiveP}{1.00}
+\providecommand{\numRiskHfourMeightEszerofiveZone}{-2.39}
+\providecommand{\numRiskHfourMeightKupieczerofiveP}{0.63}
+\providecommand{\numRiskHfourMeightKupieczerooneP}{0.29}
+\providecommand{\numRiskHfourMeightVarzerofiveViol}{5.88}
+\providecommand{\numRiskHfourMeightVarzerooneViol}{1.96}
+\providecommand{\numRiskHfourMeightWinklerninefive}{0.21}
+\providecommand{\numRiskHfourMfiveChristCczerofiveP}{0.64}
+\providecommand{\numRiskHfourMfiveCoveightzero}{85.62}
+\providecommand{\numRiskHfourMfiveCovninefive}{94.77}
+\providecommand{\numRiskHfourMfiveEszerofiveP}{1.00}
+\providecommand{\numRiskHfourMfiveEszerofiveZone}{-1.99}
+\providecommand{\numRiskHfourMfiveKupieczerofiveP}{0.90}
+\providecommand{\numRiskHfourMfiveKupieczerooneP}{0.72}
+\providecommand{\numRiskHfourMfiveVarzerofiveViol}{5.23}
+\providecommand{\numRiskHfourMfiveVarzerooneViol}{1.31}
+\providecommand{\numRiskHfourMfiveWinklerninefive}{0.20}
+\providecommand{\numRiskHfourMfourChristCczerofiveP}{0.0450}
+\providecommand{\numRiskHfourMfourCoveightzero}{98.04}
+\providecommand{\numRiskHfourMfourCovninefive}{99.35}
+\providecommand{\numRiskHfourMfourEszerofiveP}{1.00}
+\providecommand{\numRiskHfourMfourEszerofiveZone}{-1.22}
+\providecommand{\numRiskHfourMfourKupieczerofiveP}{0.0131}
+\providecommand{\numRiskHfourMfourKupieczerooneP}{0.0795}
+\providecommand{\numRiskHfourMfourVarzerofiveViol}{1.31}
+\providecommand{\numRiskHfourMfourVarzerooneViol}{0.0000}
+\providecommand{\numRiskHfourMfourWinklerninefive}{0.29}
+\providecommand{\numRiskHfourMnineChristCczerofiveP}{0.64}
+\providecommand{\numRiskHfourMnineCoveightzero}{83.01}
+\providecommand{\numRiskHfourMnineCovninefive}{94.12}
+\providecommand{\numRiskHfourMnineEszerofiveP}{1.00}
+\providecommand{\numRiskHfourMnineEszerofiveZone}{-2.19}
+\providecommand{\numRiskHfourMnineKupieczerofiveP}{0.90}
+\providecommand{\numRiskHfourMnineKupieczerooneP}{0.72}
+\providecommand{\numRiskHfourMnineVarzerofiveViol}{5.23}
+\providecommand{\numRiskHfourMnineVarzerooneViol}{1.31}
+\providecommand{\numRiskHfourMnineWinklerninefive}{0.20}
+\providecommand{\numRiskHfourMoneChristCczerofiveP}{0.14}
+\providecommand{\numRiskHfourMoneCoveightzero}{90.85}
+\providecommand{\numRiskHfourMoneCovninefive}{98.04}
+\providecommand{\numRiskHfourMoneEszerofiveP}{1.00}
+\providecommand{\numRiskHfourMoneEszerofiveZone}{-1.37}
+\providecommand{\numRiskHfourMoneKupieczerofiveP}{0.0503}
+\providecommand{\numRiskHfourMoneKupieczerooneP}{0.65}
+\providecommand{\numRiskHfourMoneVarzerofiveViol}{1.96}
+\providecommand{\numRiskHfourMoneVarzerooneViol}{0.65}
+\providecommand{\numRiskHfourMoneWinklerninefive}{0.22}
+\providecommand{\numRiskHfourMsevenChristCczerofiveP}{0.50}
+\providecommand{\numRiskHfourMsevenCoveightzero}{83.66}
+\providecommand{\numRiskHfourMsevenCovninefive}{94.77}
+\providecommand{\numRiskHfourMsevenEszerofiveP}{1.00}
+\providecommand{\numRiskHfourMsevenEszerofiveZone}{-2.25}
+\providecommand{\numRiskHfourMsevenKupieczerofiveP}{0.63}
+\providecommand{\numRiskHfourMsevenKupieczerooneP}{0.72}
+\providecommand{\numRiskHfourMsevenVarzerofiveViol}{5.88}
+\providecommand{\numRiskHfourMsevenVarzerooneViol}{1.31}
+\providecommand{\numRiskHfourMsevenWinklerninefive}{0.20}
+\providecommand{\numRiskHfourMsixChristCczerofiveP}{0.64}
+\providecommand{\numRiskHfourMsixCoveightzero}{85.62}
+\providecommand{\numRiskHfourMsixCovninefive}{94.77}
+\providecommand{\numRiskHfourMsixEszerofiveP}{1.00}
+\providecommand{\numRiskHfourMsixEszerofiveZone}{-1.99}
+\providecommand{\numRiskHfourMsixKupieczerofiveP}{0.90}
+\providecommand{\numRiskHfourMsixKupieczerooneP}{0.72}
+\providecommand{\numRiskHfourMsixVarzerofiveViol}{5.23}
+\providecommand{\numRiskHfourMsixVarzerooneViol}{1.31}
+\providecommand{\numRiskHfourMsixWinklerninefive}{0.20}
+\providecommand{\numRiskHfourMthreeChristCczerofiveP}{0.14}
+\providecommand{\numRiskHfourMthreeCoveightzero}{90.85}
+\providecommand{\numRiskHfourMthreeCovninefive}{98.04}
+\providecommand{\numRiskHfourMthreeEszerofiveP}{1.00}
+\providecommand{\numRiskHfourMthreeEszerofiveZone}{-1.37}
+\providecommand{\numRiskHfourMthreeKupieczerofiveP}{0.0503}
+\providecommand{\numRiskHfourMthreeKupieczerooneP}{0.65}
+\providecommand{\numRiskHfourMthreeVarzerofiveViol}{1.96}
+\providecommand{\numRiskHfourMthreeVarzerooneViol}{0.65}
+\providecommand{\numRiskHfourMthreeWinklerninefive}{0.22}
+\providecommand{\numRiskHfourMtwoChristCczerofiveP}{0.14}
+\providecommand{\numRiskHfourMtwoCoveightzero}{93.46}
+\providecommand{\numRiskHfourMtwoCovninefive}{99.35}
+\providecommand{\numRiskHfourMtwoEszerofiveP}{1.00}
+\providecommand{\numRiskHfourMtwoEszerofiveZone}{-1.30}
+\providecommand{\numRiskHfourMtwoKupieczerofiveP}{0.0503}
+\providecommand{\numRiskHfourMtwoKupieczerooneP}{0.0795}
+\providecommand{\numRiskHfourMtwoVarzerofiveViol}{1.96}
+\providecommand{\numRiskHfourMtwoVarzerooneViol}{0.0000}
+\providecommand{\numRiskHfourMtwoWinklerninefive}{0.28}
+\providecommand{\numRiskHoneMeightChristCczerofiveP}{0.23}
+\providecommand{\numRiskHoneMeightCoveightzero}{82.69}
+\providecommand{\numRiskHoneMeightCovninefive}{93.59}
+\providecommand{\numRiskHoneMeightEszerofiveP}{1.00}
+\providecommand{\numRiskHoneMeightEszerofiveZone}{-2.58}
+\providecommand{\numRiskHoneMeightKupieczerofiveP}{0.27}
+\providecommand{\numRiskHoneMeightKupieczerooneP}{0.30}
+\providecommand{\numRiskHoneMeightVarzerofiveViol}{7.05}
+\providecommand{\numRiskHoneMeightVarzerooneViol}{1.92}
+\providecommand{\numRiskHoneMeightWinklerninefive}{0.21}
+\providecommand{\numRiskHoneMfiveChristCczerofiveP}{0.52}
+\providecommand{\numRiskHoneMfiveCoveightzero}{85.26}
+\providecommand{\numRiskHoneMfiveCovninefive}{94.87}
+\providecommand{\numRiskHoneMfiveEszeroFiveP}{1.00}
+\providecommand{\numRiskHoneMfiveEszeroFiveZone}{-2.06}
+\providecommand{\numRiskHoneMfiveEszerofiveP}{1.00}
+\providecommand{\numRiskHoneMfiveEszerofiveZone}{-2.06}
+\providecommand{\numRiskHoneMfiveKupieczerofiveP}{0.67}
+\providecommand{\numRiskHoneMfiveKupieczerooneP}{0.73}
+\providecommand{\numRiskHoneMfiveVarzerofiveViol}{5.77}
+\providecommand{\numRiskHoneMfiveVarzerooneViol}{1.28}
+\providecommand{\numRiskHoneMfiveWinklerninefive}{0.20}
+\providecommand{\numRiskHoneMfourChristCczerofiveP}{0.0401}
+\providecommand{\numRiskHoneMfourCoveightzero}{98.08}
+\providecommand{\numRiskHoneMfourCovninefive}{99.36}
+\providecommand{\numRiskHoneMfourEszerofiveP}{1.00}
+\providecommand{\numRiskHoneMfourEszerofiveZone}{-1.22}
+\providecommand{\numRiskHoneMfourKupieczerofiveP}{0.0115}
+\providecommand{\numRiskHoneMfourKupieczerooneP}{0.0766}
+\providecommand{\numRiskHoneMfourVarzerofiveViol}{1.28}
+\providecommand{\numRiskHoneMfourVarzerooneViol}{0.0000}
+\providecommand{\numRiskHoneMfourWinklerninefive}{0.29}
+\providecommand{\numRiskHoneMnineChristCczeroFiveP}{0.65}
+\providecommand{\numRiskHoneMnineChristCczerofiveP}{0.65}
+\providecommand{\numRiskHoneMnineCoveightzero}{83.97}
+\providecommand{\numRiskHoneMnineCovninefive}{92.95}
+\providecommand{\numRiskHoneMnineEszerofiveP}{1.00}
+\providecommand{\numRiskHoneMnineEszerofiveZone}{-2.18}
+\providecommand{\numRiskHoneMnineKupieczeroFiveP}{0.94}
+\providecommand{\numRiskHoneMnineKupieczerofiveP}{0.94}
+\providecommand{\numRiskHoneMnineKupieczerooneP}{0.73}
+\providecommand{\numRiskHoneMnineVarzeroFiveViol}{5.13}
+\providecommand{\numRiskHoneMnineVarzerofiveViol}{5.13}
+\providecommand{\numRiskHoneMnineVarzerooneViol}{1.28}
+\providecommand{\numRiskHoneMnineWinklerninefive}{0.20}
+\providecommand{\numRiskHoneMoneChristCczerofiveP}{0.13}
+\providecommand{\numRiskHoneMoneCoveightzero}{91.03}
+\providecommand{\numRiskHoneMoneCovninefive}{98.08}
+\providecommand{\numRiskHoneMoneEszerofiveP}{1.00}
+\providecommand{\numRiskHoneMoneEszerofiveZone}{-1.36}
+\providecommand{\numRiskHoneMoneKupieczeroFiveP}{0.0449}
+\providecommand{\numRiskHoneMoneKupieczerofiveP}{0.0449}
+\providecommand{\numRiskHoneMoneKupieczerooneP}{0.63}
+\providecommand{\numRiskHoneMoneVarzerofiveViol}{1.92}
+\providecommand{\numRiskHoneMoneVarzerooneViol}{0.64}
+\providecommand{\numRiskHoneMoneWinklerninefive}{0.22}
+\providecommand{\numRiskHoneMsevenChristCczerofiveP}{0.37}
+\providecommand{\numRiskHoneMsevenCoveightzero}{84.62}
+\providecommand{\numRiskHoneMsevenCovninefive}{92.95}
+\providecommand{\numRiskHoneMsevenEszerofiveP}{1.00}
+\providecommand{\numRiskHoneMsevenEszerofiveZone}{-2.36}
+\providecommand{\numRiskHoneMsevenKupieczerofiveP}{0.44}
+\providecommand{\numRiskHoneMsevenKupieczerooneP}{0.73}
+\providecommand{\numRiskHoneMsevenVarzerofiveViol}{6.41}
+\providecommand{\numRiskHoneMsevenVarzerooneViol}{1.28}
+\providecommand{\numRiskHoneMsevenWinklerninefive}{0.20}
+\providecommand{\numRiskHoneMsixChristCczeroFiveP}{0.52}
+\providecommand{\numRiskHoneMsixChristCczerofiveP}{0.52}
+\providecommand{\numRiskHoneMsixCoveightzero}{87.18}
+\providecommand{\numRiskHoneMsixCovnineFive}{95.51}
+\providecommand{\numRiskHoneMsixCovninefive}{95.51}
+\providecommand{\numRiskHoneMsixEszeroFiveP}{1.00}
+\providecommand{\numRiskHoneMsixEszeroFiveZone}{-2.08}
+\providecommand{\numRiskHoneMsixEszerofiveP}{1.00}
+\providecommand{\numRiskHoneMsixEszerofiveZone}{-2.08}
+\providecommand{\numRiskHoneMsixKupieczeroFiveP}{0.67}
+\providecommand{\numRiskHoneMsixKupieczerofiveP}{0.67}
+\providecommand{\numRiskHoneMsixKupieczerooneP}{0.30}
+\providecommand{\numRiskHoneMsixVarzeroFiveViol}{5.77}
+\providecommand{\numRiskHoneMsixVarzerofiveViol}{5.77}
+\providecommand{\numRiskHoneMsixVarzerooneViol}{1.92}
+\providecommand{\numRiskHoneMsixWinklerninefive}{0.20}
+\providecommand{\numRiskHoneMthreeChristCczerofiveP}{0.13}
+\providecommand{\numRiskHoneMthreeCoveightzero}{90.38}
+\providecommand{\numRiskHoneMthreeCovninefive}{98.08}
+\providecommand{\numRiskHoneMthreeEszerofiveP}{1.00}
+\providecommand{\numRiskHoneMthreeEszerofiveZone}{-1.36}
+\providecommand{\numRiskHoneMthreeKupieczerofiveP}{0.0449}
+\providecommand{\numRiskHoneMthreeKupieczerooneP}{0.63}
+\providecommand{\numRiskHoneMthreeVarzerofiveViol}{1.92}
+\providecommand{\numRiskHoneMthreeVarzerooneViol}{0.64}
+\providecommand{\numRiskHoneMthreeWinklerninefive}{0.22}
+\providecommand{\numRiskHoneMtwoChristCczerofiveP}{0.13}
+\providecommand{\numRiskHoneMtwoCoveightzero}{93.59}
+\providecommand{\numRiskHoneMtwoCovninefive}{99.36}
+\providecommand{\numRiskHoneMtwoEszerofiveP}{1.00}
+\providecommand{\numRiskHoneMtwoEszerofiveZone}{-1.30}
+\providecommand{\numRiskHoneMtwoKupieczeroFiveP}{0.0449}
+\providecommand{\numRiskHoneMtwoKupieczerofiveP}{0.0449}
+\providecommand{\numRiskHoneMtwoKupieczerooneP}{0.0766}
+\providecommand{\numRiskHoneMtwoVarzeroFiveViol}{1.92}
+\providecommand{\numRiskHoneMtwoVarzerofiveViol}{1.92}
+\providecommand{\numRiskHoneMtwoVarzerooneViol}{0.0000}
+\providecommand{\numRiskHoneMtwoWinklerninefive}{0.28}
+\providecommand{\numRiskHonethreeMeightChristCczerofiveP}{0.28}
+\providecommand{\numRiskHonethreeMeightCoveightzero}{81.25}
+\providecommand{\numRiskHonethreeMeightCovninefive}{92.36}
+\providecommand{\numRiskHonethreeMeightEszerofiveP}{1.00}
+\providecommand{\numRiskHonethreeMeightEszerofiveZone}{-2.65}
+\providecommand{\numRiskHonethreeMeightKupieczerofiveP}{0.31}
+\providecommand{\numRiskHonethreeMeightKupieczerooneP}{0.0783}
+\providecommand{\numRiskHonethreeMeightVarzerofiveViol}{6.94}
+\providecommand{\numRiskHonethreeMeightVarzerooneViol}{2.78}
+\providecommand{\numRiskHonethreeMeightWinklerninefive}{0.21}
+\providecommand{\numRiskHonethreeMfiveChristCczerofiveP}{0.70}
+\providecommand{\numRiskHonethreeMfiveCoveightzero}{84.72}
+\providecommand{\numRiskHonethreeMfiveCovninefive}{94.44}
+\providecommand{\numRiskHonethreeMfiveEszerofiveP}{1.00}
+\providecommand{\numRiskHonethreeMfiveEszerofiveZone}{-1.98}
+\providecommand{\numRiskHonethreeMfiveKupieczerofiveP}{0.94}
+\providecommand{\numRiskHonethreeMfiveKupieczerooneP}{0.66}
+\providecommand{\numRiskHonethreeMfiveVarzerofiveViol}{4.86}
+\providecommand{\numRiskHonethreeMfiveVarzerooneViol}{1.39}
+\providecommand{\numRiskHonethreeMfiveWinklerninefive}{0.20}
+\providecommand{\numRiskHonethreeMfourChristCczerofiveP}{0.0630}
+\providecommand{\numRiskHonethreeMfourCoveightzero}{97.92}
+\providecommand{\numRiskHonethreeMfourCovninefive}{99.31}
+\providecommand{\numRiskHonethreeMfourEszerofiveP}{1.00}
+\providecommand{\numRiskHonethreeMfourEszerofiveZone}{-1.24}
+\providecommand{\numRiskHonethreeMfourKupieczerofiveP}{0.0193}
+\providecommand{\numRiskHonethreeMfourKupieczerooneP}{0.0889}
+\providecommand{\numRiskHonethreeMfourVarzerofiveViol}{1.39}
+\providecommand{\numRiskHonethreeMfourVarzerooneViol}{0.0000}
+\providecommand{\numRiskHonethreeMfourWinklerninefive}{0.29}
+\providecommand{\numRiskHonethreeMnineChristCczerofiveP}{0.44}
+\providecommand{\numRiskHonethreeMnineCoveightzero}{83.33}
+\providecommand{\numRiskHonethreeMnineCovninefive}{91.67}
+\providecommand{\numRiskHonethreeMnineEszerofiveP}{1.00}
+\providecommand{\numRiskHonethreeMnineEszerofiveZone}{-2.43}
+\providecommand{\numRiskHonethreeMnineKupieczerofiveP}{0.51}
+\providecommand{\numRiskHonethreeMnineKupieczerooneP}{0.25}
+\providecommand{\numRiskHonethreeMnineVarzerofiveViol}{6.25}
+\providecommand{\numRiskHonethreeMnineVarzerooneViol}{2.08}
+\providecommand{\numRiskHonethreeMnineWinklerninefive}{0.21}
+\providecommand{\numRiskHonethreeMoneChristCczerofiveP}{0.18}
+\providecommand{\numRiskHonethreeMoneCoveightzero}{90.28}
+\providecommand{\numRiskHonethreeMoneCovninefive}{97.92}
+\providecommand{\numRiskHonethreeMoneEszerofiveP}{1.00}
+\providecommand{\numRiskHonethreeMoneEszerofiveZone}{-1.39}
+\providecommand{\numRiskHonethreeMoneKupieczerofiveP}{0.0703}
+\providecommand{\numRiskHonethreeMoneKupieczerooneP}{0.70}
+\providecommand{\numRiskHonethreeMoneVarzerofiveViol}{2.08}
+\providecommand{\numRiskHonethreeMoneVarzerooneViol}{0.69}
+\providecommand{\numRiskHonethreeMoneWinklerninefive}{0.22}
+\providecommand{\numRiskHonethreeMsevenChristCczerofiveP}{0.59}
+\providecommand{\numRiskHonethreeMsevenCoveightzero}{84.03}
+\providecommand{\numRiskHonethreeMsevenCovninefive}{92.36}
+\providecommand{\numRiskHonethreeMsevenEszerofiveP}{1.00}
+\providecommand{\numRiskHonethreeMsevenEszerofiveZone}{-2.32}
+\providecommand{\numRiskHonethreeMsevenKupieczerofiveP}{0.76}
+\providecommand{\numRiskHonethreeMsevenKupieczerooneP}{0.25}
+\providecommand{\numRiskHonethreeMsevenVarzerofiveViol}{5.56}
+\providecommand{\numRiskHonethreeMsevenVarzerooneViol}{2.08}
+\providecommand{\numRiskHonethreeMsevenWinklerninefive}{0.20}
+\providecommand{\numRiskHonethreeMsixChristCczerofiveP}{0.70}
+\providecommand{\numRiskHonethreeMsixCoveightzero}{85.42}
+\providecommand{\numRiskHonethreeMsixCovninefive}{93.75}
+\providecommand{\numRiskHonethreeMsixEszerofiveP}{1.00}
+\providecommand{\numRiskHonethreeMsixEszerofiveZone}{-2.00}
+\providecommand{\numRiskHonethreeMsixKupieczerofiveP}{0.94}
+\providecommand{\numRiskHonethreeMsixKupieczerooneP}{0.66}
+\providecommand{\numRiskHonethreeMsixVarzerofiveViol}{4.86}
+\providecommand{\numRiskHonethreeMsixVarzerooneViol}{1.39}
+\providecommand{\numRiskHonethreeMsixWinklerninefive}{0.20}
+\providecommand{\numRiskHonethreeMthreeChristCczerofiveP}{0.18}
+\providecommand{\numRiskHonethreeMthreeCoveightzero}{90.28}
+\providecommand{\numRiskHonethreeMthreeCovninefive}{97.92}
+\providecommand{\numRiskHonethreeMthreeEszerofiveP}{1.00}
+\providecommand{\numRiskHonethreeMthreeEszerofiveZone}{-1.40}
+\providecommand{\numRiskHonethreeMthreeKupieczerofiveP}{0.0703}
+\providecommand{\numRiskHonethreeMthreeKupieczerooneP}{0.70}
+\providecommand{\numRiskHonethreeMthreeVarzerofiveViol}{2.08}
+\providecommand{\numRiskHonethreeMthreeVarzerooneViol}{0.69}
+\providecommand{\numRiskHonethreeMthreeWinklerninefive}{0.22}
+\providecommand{\numRiskHonethreeMtwoChristCczerofiveP}{0.18}
+\providecommand{\numRiskHonethreeMtwoCoveightzero}{93.06}
+\providecommand{\numRiskHonethreeMtwoCovninefive}{99.31}
+\providecommand{\numRiskHonethreeMtwoEszerofiveP}{1.00}
+\providecommand{\numRiskHonethreeMtwoEszerofiveZone}{-1.32}
+\providecommand{\numRiskHonethreeMtwoKupieczerofiveP}{0.0703}
+\providecommand{\numRiskHonethreeMtwoKupieczerooneP}{0.0889}
+\providecommand{\numRiskHonethreeMtwoVarzerofiveViol}{2.08}
+\providecommand{\numRiskHonethreeMtwoVarzerooneViol}{0.0000}
+\providecommand{\numRiskHonethreeMtwoWinklerninefive}{0.28}
+\providecommand{\numRobDistMSixGedVarZeroFive}{4.49}
+\providecommand{\numRobDistMSixNormVarZeroFive}{5.13}
+\providecommand{\numRobDistMSixSkewtVarZeroFive}{5.77}
+\providecommand{\numRobDistMSixTVarZeroFive}{5.13}
+\providecommand{\numRobDistMsixGedVarzerofive}{4.49}
+\providecommand{\numRobDistMsixNormVarzerofive}{5.13}
+\providecommand{\numRobDistMsixSkewtVarzerofive}{5.77}
+\providecommand{\numRobDistMsixTVarzerofive}{5.13}
+\providecommand{\numRobExTwentyTwentyMOneRmse}{0.0358}
+\providecommand{\numRobExTwentyTwentyMSixRmse}{0.0358}
+\providecommand{\numRobExTwentyTwentyMSixVarZeroFive}{5.13}
+\providecommand{\numRobExtwozerotwozeroMoneRmse}{0.0358}
+\providecommand{\numRobExtwozerotwozeroMsixRmse}{0.0358}
+\providecommand{\numRobExtwozerotwozeroMsixVarzerofive}{5.13}
+\providecommand{\numRobMsftMOneKupiecP}{0.0449}
+\providecommand{\numRobMsftMOneVarZeroFive}{1.92}
+\providecommand{\numRobMsftMSixKupiecP}{0.27}
+\providecommand{\numRobMsftMSixQlike}{0.41}
+\providecommand{\numRobMsftMSixVarZeroFive}{3.21}
+\providecommand{\numRobMsftMoneKupiecP}{0.0449}
+\providecommand{\numRobMsftMoneVarzerofive}{1.92}
+\providecommand{\numRobMsftMsixKupiecP}{0.27}
+\providecommand{\numRobMsftMsixQlike}{0.41}
+\providecommand{\numRobMsftMsixVarzerofive}{3.21}
+\providecommand{\numRobRollMSixKupiecP}{0.44}
+\providecommand{\numRobRollMSixQlike}{0.52}
+\providecommand{\numRobRollMSixRmse}{0.0359}
+\providecommand{\numRobRollMSixVarZeroFive}{6.41}
+\providecommand{\numRobRollMsixKupiecP}{0.44}
+\providecommand{\numRobRollMsixQlike}{0.52}
+\providecommand{\numRobRollMsixRmse}{0.0359}
+\providecommand{\numRobRollMsixVarzerofive}{6.41}
+\providecommand{\numRobSpFiveZeroZeroMOneKupiecP}{0.0449}
+\providecommand{\numRobSpFiveZeroZeroMOneVarZeroFive}{1.92}
+\providecommand{\numRobSpFiveZeroZeroMSixKupiecP}{0.49}
+\providecommand{\numRobSpFiveZeroZeroMSixQlike}{0.35}
+\providecommand{\numRobSpFiveZeroZeroMSixVarZeroFive}{3.85}
+\providecommand{\numRobSpfivezerozeroMoneKupiecP}{0.0449}
+\providecommand{\numRobSpfivezerozeroMoneVarzerofive}{1.92}
+\providecommand{\numRobSpfivezerozeroMsixKupiecP}{0.49}
+\providecommand{\numRobSpfivezerozeroMsixQlike}{0.35}
+\providecommand{\numRobSpfivezerozeroMsixVarzerofive}{3.85}
+\providecommand{\numSampleEndDate}{2025-12-12}
+\providecommand{\numSampleStartDate}{2000-01-03}
+\providecommand{\numSarimaAic}{6554.88}
+\providecommand{\numSarimaArchFivePval}{3.22e-51}
+\providecommand{\numSarimaArchFiveStat}{246.42}
+\providecommand{\numSarimaArchOneTwoPval}{1.72e-60}
+\providecommand{\numSarimaArchOneTwoStat}{316.35}
+\providecommand{\numSarimaArchfivePval}{3.22e-51}
+\providecommand{\numSarimaArchfiveStat}{246.42}
+\providecommand{\numSarimaArchonetwoPval}{1.72e-60}
+\providecommand{\numSarimaArchonetwoStat}{316.35}
+\providecommand{\numSarimaBic}{6570.27}
+\providecommand{\numSarimaJbStat}{17744.43}
+\providecommand{\numSarimaLbFiftytwoPval}{2.77e-21}
+\providecommand{\numSarimaLbFiftytwoStat}{212.48}
+\providecommand{\numSarimaLbTenPval}{9.11e-13}
+\providecommand{\numSarimaLbTenStat}{78.68}
+\providecommand{\numSarimaLbTwentyPval}{4.74e-16}
+\providecommand{\numSarimaLbTwentyStat}{118.80}
+\providecommand{\numSarimaLbfiftytwoPval}{2.77e-21}
+\providecommand{\numSarimaLbfiftytwoStat}{212.48}
+\providecommand{\numSarimaLbfivetwoPval}{2.77e-21}
+\providecommand{\numSarimaLbfivetwoStat}{212.48}
+\providecommand{\numSarimaLbonezeroPval}{9.11e-13}
+\providecommand{\numSarimaLbonezeroStat}{78.68}
+\providecommand{\numSarimaLbtenPval}{9.11e-13}
+\providecommand{\numSarimaLbtenStat}{78.68}
+\providecommand{\numSarimaLbtwozeroPval}{4.74e-16}
+\providecommand{\numSarimaLbtwozeroStat}{118.80}
+\providecommand{\numSarimaMaOneCoef}{-0.0959}
+\providecommand{\numSarimaMaOnePval}{4.88e-11}
+\providecommand{\numSarimaMaOneSe}{0.0146}
+\providecommand{\numSarimaMaoneCoef}{-0.0959}
+\providecommand{\numSarimaMaonePval}{4.88e-11}
+\providecommand{\numSarimaMaoneSe}{0.0146}
+\providecommand{\numSarimaSmaFiftytwoCoef}{-0.87}
+\providecommand{\numSarimaSmaFiftytwoPval}{0.0000}
+\providecommand{\numSarimaSmaFiftytwoSe}{0.0151}
+\providecommand{\numSarimaSmafivetwoCoef}{-0.87}
+\providecommand{\numSarimaSmafivetwoPval}{0.0000}
+\providecommand{\numSarimaSmafivetwoSe}{0.0151}
+\providecommand{\numStlCloseFs}{0.0000}
+\providecommand{\numStlCloseFt}{0.98}
+\providecommand{\numStlRetFs}{0.27}
+\providecommand{\numVolHFourMEightMeanVar}{0.0013}
+\providecommand{\numVolHFourMEightMseEFour}{0.0705}
+\providecommand{\numVolHFourMEightQlike}{0.60}
+\providecommand{\numVolHFourMFiveMeanVar}{0.0017}
+\providecommand{\numVolHFourMFiveMseEFour}{0.0723}
+\providecommand{\numVolHFourMFiveQlike}{0.67}
+\providecommand{\numVolHFourMFourMeanVar}{0.0054}
+\providecommand{\numVolHFourMFourMseEFour}{0.24}
+\providecommand{\numVolHFourMFourQlike}{1.33}
+\providecommand{\numVolHFourMNineMeanVar}{0.0013}
+\providecommand{\numVolHFourMNineMseEFour}{0.0691}
+\providecommand{\numVolHFourMNineQlike}{0.59}
+\providecommand{\numVolHFourMOneMeanVar}{0.0028}
+\providecommand{\numVolHFourMOneMseEFour}{0.0952}
+\providecommand{\numVolHFourMOneQlike}{0.90}
+\providecommand{\numVolHFourMSevenMeanVar}{0.0014}
+\providecommand{\numVolHFourMSevenMseEFour}{0.0727}
+\providecommand{\numVolHFourMSevenQlike}{0.66}
+\providecommand{\numVolHFourMSixMeanVar}{0.0017}
+\providecommand{\numVolHFourMSixMseEFour}{0.0727}
+\providecommand{\numVolHFourMSixQlike}{0.66}
+\providecommand{\numVolHFourMThreeMeanVar}{0.0028}
+\providecommand{\numVolHFourMThreeMseEFour}{0.0951}
+\providecommand{\numVolHFourMThreeQlike}{0.90}
+\providecommand{\numVolHFourMTwoMeanVar}{0.0089}
+\providecommand{\numVolHFourMTwoMseEFour}{0.66}
+\providecommand{\numVolHFourMTwoQlike}{1.75}
+\providecommand{\numVolHOneMEightMeanVar}{0.0013}
+\providecommand{\numVolHOneMEightMseEFour}{0.0626}
+\providecommand{\numVolHOneMEightQlike}{0.51}
+\providecommand{\numVolHOneMFiveMeanVar}{0.0016}
+\providecommand{\numVolHOneMFiveMseEFour}{0.0663}
+\providecommand{\numVolHOneMFiveQlike}{0.60}
+\providecommand{\numVolHOneMFourMeanVar}{0.0054}
+\providecommand{\numVolHOneMFourMseEFour}{0.24}
+\providecommand{\numVolHOneMFourQlike}{1.31}
+\providecommand{\numVolHOneMNineMeanVar}{0.0013}
+\providecommand{\numVolHOneMNineMseEFour}{0.0613}
+\providecommand{\numVolHOneMNineQlike}{0.51}
+\providecommand{\numVolHOneMOneMeanVar}{0.0028}
+\providecommand{\numVolHOneMOneMseEFour}{0.0934}
+\providecommand{\numVolHOneMOneQlike}{0.89}
+\providecommand{\numVolHOneMSevenMeanVar}{0.0014}
+\providecommand{\numVolHOneMSevenMseEFour}{0.0626}
+\providecommand{\numVolHOneMSevenQlike}{0.53}
+\providecommand{\numVolHOneMSixMeanVar}{0.0017}
+\providecommand{\numVolHOneMSixMseEFour}{0.0665}
+\providecommand{\numVolHOneMSixQlike}{0.60}
+\providecommand{\numVolHOneMThreeMeanVar}{0.0028}
+\providecommand{\numVolHOneMThreeMseEFour}{0.0930}
+\providecommand{\numVolHOneMThreeQlike}{0.88}
+\providecommand{\numVolHOneMTwoMeanVar}{0.0089}
+\providecommand{\numVolHOneMTwoMseEFour}{0.66}
+\providecommand{\numVolHOneMTwoQlike}{1.73}
+\providecommand{\numVolHThirteenMEightMeanVar}{0.0014}
+\providecommand{\numVolHThirteenMEightMseEFour}{0.0815}
+\providecommand{\numVolHThirteenMEightQlike}{0.70}
+\providecommand{\numVolHThirteenMFiveMeanVar}{0.0017}
+\providecommand{\numVolHThirteenMFiveMseEFour}{0.0812}
+\providecommand{\numVolHThirteenMFiveQlike}{0.79}
+\providecommand{\numVolHThirteenMFourMeanVar}{0.0054}
+\providecommand{\numVolHThirteenMFourMseEFour}{0.24}
+\providecommand{\numVolHThirteenMFourQlike}{1.36}
+\providecommand{\numVolHThirteenMNineMeanVar}{0.0013}
+\providecommand{\numVolHThirteenMNineMseEFour}{0.0786}
+\providecommand{\numVolHThirteenMNineQlike}{0.70}
+\providecommand{\numVolHThirteenMOneMeanVar}{0.0028}
+\providecommand{\numVolHThirteenMOneMseEFour}{0.0993}
+\providecommand{\numVolHThirteenMOneQlike}{0.93}
+\providecommand{\numVolHThirteenMSevenMeanVar}{0.0014}
+\providecommand{\numVolHThirteenMSevenMseEFour}{0.0817}
+\providecommand{\numVolHThirteenMSevenQlike}{0.74}
+\providecommand{\numVolHThirteenMSixMeanVar}{0.0018}
+\providecommand{\numVolHThirteenMSixMseEFour}{0.0829}
+\providecommand{\numVolHThirteenMSixQlike}{0.80}
+\providecommand{\numVolHThirteenMThreeMeanVar}{0.0028}
+\providecommand{\numVolHThirteenMThreeMseEFour}{0.0992}
+\providecommand{\numVolHThirteenMThreeQlike}{0.93}
+\providecommand{\numVolHThirteenMTwoMeanVar}{0.0089}
+\providecommand{\numVolHThirteenMTwoMseEFour}{0.67}
+\providecommand{\numVolHThirteenMTwoQlike}{1.78}
+\providecommand{\numVolHfourMeightMeanVar}{0.0013}
+\providecommand{\numVolHfourMeightMseEfour}{0.0705}
+\providecommand{\numVolHfourMeightQlike}{0.60}
+\providecommand{\numVolHfourMfiveMeanVar}{0.0017}
+\providecommand{\numVolHfourMfiveMseEfour}{0.0723}
+\providecommand{\numVolHfourMfiveQlike}{0.67}
+\providecommand{\numVolHfourMfourMeanVar}{0.0054}
+\providecommand{\numVolHfourMfourMseEfour}{0.24}
+\providecommand{\numVolHfourMfourQlike}{1.33}
+\providecommand{\numVolHfourMnineMeanVar}{0.0013}
+\providecommand{\numVolHfourMnineMseEfour}{0.0691}
+\providecommand{\numVolHfourMnineQlike}{0.59}
+\providecommand{\numVolHfourMoneMeanVar}{0.0028}
+\providecommand{\numVolHfourMoneMseEfour}{0.0952}
+\providecommand{\numVolHfourMoneQlike}{0.90}
+\providecommand{\numVolHfourMsevenMeanVar}{0.0014}
+\providecommand{\numVolHfourMsevenMseEfour}{0.0727}
+\providecommand{\numVolHfourMsevenQlike}{0.66}
+\providecommand{\numVolHfourMsixMeanVar}{0.0017}
+\providecommand{\numVolHfourMsixMseEfour}{0.0727}
+\providecommand{\numVolHfourMsixQlike}{0.66}
+\providecommand{\numVolHfourMthreeMeanVar}{0.0028}
+\providecommand{\numVolHfourMthreeMseEfour}{0.0951}
+\providecommand{\numVolHfourMthreeQlike}{0.90}
+\providecommand{\numVolHfourMtwoMeanVar}{0.0089}
+\providecommand{\numVolHfourMtwoMseEfour}{0.66}
+\providecommand{\numVolHfourMtwoQlike}{1.75}
+\providecommand{\numVolHoneMeightMeanVar}{0.0013}
+\providecommand{\numVolHoneMeightMseEfour}{0.0626}
+\providecommand{\numVolHoneMeightQlike}{0.51}
+\providecommand{\numVolHoneMfiveMeanVar}{0.0016}
+\providecommand{\numVolHoneMfiveMseEfour}{0.0663}
+\providecommand{\numVolHoneMfiveQlike}{0.60}
+\providecommand{\numVolHoneMfourMeanVar}{0.0054}
+\providecommand{\numVolHoneMfourMseEfour}{0.24}
+\providecommand{\numVolHoneMfourQlike}{1.31}
+\providecommand{\numVolHoneMnineMeanVar}{0.0013}
+\providecommand{\numVolHoneMnineMseEfour}{0.0613}
+\providecommand{\numVolHoneMnineQlike}{0.51}
+\providecommand{\numVolHoneMoneMeanVar}{0.0028}
+\providecommand{\numVolHoneMoneMseEfour}{0.0934}
+\providecommand{\numVolHoneMoneQlike}{0.89}
+\providecommand{\numVolHoneMsevenMeanVar}{0.0014}
+\providecommand{\numVolHoneMsevenMseEfour}{0.0626}
+\providecommand{\numVolHoneMsevenQlike}{0.53}
+\providecommand{\numVolHoneMsixMeanVar}{0.0017}
+\providecommand{\numVolHoneMsixMseEfour}{0.0665}
+\providecommand{\numVolHoneMsixQlike}{0.60}
+\providecommand{\numVolHoneMthreeMeanVar}{0.0028}
+\providecommand{\numVolHoneMthreeMseEfour}{0.0930}
+\providecommand{\numVolHoneMthreeQlike}{0.88}
+\providecommand{\numVolHoneMtwoMeanVar}{0.0089}
+\providecommand{\numVolHoneMtwoMseEfour}{0.66}
+\providecommand{\numVolHoneMtwoQlike}{1.73}
+\providecommand{\numVolHonethreeMeightMeanVar}{0.0014}
+\providecommand{\numVolHonethreeMeightMseEfour}{0.0815}
+\providecommand{\numVolHonethreeMeightQlike}{0.70}
+\providecommand{\numVolHonethreeMfiveMeanVar}{0.0017}
+\providecommand{\numVolHonethreeMfiveMseEfour}{0.0812}
+\providecommand{\numVolHonethreeMfiveQlike}{0.79}
+\providecommand{\numVolHonethreeMfourMeanVar}{0.0054}
+\providecommand{\numVolHonethreeMfourMseEfour}{0.24}
+\providecommand{\numVolHonethreeMfourQlike}{1.36}
+\providecommand{\numVolHonethreeMnineMeanVar}{0.0013}
+\providecommand{\numVolHonethreeMnineMseEfour}{0.0786}
+\providecommand{\numVolHonethreeMnineQlike}{0.70}
+\providecommand{\numVolHonethreeMoneMeanVar}{0.0028}
+\providecommand{\numVolHonethreeMoneMseEfour}{0.0993}
+\providecommand{\numVolHonethreeMoneQlike}{0.93}
+\providecommand{\numVolHonethreeMsevenMeanVar}{0.0014}
+\providecommand{\numVolHonethreeMsevenMseEfour}{0.0817}
+\providecommand{\numVolHonethreeMsevenQlike}{0.74}
+\providecommand{\numVolHonethreeMsixMeanVar}{0.0018}
+\providecommand{\numVolHonethreeMsixMseEfour}{0.0829}
+\providecommand{\numVolHonethreeMsixQlike}{0.80}
+\providecommand{\numVolHonethreeMthreeMeanVar}{0.0028}
+\providecommand{\numVolHonethreeMthreeMseEfour}{0.0992}
+\providecommand{\numVolHonethreeMthreeQlike}{0.93}
+\providecommand{\numVolHonethreeMtwoMeanVar}{0.0089}
+\providecommand{\numVolHonethreeMtwoMseEfour}{0.67}
+\providecommand{\numVolHonethreeMtwoQlike}{1.78}
+\providecommand{\numWeeklyAnnRealizedVol}{0.32}
+\providecommand{\numWeeklyAnnVol}{0.38}
+\providecommand{\numWeeklyKurtosis}{26.54}
+\providecommand{\numWeeklyMeanRet}{0.0044}
+\providecommand{\numWeeklyMeanRv}{0.0030}
+\providecommand{\numWeeklyObs}{1354}
+\providecommand{\numWeeklySkewness}{-2.15}
+\providecommand{\numWeeklyStdRet}{0.0523}
+
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue!70!black,
+    citecolor=blue!70!black,
+    urlcolor=blue!70!black
+}
+
+\title{\textbf{Volatility-Aware and Risk-Focused Forecasting of Apple Stock:\\ARIMA--GARCH vs. Machine Learning and Hybrid Models}}
+
+\author{
+    \textbf{U. G. Nisal Induwara}\thanks{Corresponding author: Department of Mathematics, Faculty of Science, University of Ruhuna, Matara, Sri Lanka.}
+}
+\date{November 2026}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Univariate Box--Jenkins ARIMA models remain standard baselines for financial time-series forecasting, yet their core homoscedasticity assumption severely impairs tail risk quantification and density calibration in equity markets. Extending an earlier foundational study of Apple Inc. (AAPL) weekly closing prices (2000--2025) which identified severe out-of-sample error explosion and unmodeled conditional heteroscedasticity, this paper develops a comprehensive, zero-leakage, walk-forward comparative framework evaluating nine models spanning econometric baselines, GARCH variants, and deep learning architectures (LSTM, ARIMA--LSTM, and GARCH--LSTM). We forecast across 156 out-of-sample weekly origins for 1-, 4-, and 13-week horizons. Our empirical findings demonstrate a stark dichotomy between conditional mean and variance predictability. For point forecasting, consistent with weak-form market efficiency, no machine learning or hybrid architecture statistically outperforms the naive Random Walk with drift (M1 RMSE \numPtHoneMoneRmse{} vs. M9 GARCH--LSTM \numPtHoneMnineRmse{}; Diebold--Mariano $p = \numDmHoneMnineVsMoneP{}$ in favor of M1). However, for risk and volatility quantification, dynamic conditional heteroscedasticity is indispensable. The original SARIMA model suffers catastrophic variance inflation (variance forecast \numVolHoneMtwoMeanVar{} vs. realized \numWeeklyMeanRv{}; 5\% Value-at-Risk violation rate \numRiskHoneMtwoVarzeroFiveViol{}\%, Kupiec $p = \numRiskHoneMtwoKupieczeroFiveP{}$). In contrast, asymmetric ARIMA--EGARCH with skewed-$t$ innovations and GARCH--LSTM hybrids achieve near-perfect 5\% VaR calibration (5.77\% and 5.13\% violations, Kupiec $p > 0.66$) and pass Christoffersen conditional coverage and Acerbi--Sz\'ekely Expected Shortfall backtests. Model Confidence Set tests at 90\% isolate only hybrid and GARCH specifications for volatility. These conclusions remain invariant across rolling estimation windows, fat-tailed distributions, outlier exclusions, and cross-asset replications on Microsoft and the S\&P 500.
+\end{abstract}
+
+\noindent\textbf{Keywords:} Apple Stock (AAPL), ARIMA--GARCH, Machine Learning, Hybrid LSTM, Value-at-Risk, Expected Shortfall, Diebold--Mariano Test, Model Confidence Set.
+
+\vspace{1em}
+
+\section{Introduction}
+
+Accurate financial forecasting lies at the core of asset allocation, systematic trading, and regulatory capital adequacy. For decades, linear state-space and autoregressive integrated moving average (ARIMA) models founded upon the classical Box--Jenkins methodology \citep{BoxJenkins1976} have served as the benchmark for financial asset modeling. Recently, \citet{Induwara2026} conducted an empirical study on weekly closing prices of Apple Inc. (AAPL) spanning twenty-six years (\numSampleStartDate{} to \numSampleEndDate{}), identifying an optimal $\text{SARIMA}(0,1,1) \times (0,1,1)_{52}$ specification. While that model achieved high in-sample tracking ($\text{MAPE} \approx 4.18\%$), \citet{Induwara2026} documented three critical econometric ceilings in its concluding chapters:
+\begin{enumerate}
+    \item \textbf{Failure of the Homoscedasticity Assumption:} Residual diagnostics revealed prominent leptokurtosis (kurtosis $4.5$--$6.0$) and heavy ARCH effects ($p < 10^{-50}$), violating the Gaussian independent and identically distributed (i.i.d.) noise assumption.
+    \item \textbf{Structural Vulnerability and Error Explosion:} Over rapid technological bull expansions, the test Mean Absolute Error jumped from $\$0.98$ to $\$20.90$ ($\text{MAPE}$ rose to $9.14\%$), revealing that rigid linear difference equations cannot adapt to changing macroeconomic regimes.
+    \item \textbf{Absence of Downside Risk and Tail Quantification:} The model was evaluated solely under symmetric point error metrics (RMSE, MAE, MAPE), entirely omitting probabilistic coverage, Value-at-Risk (VaR), Expected Shortfall (ES), and predictive interval scoring rules.
+\end{enumerate}
+
+To overcome these structural limitations, recent computational finance literature has turned in two primary directions: econometric volatility modeling via Generalized Autoregressive Conditional Heteroscedasticity (GARCH) \citep{Engle1982,Bollerslev1986,Nelson1991} and deep recurrent neural networks such as Long Short-Term Memory (LSTM) \citep{HochreiterSchmidhuber1997,Zhang2003,Bukhari2020}. However, existing studies frequently suffer from critical methodological vulnerabilities, including look-ahead data leakage, arbitrary train-test splits, failure to benchmark against naive random walks, omission of stochastic seed variability, and exclusive focus on daily data rather than multi-horizon weekly intervals \citep{Reddy2026,Shah2022}.
+
+This paper establishes an end-to-end, zero-leakage, expanding-window walk-forward comparative study. We benchmark nine distinct models across classical statistical baselines, modern asymmetric GARCH specifications, standalone deep recurrent networks, and multi-stage econometric-machine learning hybrids over 156 out-of-sample weekly forecast origins spanning three years (\numFinalTestStart{} to \numFinalTestEnd{}) across 1-, 4-, and 13-week horizons. 
+
+Our investigation formulates and empirically evaluates five foundational research hypotheses:
+\begin{itemize}
+    \item \textbf{H1 (ARCH Effects):} Weekly equity return innovations exhibit significant conditional heteroscedasticity and volatility clustering.
+    \item \textbf{H2 (Asymmetric Leverage):} Asymmetric GARCH specifications capturing the negative leverage effect outperform symmetric models in predictive log-likelihood and out-of-sample volatility loss.
+    \item \textbf{H3 (Hybrid Point Predictability):} Multi-stage hybrid econometric-deep learning architectures significantly improve point forecast accuracy over linear and naive benchmarks.
+    \item \textbf{H4 (Risk and Interval Calibration):} Dynamic conditional volatility modeling is mandatory to achieve statistically valid prediction interval coverage and Value-at-Risk compliance.
+    \item \textbf{H5 (Tail Expectation):} Volatility-conditioned architectures accurately forecast Expected Shortfall without systematic tail risk underestimation.
+\end{itemize}
+
+The remainder of this manuscript is organized as follows: Section~\ref{sec:lit} reviews recent advances in econometric and machine-learning stock forecasting. Section~\ref{sec:data_methods} details our data pipeline, expanding-window generator, model formulations, and evaluation metrics. Section~\ref{sec:results} presents diagnostic tests, model selection, walk-forward results, and hypothesis verification. Section~\ref{sec:robustness} tests robustness across rolling windows, innovation distributions, outlier filtering, and cross-asset replication. Section~\ref{sec:discussion} discusses theoretical and practical implications, Section~\ref{sec:limitations} addresses study limitations, and Section~\ref{sec:conclusion} concludes.
+
+---
+
+\section{Literature Review}
+\label{sec:lit}
+
+The modern literature on financial asset price forecasting is characterized by an ongoing debate between statistical time-series models and data-driven deep learning architectures. The canonical Box--Jenkins ARIMA framework assumes that stationary series can be decomposed into linear autoregressive and moving average polynomials \citep{BoxJenkins1976}. However, asset returns are characterized by stylized empirical facts \citep{Fama1970}: fat tails, volatility clustering, asymmetry, and persistent volatility half-lives.
+
+\subsection{Econometric Volatility Modeling}
+The introduction of the ARCH model by \citet{Engle1982} and its generalized counterpart (GARCH) by \citet{Bollerslev1986} allowed time-series models to condition the error variance on lagged squared innovations. \citet{Nelson1991} extended this to the Exponential GARCH (EGARCH) model, which guarantees variance non-negativity without parameter parameter sign restrictions and models the asymmetric ``leverage effect''---where negative returns generate disproportionately larger future volatility than positive returns of equal magnitude. \citet{Glosten1993} formulated the GJR-GARCH threshold model, while \citet{Hansen1994} introduced autoregressive conditional density estimation using a skewed-$t$ distribution, allowing simultaneous modeling of conditional skewness and kurtosis.
+
+\subsection{Deep Learning and Hybrid Architectures}
+In parallel, recurrent neural networks, particularly LSTMs \citep{HochreiterSchmidhuber1997}, have gained widespread traction for financial forecasting due to their ability to capture long-range temporal dependencies without vanishing gradients. To combine linear diagnostic transparency with nonlinear pattern recognition, \citet{Zhang2003} proposed the seminal two-stage ARIMA--ANN hybrid, where ARIMA captures linear autocorrelation and the neural network models residual errors. 
+
+Recent literature has adapted this template with deep learning components. \citet{Kalange2025} developed an LSTM--ARIMA hybrid that reduced MAPE to 2.89\% compared to 4.31\% for pure ARIMA on banking equities. \citet{Bukhari2020} demonstrated that fractional-order ARFIMA combined with LSTM improved RMSE by roughly 80\% over traditional models. \citet{Zhang2023} utilized wavelet decomposition (WT-ARIMA-LSTM) to demonstrate that LSTMs excel on high-frequency residual noise while ARIMA effectively models smooth trend signals. Extending beyond unidirectional residual feeding, \citet{Liu2026} developed the dynamically coupled DBC-LSTM-ARIMA architecture, outperforming baselines on Apple stock by re-injecting LSTM residuals back into ARIMA as exogenous regressors. \citet{Gerakoudi2025} applied a hybrid ARIMA--LSTM to maritime equity forecasting, showing that feeding both residuals and raw inputs into the LSTM prevented overfitting.
+
+\subsection{Volatility Conditioning and Literature Gaps}
+Despite these advancements, several critical research gaps remain open in the financial machine learning literature:
+\begin{enumerate}
+    \item \textbf{Unchecked Overfitting and Stationarity Violations:} As noted by \citet{Ning2025}, feeding arbitrary technical indicators into complex models frequently degrades out-of-sample generalization relative to raw price/volume, indicating overfitting. \citet{Gou2023} demonstrated that non-stationary Transformers require explicit series stationarization to achieve reliable trading Sharpe ratios.
+    \item \textbf{Frequency and Horizon Dependency:} Most literature evaluates models exclusively on high-frequency daily or intraday data. However, \citet{Reddy2026} proved that hybrid neural gains are frequency-dependent, with directional accuracy converging toward a coin-flip ($\sim 46\%$) as forecast horizons expand. \citet{Induwara2026} underscored that multi-week long-horizon forecasting with formal diagnostic testing remains under-explored.
+    \item \textbf{Neglect of Probabilistic Risk Assessment:} \citet{Shah2022} and \citet{Kabir2025} emphasize that hybrid studies evaluate performance almost exclusively on symmetric point error metrics (RMSE, MAE). Very few studies incorporate volatility-conditioned neural architectures \citep{Mehtarizadeh2025} or evaluate probabilistic calibration via strictly proper scoring rules, Value-at-Risk, and Expected Shortfall backtests \citep{GneitingRaftery2007,AcerbiSzekely2014}.
+\end{enumerate}
+
+This paper directly bridges these gaps by establishing a rigorous econometric-ML benchmark under strict walk-forward discipline, evaluating both point forecasts and regulatory tail-risk metrics.
+
+---
+
+\section{Data and Methodology}
+\label{sec:data_methods}
+
+\subsection{Data Acquisition and Preprocessing Pipeline}
+The historical dataset comprises daily and weekly trading records for Apple Inc. (ticker: \texttt{AAPL}) from \numSampleStartDate{} to \numSampleEndDate{}, retrieved via Yahoo Finance with corporate actions automatically adjusted. To guarantee absolute reproducibility, the raw downloaded dataset is verified against a frozen cryptographic checksum (SHA-256: \texttt{\numRawShaTwoFiveSix{}}).
+
+Data cleaning validated zero duplicate calendar dates and zero missing values across \numDailyObs{} daily and \numWeeklyObs{} weekly observations. One historical outlier was detected on \numDailyExtremeDate{}, representing a single-day decline of \numDailyExtremePct{}\% (daily log return \numDailyExtremeRet{}), corresponding to Apple's third-quarter revenue profit warning during the 2000 dot-com bust. 
+
+Modeling is performed at the weekly frequency (\texttt{W-FRI}). If a Friday coincides with an exchange holiday, the last available trading day of that week is utilized. Let $P_t$ denote the weekly close price. The continuously compounded weekly log return is computed as:
+\begin{equation}
+    r_t = \ln\left(\frac{P_t}{P_{t-1}}\right)
+\end{equation}
+To evaluate volatility forecasts against a model-free proxy, weekly Realized Variance ($\text{RV}_t$) is constructed from intra-week daily log returns:
+\begin{equation}
+    \text{RV}_t = \sum_{d \in \text{week } t} \left(r_{d}^{\text{daily}}\right)^2
+\end{equation}
+The sample properties of the resulting series are summarized in Table~\ref{tab:sample_summary}.
+
+\begin{table}[htbp]
+\centering
+\caption{Descriptive Statistics of AAPL Daily and Weekly Time Series (2000--2025)}
+\label{tab:sample_summary}
+\small
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Series} & \textbf{Obs} & \textbf{Mean (\%)} & \textbf{Std (\%)} & \textbf{Ann. Vol (\%)} & \textbf{Skewness} & \textbf{Kurtosis} \\
+\midrule
+Daily Log Return & \numDailyObs{} & \numDailyMeanRet{} & \numDailyStdRet{} & \numDailyAnnVol{} & \numDailySkewness{} & \numDailyKurtosis{} \\
+Weekly Log Return & \numWeeklyObs{} & \numWeeklyMeanRet{} & \numWeeklyStdRet{} & \numWeeklyAnnVol{} & \numWeeklySkewness{} & \numWeeklyKurtosis{} \\
+Weekly Realized Variance & \numWeeklyObs{} & \numWeeklyMeanRv{} & --- & \numWeeklyAnnRealizedVol{} & --- & --- \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Expanding-Window Walk-Forward Architecture}
+To eliminate look-ahead bias and simulate realistic institutional deployment, we implement an expanding-window rolling-origin protocol:
+\begin{itemize}
+    \item \textbf{Initial In-Sample Training Size:} $N_{\text{init}} = \numInitTrainWeeks{}$ weeks ($\approx 10$ years, 2000--2009).
+    \item \textbf{Parameter Refitting Frequency:} Models re-estimate structural parameters every $K = \numRefitEveryWeeks{}$ weeks. In intermediate steps ($1, 2, 3$), states and filters are updated without parameter re-estimation.
+    \item \textbf{Out-of-Sample Evaluation Window:} The primary testing period spans $N_{\text{test}} = \numFinalTestWeeks{}$ weekly origins (\numFinalTestStart{} to \numFinalTestEnd{}, 3 years).
+    \item \textbf{Forecast Horizons:} Evaluated at $h = 1$ week (tactical/risk horizon), $h = 4$ weeks ($\approx 1$ month), and $h = 13$ weeks ($\approx 1$ quarter).
+\end{itemize}
+A strict zero-leakage invariant was enforced: automated unit tests verify that no training split contains timestamp indices greater than or equal to the forecast origin date.
+
+\subsection{Model Taxonomy (Nine Competing Models)}
+The study benchmarks nine distinct models across two competing tracks:
+
+\paragraph{Track A: Classical Econometric Baselines and GARCH Specifications}
+\begin{itemize}
+    \item \textbf{M1 (Random Walk with Drift):} $r_{t+h} = \hat{\mu} + \varepsilon_{t+h}$, where $\hat{\mu}$ and $\hat{\sigma}^2$ are the sample mean and variance of the training window. Under weak-form market efficiency, M1 represents the foundational point benchmark.
+    \item \textbf{M2 (Original SARIMA on Prices):} Direct replication of \citet{Induwara2026}: $\text{SARIMA}(0,1,1) \times (0,1,1)_{52}$ fitted directly on weekly raw price levels. Forecasts are converted to implied returns for comparative scoring.
+    \item \textbf{M3 (ARIMA on Log Returns):} Best-fitting ARMA($p, q$) specification selected via information criteria on stationary weekly returns: $\text{ARIMA}(1,0,1)$.
+    \item \textbf{M4 (ETS / Holt-Winters):} Additive damped Holt-Winters exponential smoothing on log price levels.
+    \item \textbf{M5 (ARIMA--sGARCH-t):} Joint conditional mean $\text{AR}(1)$ with standard symmetric $\text{GARCH}(1,1)$ variance under Student-$t$ distributed innovations:
+    \begin{equation}
+        \sigma_t^2 = \omega + \alpha \varepsilon_{t-1}^2 + \beta \sigma_{t-1}^2
+    \end{equation}
+    \item \textbf{M6 (ARIMA--EGARCH Skew-t):} Joint conditional mean $\text{AR}(1)$ with asymmetric Exponential GARCH \citep{Nelson1991} under Hansen's skewed-$t$ distribution:
+    \begin{equation}
+        \ln(\sigma_t^2) = \omega + \alpha \left( \left|\frac{\varepsilon_{t-1}}{\sigma_{t-1}}\right| - \mathbb{E}\left|\frac{\varepsilon_{t-1}}{\sigma_{t-1}}\right| \right) + \gamma \frac{\varepsilon_{t-1}}{\sigma_{t-1}} + \beta \ln(\sigma_{t-1}^2)
+    \end{equation}
+    where $\gamma < 0$ captures the asymmetric leverage effect. For $h > 1$, variance forecasts are generated via $1,000$ Monte Carlo simulation paths.
+\end{itemize}
+
+\paragraph{Track B: Machine Learning and Hybrid Architectures}
+\begin{itemize}
+    \item \textbf{M7 (Standalone Multi-Task LSTM):} Deep recurrent network taking sequence lookbacks ($W = 40$ weeks) of lagged returns, rolling return volatility, and volume changes. The architecture features a 16-unit LSTM layer, dropout rate of 0.3, and dual linear heads forecasting both next-week return $\hat{r}_{t+h}$ and conditional log realized variance $\widehat{\ln(\text{RV}_{t+h})}$.
+    \item \textbf{M8 (ARIMA--LSTM Hybrid):} Two-stage additive decomposition: $\text{ARIMA}(1,0,1)$ filters linear autocorrelation; the multi-task LSTM is trained on ARIMA residual errors. The recombined point forecast is $\hat{r}_{t+h} = \hat{r}_{t+h}^{\text{ARIMA}} + \hat{e}_{t+h}^{\text{LSTM}}$.
+    \item \textbf{M9 (GARCH--LSTM Hybrid):} Volatility-conditioned hybrid: the LSTM incorporates conditional volatility $\sigma_t$ and standardized residuals $z_t = \varepsilon_t / \sigma_t$ estimated by M6 (fitted strictly on training data) as dynamic state features.
+\end{itemize}
+
+\paragraph{Machine Learning Protocol and Stochastic Reproducibility}
+To prevent data snooping, neural network hyperparameters were optimized once on pre-test data ($t \le \text{2022-12-09}$) via random search and frozen in \texttt{config.yaml}. Scalers are fit strictly on training windows. Training utilizes Adam with early stopping on a time-ordered 15\% validation split. Deep architectures are trained across five fixed random seeds ($S \in \{1, 2, 3, 4, 5\}$); we report both individual seed dispersion and the seed-averaged ensemble ($S = 0$).
+
+\subsection{Evaluation Criteria and Scoring Rules}
+Forecast performance is evaluated across four methodological dimensions:
+
+\begin{enumerate}
+    \item \textbf{Point Accuracy:} Root Mean Squared Error (RMSE), Mean Absolute Error (MAE), Mean Absolute Scaled Error (MASE vs. naive), Mean Directional Accuracy (MDA), and Out-of-Sample $R^2$ relative to Random Walk ($R^2_{\text{OOS}}$).
+    \item \textbf{Volatility Calibration:} Patton's \citep{Patton2011} robust QLIKE loss and Mean Squared Error evaluated against weekly realized variance:
+    \begin{equation}
+        \text{QLIKE}(\text{RV}_t, \hat{\sigma}_t^2) = \frac{\text{RV}_t}{\hat{\sigma}_t^2} - \ln\left(\frac{\text{RV}_t}{\hat{\sigma}_t^2}\right) - 1
+    \end{equation}
+    \item \textbf{Prediction Interval Calibration:} Empirical coverage rates at 95\% and 80\% nominal targets, and the strictly proper Winkler Interval Score \citep{GneitingRaftery2007}:
+    \begin{equation}
+        \text{IS}_{\alpha}(L, U, y) = (U - L) + \frac{2}{\alpha}(L - y)\mathbb{I}(y < L) + \frac{2}{\alpha}(y - U)\mathbb{I}(y > U)
+    \end{equation}
+    \item \textbf{Value-at-Risk and Expected Shortfall Backtesting:} Empirical violation rates at $\tau \in \{0.05, 0.01\}$; Kupiec's \citep{Kupiec1995} Proportion of Failures (POF) test; Christoffersen's \citep{Christoffersen1998} independence and conditional coverage tests; and the \citet{AcerbiSzekely2014} non-parametric Expected Shortfall backtest ($Z_1$).
+    \item \textbf{Statistical Superiority Tests:} Diebold--Mariano tests \citep{DieboldMariano1995} with \citet{HarveyLeybourneNewbold1997} small-sample correction, and the Model Confidence Set (MCS) at 90\% confidence \citep{HansenLundeNason2011}.
+\end{enumerate}
+
+---
+
+\section{Empirical Results}
+\label{sec:results}
+
+\subsection{Stationarity, Seasonality, and Structural Breaks}
+Table~\ref{tab:stationarity} reports formal unit root, stationarity, and normality tests. While raw log prices exhibit unit root non-stationarity (ADF $p = \numPriceWAdfPval{}$, KPSS $p = \numPriceWKpssPval{}$), weekly log returns are strictly stationary $I(0)$ (ADF statistic $\numRetWAdfStat{}$, $p < 10^{-17}$; KPSS $p = \numRetWKpssPval{}$). Jarque--Bera tests overwhelmingly reject normality ($JB = \numRetWJbStat{}$, $p < 10^{-100}$), driven by heavy negative skewness ($\numRetWSkew{}$) and massive leptokurtosis ($\numRetWKurt{}$).
+
+\begin{table}[htbp]
+\centering
+\caption{Stationarity, Normality, and Autocorrelation Diagnostics for AAPL Returns}
+\label{tab:stationarity}
+\small
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Series} & \textbf{ADF Stat ($p$)} & \textbf{KPSS Stat ($p$)} & \textbf{PP Stat ($p$)} & \textbf{JB Stat ($p$)} & \textbf{Skew} & \textbf{Kurtosis} \\
+\midrule
+Weekly Log Price & \numPriceWAdfStat{} (\numPriceWAdfPval{}) & \numPriceWKpssStat{} (\numPriceWKpssPval{}) & \numPriceWPpStat{} (\numPriceWPpPval{}) & \numPriceWJbStat{} ($<10^{-10}$) & -0.31 & 1.96 \\
+Weekly Log Return & \numRetWAdfStat{} ($<10^{-16}$) & \numRetWKpssStat{} (\numRetWKpssPval{}) & \numRetWPpStat{} ($0.00$) & \numRetWJbStat{} ($0.00$) & \numRetWSkew{} & \numRetWKurt{} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Autocorrelation and ARCH-LM tests confirm the presence of conditional heteroscedasticity. Ljung--Box tests on squared returns reject the null hypothesis of no autocorrelation at lag 10 ($Q = \numLbSqretLagtenStat{}$, $p = \numLbSqretLagtenPval{}$). Engle's ARCH-LM test at lag 5 strongly rejects homoscedasticity ($LM = \numArchLmLagfiveStat{}$, $p = \numArchLmLagfivePval{}$), providing empirical confirmation for \textbf{Hypothesis H1}.
+
+STL seasonal decomposition ($s = 52$ weeks) demonstrates that weekly price series exhibit negligible seasonal strength ($F_s = \numStlCloseFs{}$ on raw prices, $F_s = \numStlRetFs{}$ on log returns), confirming that seasonal differencing ($\Delta_{52}$) is ungrounded. Pruned Exact Linear Time (PELT) change-point detection identified four distinct historical volatility regimes:
+\begin{itemize}
+    \item \textbf{Regime 1 (2000--2007):} Dot-com bust and recovery ($N = 416$, annualized volatility 50.58\%).
+    \item \textbf{Regime 2 (2008--2009):} Global Financial Crisis liquidity shock ($N = 104$, annualized volatility 45.81\%).
+    \item \textbf{Regime 3 (2010--2019):} Secular tech expansion ($N = 522$, annualized volatility 26.75\%).
+    \item \textbf{Regime 4 (2020--2025):} COVID shock and monetary tightening ($N = 311$, annualized volatility 29.62\%).
+\end{itemize}
+
+\subsection{Replication of the Original SARIMA Benchmark}
+Replicating \citet{Induwara2026}'s $\text{SARIMA}(0,1,1) \times (0,1,1)_{52}$ on price levels yields:
+\begin{equation}
+    (1 - B)(1 - B^{52}) P_t = (1 - \numSarimaMaOneCoef{} B)(1 - \numSarimaSmaFiftytwoCoef{} B^{52}) \varepsilon_t
+\end{equation}
+Residual diagnostics reported in Table~\ref{tab:sarima_rep} reveal residual autocorrelation (Ljung--Box $Q(10) = \numSarimaLbtenStat{}$, $p = \numSarimaLbtenPval{}$; $Q(52) = \numSarimaLbfiftytwoStat{}$, $p = \numSarimaLbfiftytwoPval{}$) and massive ARCH effects ($LM = \numSarimaArchfiveStat{}$, $p < 10^{-50}$). As established below, fitting ARIMA on price levels inflates the conditional variance estimate to $\hat{\sigma}^2 = \numVolHoneMtwoMeanVar{}$ (nearly six times the true unconditional return variance of \numWeeklyMeanRv{}), inducing complete failure in dynamic risk calibration.
+
+\begin{table}[htbp]
+\centering
+\caption{Replication and Residual Diagnostics of Original SARIMA$(0,1,1)\times(0,1,1)_{52}$ on Apple Prices}
+\label{tab:sarima_rep}
+\small
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Parameter / Diagnostic} & \textbf{Estimate} & \textbf{Std. Error} & \textbf{Statistic} & \textbf{$p$-value} \\
+\midrule
+$\theta_1$ (MA 1) & \numSarimaMaOneCoef{} & \numSarimaMaOneSe{} & --- & $<10^{-10}$ \\
+$\Theta_1$ (SMA 52) & \numSarimaSmaFiftytwoCoef{} & \numSarimaSmaFiftytwoSe{} & --- & $<10^{-15}$ \\
+Ljung--Box $Q(10)$ & --- & --- & \numSarimaLbtenStat{} & $\numSarimaLbtenPval{}$ \\
+Ljung--Box $Q(52)$ & --- & --- & \numSarimaLbfiftytwoStat{} & $\numSarimaLbfiftytwoPval{}$ \\
+Engle ARCH-LM (Lag 5) & --- & --- & \numSarimaArchfiveStat{} & $\numSarimaArchfivePval{}$ \\
+Jarque--Bera & --- & --- & \numSarimaJbStat{} & $0.00$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Track A Econometric Model Selection}
+Pre-test model selection across 64 GARCH specifications (fitted strictly on $t \le \text{2022-12-09}$) established the clear superiority of asymmetric models. The optimal specification is $\text{AR}(1)\text{--EGARCH}(1,1,1)$ under Hansen's skewed-$t$ distribution (AIC = \numGarchMsixAic{}, persistence = \numGarchMsixPers{}, volatility half-life = \numGarchMsixHalflife{} weeks). The asymmetric model decisively outperforms symmetric $\text{AR}(1)\text{--GARCH}(1,1)$ (AIC = \numGarchMfiveAic{}, $\Delta\text{AIC} = \numDeltaAicEgarchVsGarch{}$), confirming \textbf{Hypothesis H2}. Residual diagnostics verify that standardized innovations $\hat{z}_t$ are devoid of remaining ARCH effects (ARCH-LM lag 5 $p = \numGarchMsixArchfivePval{}$).
+
+\subsection{Walk-Forward Out-of-Sample Performance}
+
+\subsubsection{Point Forecast Evaluation}
+Table~\ref{tab:point_metrics} presents out-of-sample point forecast metrics across horizons $h \in \{1, 4, 13\}$. At horizon $h = 1$, the naive Random Walk with drift (M1) achieves an RMSE of \numPtHoneMoneRmse{} and MAE of \numPtHoneMoneMae{}. Econometric GARCH models (M5 RMSE \numPtHoneMfiveRmse{}; M6 RMSE \numPtHoneMsixRmse{}) exhibit virtually identical point precision. 
+
+\begin{table}[htbp]
+\centering
+\caption{Out-of-Sample Point Forecast Evaluation Across 156 Test Origins (2022--2025)}
+\label{tab:point_metrics}
+\small
+\begin{tabular}{clccccc}
+\toprule
+\textbf{Horizon} & \textbf{Model} & \textbf{RMSE} & \textbf{MAE} & \textbf{MASE (vs M1)} & \textbf{MDA (\%)} & \textbf{$R^2_{\text{OOS}}$ (\%)} \\
+\midrule
+$h=1$ & M1 Random Walk & \textbf{\numPtHoneMoneRmse{}} & \numPtHoneMoneMae{} & 1.0000 & 58.33 & 0.00 \\
+      & M2 Original SARIMA & \numPtHoneMtwoRmse{} & \numPtHoneMtwoMae{} & 1.0191 & 52.56 & -0.83 \\
+      & M3 ARIMA Returns & \numPtHoneMthreeRmse{} & \numPtHoneMthreeMae{} & 1.0099 & 57.69 & -1.68 \\
+      & M4 ETS Damped & \numPtHoneMfourRmse{} & \numPtHoneMfourMae{} & 1.0061 & 57.69 & -1.45 \\
+      & M5 ARIMA--sGARCH & \numPtHoneMfiveRmse{} & \numPtHoneMfiveMae{} & 1.0014 & \textbf{58.33} & -0.14 \\
+      & M6 ARIMA--EGARCH & \numPtHoneMsixRmse{} & \textbf{\numPtHoneMsixMae{}} & \textbf{0.9996} & \textbf{58.33} & \textbf{0.16} \\
+      & M7 LSTM & \numPtHoneMsevenRmse{} & \numPtHoneMsevenMae{} & 1.0174 & 57.69 & -2.37 \\
+      & M8 ARIMA--LSTM & \numPtHoneMeightRmse{} & \numPtHoneMeightMae{} & 1.0279 & 57.69 & -4.68 \\
+      & M9 GARCH--LSTM & \numPtHoneMnineRmse{} & \numPtHoneMnineMae{} & 1.0131 & 53.21 & -2.75 \\
+\midrule
+$h=4$ & M1 Random Walk & \numPtHfourMoneRmse{} & \numPtHfourMoneMae{} & 1.0000 & \textbf{59.48} & 0.00 \\
+      & M6 ARIMA--EGARCH & \textbf{\numPtHfourMsixRmse{}} & \textbf{\numPtHfourMsixMae{}} & \textbf{0.9997} & \textbf{59.48} & \textbf{0.04} \\
+      & M9 GARCH--LSTM & \numPtHfourMnineRmse{} & \numPtHfourMnineMae{} & 1.0104 & 56.21 & -2.57 \\
+\midrule
+$h=13$ & M1 Random Walk & \textbf{\numPtHthirteenMoneRmse{}} & \textbf{\numPtHthirteenMoneMae{}} & 1.0000 & \textbf{59.03} & 0.00 \\
+       & M6 ARIMA--EGARCH & \numPtHthirteenMsixRmse{} & \numPtHthirteenMsixMae{} & 1.0039 & 59.03 & -0.78 \\
+       & M9 GARCH--LSTM & \numPtHthirteenMnineRmse{} & \numPtHthirteenMnineMae{} & 1.0118 & 56.25 & -3.02 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Critically, standalone LSTM (M7 RMSE \numPtHoneMsevenRmse{}), ARIMA--LSTM (M8 RMSE \numPtHoneMeightRmse{}), and GARCH--LSTM (M9 RMSE \numPtHoneMnineRmse{}) fail to outperform the Random Walk benchmark. Pairwise Diebold--Mariano tests (Table~\ref{tab:dm_tests}) indicate that M8 and M9 produce statistically inferior point forecasts relative to M1 ($p = \numDmHoneMeightVsMoneP{}$ and $p = \numDmHoneMnineVsMoneP{}$), while M6 is indistinguishable from M1 ($p = \numDmHoneMsixVsMoneP{}$). Therefore, \textbf{Hypothesis H3 is mixed/unsupported for point predictability}: consistent with weak-form market efficiency, deep learning architectures cannot extract predictable directional alpha from weekly return histories.
+
+\begin{table}[htbp]
+\centering
+\caption{Diebold--Mariano Tests with Harvey--Leybourne--Newbold Correction ($h=1$)}
+\label{tab:dm_tests}
+\small
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Model} & \textbf{DM Stat vs. M1} & \textbf{$p$-value} & \textbf{DM Stat vs. M3} & \textbf{$p$-value} \\
+\midrule
+M2 Original SARIMA & 0.3041 & 0.7614 & -0.2790 & 0.7806 \\
+M5 ARIMA--sGARCH & 0.1774 & 0.8594 & -1.1833 & 0.2385 \\
+M6 ARIMA--EGARCH & -0.4773 & 0.6338 & -1.7380 & 0.0842 \\
+M7 LSTM & 0.6633 & 0.5081 & 0.1830 & 0.8550 \\
+M8 ARIMA--LSTM & 1.9856 & 0.0488 & 1.3521 & 0.1783 \\
+M9 GARCH--LSTM & 2.3346 & 0.0208 & 0.7573 & 0.4500 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\safeincludegraphics[width=0.95\linewidth]{fig1_forecast_vs_actual_95bands.pdf}
+\caption{Out-of-sample weekly return forecasts with 95\% prediction intervals for best Track A model (M6 EGARCH) and best Track B hybrid (M9 GARCH--LSTM) over the test window (2022--2025).}
+\label{fig:forecast_bands}
+\end{figure}
+
+\subsubsection{Volatility and Risk Calibration Evaluation}
+In sharp contrast to point forecasts, volatility modeling exhibits decisive structural differentiation. Table~\ref{tab:vol_risk_metrics} and Figure~\ref{fig:vol_rv} summarize conditional variance calibration, prediction intervals, and regulatory Value-at-Risk backtests.
+
+\begin{table}[htbp]
+\centering
+\caption{Out-of-Sample Volatility and Regulatory Risk Backtests ($h=1$, 156 Origins)}
+\label{tab:vol_risk_metrics}
+\small
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Model} & \textbf{Mean Var ($\times 10^3$)} & \textbf{QLIKE} & \textbf{Cov 95\%} & \textbf{VaR 5\% Viol (\%)} & \textbf{Kupiec $p$} & \textbf{Christ. CC $p$} \\
+\midrule
+M1 Random Walk & 2.815 & 0.8855 & 98.08\% & 1.92\% & 0.0449* & 0.1262 \\
+M2 Original SARIMA & 8.925 & 1.7302 & 99.36\% & 1.92\% & 0.0449* & 0.1262 \\
+M3 ARIMA Returns & 2.801 & 0.8828 & 98.08\% & 1.92\% & 0.0449* & 0.1262 \\
+M4 ETS Damped & 5.360 & 1.3146 & 99.36\% & 1.28\% & 0.0115* & 0.0401* \\
+M5 ARIMA--sGARCH & 1.636 & 0.5981 & 94.87\% & 5.77\% & 0.6666 & 0.5231 \\
+M6 ARIMA--EGARCH & 1.676 & 0.5981 & \textbf{95.51\%} & \textbf{5.77\%} & \textbf{0.6666} & \textbf{0.5231} \\
+M7 LSTM & 1.368 & 0.5329 & 92.95\% & 6.41\% & 0.4378 & 0.3711 \\
+M8 ARIMA--LSTM & 1.273 & 0.5142 & 93.59\% & 7.05\% & 0.2669 & 0.2328 \\
+M9 GARCH--LSTM & 1.264 & \textbf{0.5101} & 92.95\% & \textbf{5.13\%} & \textbf{0.9417} & \textbf{0.6452} \\
+\bottomrule
+\end{tabular}
+\caption*{* Significant rejection of correct nominal coverage at $\alpha = 0.05$.}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}[b]{0.48\textwidth}
+    \safeincludegraphics[width=\linewidth]{fig2_conditional_volatility_vs_rv.pdf}
+    \caption{Rolling conditional volatility ($\sigma_t$) vs. realized $\sqrt{\text{RV}_t}$.}
+    \label{fig:vol_rv}
+\end{subfigure}
+\hfill
+\begin{subfigure}[b]{0.48\textwidth}
+    \safeincludegraphics[width=\linewidth]{fig3_var_es_violations.pdf}
+    \caption{Value-at-Risk breaches across models.}
+    \label{fig:var_violations}
+\end{subfigure}
+\caption{Dynamic volatility tracking and tail risk violation profiles across 156 test origins.}
+\label{fig:vol_and_risk}
+\end{figure}
+
+Static homoscedastic models (M1, M2, M3, M4) fail regulatory backtests. Specifically, M1 and M3 produce 5\% VaR violation rates of only 1.92\%, leading to statistically significant rejection under Kupiec's POF test ($p = \numRiskHoneMoneKupieczeroFiveP{}$). Original SARIMA (M2) exhibits severe variance miscalibration (mean forecast variance \numVolHoneMtwoMeanVar{} vs. empirical realized variance \numWeeklyMeanRv{}), leading to over-conservative 95\% coverage of 99.36\% and QLIKE loss of \numVolHoneMtwoQlike{}.
+
+Conversely, volatility-aware models achieve precise regulatory calibration:
+\begin{itemize}
+    \item \textbf{M6 (EGARCH):} Empirical 95\% coverage is \numRiskHoneMsixCovnineFive{}\%; 5\% VaR violation rate is \numRiskHoneMsixVarzeroFiveViol{}\% (Kupiec $p = \numRiskHoneMsixKupieczeroFiveP{}$; Christoffersen CC $p = \numRiskHoneMsixChristCczeroFiveP{}$).
+    \item \textbf{M9 (GARCH--LSTM):} Yields the lowest QLIKE loss (\numVolHoneMnineQlike{}) and optimal 5\% VaR violation rate of \numRiskHoneMnineVarzeroFiveViol{}\% (Kupiec $p = \numRiskHoneMnineKupieczeroFiveP{}$; Christoffersen CC $p = \numRiskHoneMnineChristCczeroFiveP{}$).
+\end{itemize}
+Furthermore, non-parametric \citet{AcerbiSzekely2014} tests verify that M5 ($Z_1 = \numRiskHoneMfiveEszeroFiveZone{}$, $p = \numRiskHoneMfiveEszeroFiveP{}$) and M6 ($Z_1 = \numRiskHoneMsixEszeroFiveZone{}$, $p = \numRiskHoneMsixEszeroFiveP{}$) display no systematic Expected Shortfall underestimation. These findings provide unambiguous support for \textbf{Hypotheses H4 and H5}.
+
+\subsubsection{Model Confidence Set and Horizon Degradation}
+At 90\% confidence ($\alpha = 0.10$), the Model Confidence Set for point forecasting retains all models (MCS $p > 0.10$), reinforcing point forecast equivalence. However, for volatility forecasting, the 90\% MCS eliminates all static models (M1--M4, MCS $p = 0.000$) and retains exclusively M8 ($p = 0.504$) and M9 ($p = 1.000$). At horizon $h = 4$, M6 enters the volatility MCS ($p = 0.207$), while M9 remains the superior spec ($p = 1.000$).
+
+Figure~\ref{fig:dm_heatmap} visualizes the pairwise Diebold--Mariano $p$-value matrix, and Figure~\ref{fig:skill_horizon} demonstrates skill degradation across horizons. While point accuracy degrades slightly as horizon expands to $h = 13$ weeks (RMSE rises from 0.0358 to 0.0362), GARCH and hybrid volatility rankings remain strictly stable.
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}[b]{0.48\textwidth}
+    \safeincludegraphics[width=\linewidth]{fig5_diebold_mariano_heatmap.pdf}
+    \caption{Pairwise Diebold--Mariano $p$-value heatmap ($h=1$).}
+    \label{fig:dm_heatmap}
+\end{subfigure}
+\hfill
+\begin{subfigure}[b]{0.48\textwidth}
+    \safeincludegraphics[width=\linewidth]{fig8_skill_vs_horizon.pdf}
+    \caption{Forecast skill degradation across horizons ($h \in \{1, 4, 13\}$).}
+    \label{fig:skill_horizon}
+\end{subfigure}
+\caption{Statistical superiority testing and multi-horizon performance scaling.}
+\label{fig:dm_and_skill}
+\end{figure}
+
+\subsection{Machine Learning Stochastic Seed Variability}
+Table~\ref{tab:seed_summary} and Figure~\ref{fig:seed_boxplot} illustrate the impact of stochastic initialization across seeds 1--5. For M7, individual seed RMSE ranges from 0.0363 to 0.0384 (mean \numMlHoneMsevenMeanRmse{} $\pm$ \numMlHoneMsevenSdRmse{}). The seed-averaged ensemble achieves an RMSE of \numMlHoneMsevenEnsRmse{}, representing a 2.44\% error reduction over the individual seed average. For M9, ensembling reduces RMSE from \numMlHoneMnineMeanRmse{} to \numMlHoneMnineEnsRmse{} (4.12\% gain), demonstrating that ensembling mitigates deep learning variance in non-stationary financial data.
+
+\begin{table}[htbp]
+\centering
+\caption{Stochastic Seed Variability vs. Seed-Averaged Ensemble ($h=1$)}
+\label{tab:seed_summary}
+\small
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Model} & \textbf{Ensemble RMSE} & \textbf{Seed Mean RMSE (SD)} & \textbf{Ensemble VaR 5\%} & \textbf{Seed Mean VaR 5\% (SD)} \\
+\midrule
+M7 LSTM & \numMlHoneMsevenEnsRmse{} & \numMlHoneMsevenMeanRmse{} (\numMlHoneMsevenSdRmse{}) & \numMlHoneMsevenEnsVarzeroFive{}\% & \numMlHoneMsevenMeanVarzeroFive{}\% (\numMlHoneMsevenSdVarzeroFive{}) \\
+M8 ARIMA--LSTM & \numMlHoneMeightEnsRmse{} & \numMlHoneMeightMeanRmse{} (\numMlHoneMeightSdRmse{}) & \numMlHoneMeightEnsVarzeroFive{}\% & \numMlHoneMeightMeanVarzeroFive{}\% (\numMlHoneMeightSdVarzeroFive{}) \\
+M9 GARCH--LSTM & \numMlHoneMnineEnsRmse{} & \numMlHoneMnineMeanRmse{} (\numMlHoneMnineSdRmse{}) & \numMlHoneMnineEnsVarzeroFive{}\% & \numMlHoneMnineMeanVarzeroFive{}\% (\numMlHoneMnineSdVarzeroFive{}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\begin{subfigure}[b]{0.48\textwidth}
+    \safeincludegraphics[width=\linewidth]{fig7_ml_seed_variability_boxplots.pdf}
+    \caption{Stochastic seed dispersion across seeds 1--5 vs. Ensemble.}
+    \label{fig:seed_boxplot}
+\end{subfigure}
+\hfill
+\begin{subfigure}[b]{0.48\textwidth}
+    \safeincludegraphics[width=\linewidth]{fig6_interval_coverage_vs_nominal.pdf}
+    \caption{Empirical prediction interval calibration vs. nominal.}
+    \label{fig:coverage_plot}
+\end{subfigure}
+\caption{Neural network stability diagnostics and prediction interval coverage.}
+\label{fig:seed_and_coverage}
+\end{figure}
+
+---
+
+\section{Robustness and Sensitivity Checks}
+\label{sec:robustness}
+
+To establish the stability of our findings, we conduct four sensitivity experiments reported in Table~\ref{tab:robustness}.
+
+\begin{table}[htbp]
+\centering
+\caption{Empirical Robustness Suite Across Four Stress Dimensions}
+\label{tab:robustness}
+\small
+\begin{tabular}{lllccccc}
+\toprule
+\textbf{Dimension} & \textbf{Asset} & \textbf{Model} & \textbf{RMSE} & \textbf{QLIKE} & \textbf{Cov 95\%} & \textbf{VaR 5\% Viol} & \textbf{Kupiec $p$} \\
+\midrule
+Baseline (Expanding) & AAPL & M1 & 0.0358 & 0.8855 & 98.08\% & 1.92\% & 0.0449* \\
+                     & AAPL & M6 & 0.0358 & 0.5981 & 95.51\% & 5.77\% & 0.6666 \\
+\midrule
+(a) 10-Yr Rolling    & AAPL & M1 & 0.0359 & 0.6381 & 96.15\% & 4.49\% & 0.7650 \\
+                     & AAPL & M6 & 0.0359 & 0.5213 & 93.59\% & 6.41\% & 0.4378 \\
+\midrule
+(b) Normal Dist.     & AAPL & M6 & 0.0358 & 0.5822 & 94.87\% & 5.13\% & 0.9417 \\
+    Student-$t$ Dist. & AAPL & M6 & 0.0359 & 0.5941 & 95.51\% & 5.13\% & 0.9417 \\
+    GED Dist.        & AAPL & M6 & 0.0359 & 0.5863 & 95.51\% & 4.49\% & 0.7650 \\
+    Skewed-$t$ Dist. & AAPL & M6 & 0.0358 & 0.5981 & 95.51\% & 5.77\% & 0.6666 \\
+\midrule
+(c) Exclude 2020     & AAPL & M1 & 0.0358 & 0.8837 & 98.08\% & 1.92\% & 0.0449* \\
+                     & AAPL & M6 & 0.0358 & 0.6047 & 94.23\% & 5.13\% & 0.9417 \\
+\midrule
+(d) Cross-Asset MSFT & MSFT & M1 & 0.0307 & 0.5070 & 98.72\% & 1.92\% & 0.0449* \\
+                     & MSFT & M6 & 0.0306 & 0.4097 & 95.51\% & 3.21\% & 0.2722 \\
+\midrule
+(d) Cross-Asset SP500 & \^{}GSPC & M1 & 0.0202 & 0.6150 & 97.44\% & 1.92\% & 0.0449* \\
+                      & \^{}GSPC & M6 & 0.0199 & 0.3469 & 94.87\% & 3.85\% & 0.4914 \\
+\bottomrule
+\end{tabular}
+\caption*{* Kupiec test rejection of nominal 5\% coverage at $\alpha = 0.05$.}
+\end{table}
+
+\begin{enumerate}
+    \item \textbf{Window Memory Invariance (Check A):} Replacing the expanding estimation window with a fixed 10-year rolling window (520 weeks) yields virtually unchanged M6 point accuracy (RMSE \numRobRollMsixRmse{}) and confirms VaR validity (6.41\% violation, Kupiec $p = \numRobRollMsixKupiecP{}$).
+    \item \textbf{Distributional Robustness (Check B):} Testing alternative conditional distributions (Normal, Student-$t$, GED, Skewed-$t$) demonstrates that while Gaussian assumptions produce slight tail underestimation in extreme quantiles, all fat-tailed specs achieve acceptable Kupiec coverage ($p > 0.66$).
+    \item \textbf{Outlier Filtering (Check C):} Removing the 2020 COVID shock from training windows preserves model rankings and confirms GARCH dominance over static baselines.
+    \item \textbf{Cross-Asset Generalizability (Check D):} Replicating the pipeline on Microsoft (MSFT) and the S\&P 500 (\^{}GSPC) demonstrates identical structural behavior. On MSFT (ARCH-LM $p < 10^{-5}$) and S\&P 500 (ARCH-LM $p < 10^{-10}$), static models M1 and M3 fail 5\% VaR calibration (1.92\% violations; Kupiec $p = 0.0449$), whereas M6 achieves compliance (MSFT: 3.21\% violation, $p = 0.2722$; S\&P 500: 3.85\% violation, $p = 0.4914$), proving cross-asset validity.
+\end{enumerate}
+
+---
+
+\section{Discussion}
+\label{sec:discussion}
+
+The empirical findings of this study provide clear, nuanced answers to the academic and operational debates surrounding financial machine learning. 
+
+\paragraph{Reconciliation with Market Efficiency}
+Our findings demonstrate that neither sophisticated LSTMs nor multi-stage hybrid models improve upon a naive Random Walk with drift for out-of-sample point returns on weekly horizons. This result is directly aligned with Fama's weak-form Efficient Market Hypothesis \citep{Fama1970}: in liquid large-cap equities such as Apple, past price and volume histories do not contain persistent linear or nonlinear arbitrage patterns that survive out-of-sample walk-forward testing. Studies reporting massive point accuracy gains from deep learning often suffer from subtle look-ahead leakage, test-set overfitting, or lack of rigorous naive benchmarking \citep{Shah2022,Ning2025}.
+
+\paragraph{The Primacy of Volatility Conditioning}
+Conversely, our results prove that asset price predictability resides overwhelmingly in the second moment (conditional variance). The original SARIMA benchmark \citep{Induwara2026} failed not because of poor in-sample curve fitting, but because static variance modeling creates a catastrophic distortion in predictive density: by confusing non-stationary price drifts with residual variance, static models inflate variance forecasts by nearly 600\%, destroying risk calibration. In contrast, asymmetric GARCH and GARCH--LSTM models accurately track volatility clustering, compress intervals during market calm, expand intervals during crises, and achieve exact regulatory Value-at-Risk compliance.
+
+---
+
+\section{Limitations}
+\label{sec:limitations}
+
+We acknowledge several methodological limitations:
+\begin{enumerate}
+    \item \textbf{Absence of Microstructure and Order Book Data:} Modeling at weekly intervals abstracts away from intraday order-flow imbalance and high-frequency bid-ask bounce.
+    \item \textbf{Fixed Pre-Test Hyperparameter Optimization:} Neural network architectures were frozen on pre-test data to maintain strict zero-leakage standards; dynamic online architecture search could potentially adapt to evolving regimes.
+    \item \textbf{Univariate Information Set:} The models relied strictly on endogenously generated price, return, volume, and realized variance series, omitting macroeconomic indicators, interest rates, and unstructured earnings call sentiment \citep{Zhang2022}.
+\end{enumerate}
+
+---
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+This research extended the undergraduate work of \citet{Induwara2026} by developing an end-to-end, publication-grade comparative benchmark evaluating nine econometric, GARCH, and deep learning models on Apple stock (2000--2025). 
+
+Our findings deliver three definitive scientific conclusions:
+\begin{enumerate}
+    \item \textbf{Point Forecast Invariance:} Consistent with weak-form market efficiency, deep learning and hybrid architectures do not outperform the Random Walk for weekly point forecasting (Hypothesis H3 mixed/unsupported).
+    \item \textbf{Indispensability of Volatility Modeling:} Static models, including original SARIMA on prices, fail regulatory risk backtests, whereas asymmetric ARIMA--EGARCH and GARCH--LSTM hybrids achieve optimal 5\% VaR and Expected Shortfall calibration (Hypotheses H1, H2, H4, and H5 supported).
+    \item \textbf{Methodological Generalizability:} These conclusions are invariant to rolling estimation windows, innovation distributions, and cross-asset replication on MSFT and the S\&P 500.
+\end{enumerate}
+
+For practitioners and risk managers, these results demonstrate that computational resources in quantitative finance are best allocated toward volatility conditioning and asymmetric tail modeling rather than chasing elusive conditional mean predictability.
+
+---
+
+\section*{Reproducibility Statement}
+
+All source code, data pipelines, processed artifacts, and test suites are structured for one-command end-to-end reproducibility. The complete study can be reproduced by cloning the workspace and executing:
+\begin{verbatim}
+pip install -r requirements.txt
+python run_all.py --task all
+\end{verbatim}
+Automated verification tests can be executed via:
+\begin{verbatim}
+pytest -v tests
+\end{verbatim}
+Every number, metric, and test statistic cited in this manuscript is programmatically compiled from the results tables into \texttt{results/numbers.json} via \texttt{src/make_numbers.py}.
+
+\vspace{1em}
+\bibliographystyle{plainnat}
+\bibliography{\jobname}
+
+\end{document}

@@ -1,0 +1,39 @@
+Bukhari, A. H., Raja, M., Sulaiman, M., Islam, S., Shoaib, M., & Kumam, P. (2020). Fractional Neuro-Sequential ARFIMA-LSTM for Financial Market Forecasting. *IEEE Access, 8*, 71326-71338. https://doi.org/10.1109/access.2020.2985763
+
+Gerakoudi, K., Georgoulas, D., & Stavroulakis, P. J. (2025). A novel hybrid ARIMA-LSTM model for maritime shipping stock forecasting: comparative evidence against statistical and machine learning benchmarks. *Maritime Business Review*. https://doi.org/10.1108/mabr-04-2024-0035
+
+Gezici, A. H. B., & Sefer, E. (2024). Deep Transformer-Based Asset Price and Direction Prediction. *IEEE Access, 12*, 24164-24178. https://doi.org/10.1109/access.2024.3358452
+
+Gou, C., Zhao, R., & Guo, Y. (2023). Stock Price Prediction Based on Non-Stationary Transformers Model. *2023 9th International Conference on Computer and Communications (ICCC)*, 2227-2232. https://doi.org/10.1109/iccc59590.2023.10507459
+
+Induwara, U. G. N. (2026). Time Series Analysis and Forecasting of Apple Stock Prices Using the ARIMA Model.
+
+K, K., P, B., S, H., P., S., & E., R. (2025). Deep Learning Based Hybrid Transformer Model for Stock Price Prediction. *2025 International Conference on Multi-Agent Systems for Collaborative Intelligence (ICMSCI)*, 1603-1608. https://doi.org/10.1109/icmsci62561.2025.10894439
+
+Kabir, M. R., Bhadra, D., Ridoy, M., & Milanova, M. (2025). LSTM–Transformer-Based Robust Hybrid Deep Learning Model for Financial Time Series Forecasting. *Sci*. https://doi.org/10.3390/sci7010007
+
+Kalange, D. N. (2025). Prediction of Stock Prices Using LSTM-ARIMA Hybrid Deep Learning Model. *Asian Journal of Probability and Statistics*. https://doi.org/10.9734/ajpas/2025/v27i8791
+
+Liu, G. (2026). DBC-LSTM-ARIMA as a Dynamic Bi-Directional Coupling and Jointly-Optimized Hybrid Approach for Stock Price Prediction. *IEEE Access, 14*, 25724-25746. https://doi.org/10.1109/access.2026.3662742
+
+Mehtarizadeh, H., Mansouri, N., Zade, B. M. H., & Hosseini, M. M. (2025). Stock price prediction with SCA-LSTM network and Statistical model ARIMA-GARCH. *The Journal of Supercomputing, 81*. https://doi.org/10.1007/s11227-024-06775-6
+
+Mozaffari, L., & Zhang, J. (2024). Predictive Modeling of Stock Prices Using Transformer Model. *Proceedings of the 2024 9th International Conference on Machine Learning Technologies*. https://doi.org/10.1145/3674029.3674037
+
+Muhammad, T., Aftab, A. B., Ibrahim, M., Ahsan, M. M., Muhu, M. M., Khan, S., & Alam, M. S. (2022). Transformer-Based Deep Learning Model for Stock Price Prediction: A Case Study on Bangladesh Stock Market. *ArXiv, abs/2208.08300*. https://doi.org/10.1142/s146902682350013x
+
+Nensi, A. I. E., Maida, M. A., Notodiputro, K. A., Angraini, Y., & Mualifah, L. N. A. (2025). Performance Analysis of ARIMA, LSTM, and Hybrid ARIMA-LSTM in Forecasting the Composite Stock Price Index. *CAUCHY: Jurnal Matematika Murni dan Aplikasi*. https://doi.org/10.18860/cauchy.v10i2.33379
+
+Ning, J.-Y. (2025). Stock Price Forecasting Using Deep Learning: A Comparative Study of CNN, LSTM, and Transformer Models with Feature Engineering Insights. *Finance & Economics*. https://doi.org/10.61173/j8z47028
+
+Reddy, G. P. K., & Mishra, N. (2026). Hybrid ARIMA-LSTM for Intraday Stock Forecasting: Frequency-Dependent Behavior. *2026 International Conference on Connected Intelligence for Industrial Applications (CI2A)*, 1-6. https://doi.org/10.1109/ci2a69097.2026.11576843
+
+Shah, J., Vaidya, D., & Shah, M. (2022). A comprehensive review on multiple hybrid deep learning approaches for stock prediction. *Intell. Syst. Appl., 16*, 200111. https://doi.org/10.1016/j.iswa.2022.200111
+
+Wang, C.-J., Chen, Y., Zhang, S.-Q., & Zhang, Q.-H. (2022). Stock market index prediction using deep Transformer model. *Expert Syst. Appl., 208*, 118128. https://doi.org/10.1016/j.eswa.2022.118128
+
+Zaheer, S., Anjum, N., Hussain, S., Algarni, A. D., Iqbal, J., Bourouis, S., & Ullah, S. S. (2023). A Multi Parameter Forecasting for Stock Time Series Data Using LSTM and Deep Learning Model. *Mathematics*. https://doi.org/10.3390/math11030590
+
+Zhang, J.-T., Liu, H., Bai, W., & Li, X.-J. (2023). A hybrid approach of wavelet transform, ARIMA and LSTM model for the share price index futures forecasting. *The North American Journal of Economics and Finance*. https://doi.org/10.1016/j.najef.2023.102022
+
+Zhang, Q., Qin, C., Zhang, Y.-F., Bao, F.-X., Zhang, C.-M., & Liu, P.-D. (2022). Transformer-based attention network for stock movement prediction. *Expert Syst. Appl., 202*, 117239. https://doi.org/10.1016/j.eswa.2022.117239

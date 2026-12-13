@@ -1,0 +1,57 @@
+{
+  "project": "Volatility-Aware and Risk-Focused Forecasting of Apple Stock: ARIMA\u2013GARCH vs ML/Hybrid Models",
+  "ticker": "AAPL",
+  "sample_period": {
+    "start_date": "2000-01-03",
+    "end_date": "2025-12-12"
+  },
+  "raw_checksum_sha256": "2dda11237ad9de3ce304ba2c7a0152fdee16245fbdeb8274b5a19133180985cb",
+  "daily_dataset": {
+    "observations": 6527,
+    "start": "2000-01-03",
+    "end": "2025-12-12",
+    "mean_log_return": 0.0008893407882483181,
+    "std_log_return": 0.025099681554701478,
+    "annualized_volatility": 0.39844509228393094,
+    "skewness": -3.925589278086572,
+    "kurtosis": 114.52216735007546,
+    "validation": {
+      "total_daily_rows": 6527,
+      "start_date": "2000-01-03",
+      "end_date": "2025-12-12",
+      "duplicate_dates_found": 0,
+      "missing_close_values": 0,
+      "extreme_moves_count": 1,
+      "extreme_moves_details": [
+        {
+          "date": "2000-09-29",
+          "prev_close": 0.8000823855400085,
+          "close": 0.385086178779602,
+          "daily_log_return": -0.7312475540655557,
+          "pct_change": -0.5186918425660734
+        }
+      ]
+    }
+  },
+  "weekly_dataset": {
+    "observations": 1354,
+    "start_friday": "2000-01-07",
+    "end_friday": "2025-12-12",
+    "mean_weekly_log_return": 0.004376659943862045,
+    "std_weekly_log_return": 0.052311620997679456,
+    "annualized_volatility": 0.3772244636195439,
+    "mean_realized_var": 0.0030397876899258343,
+    "mean_realized_vol_annualized": 0.31521623335098187,
+    "skewness": -2.1467808965128197,
+    "kurtosis": 26.543574528893036,
+    "validation": {
+      "total_weekly_rows": 1354,
+      "start_friday": "2000-01-07",
+      "end_friday": "2025-12-12",
+      "duplicate_weeks": 0,
+      "missing_weekly_closes": 0,
+      "mean_trading_days_per_week": 4.820531757754801,
+      "weeks_with_4_or_fewer_trading_days": 238
+    }
+  }
+}

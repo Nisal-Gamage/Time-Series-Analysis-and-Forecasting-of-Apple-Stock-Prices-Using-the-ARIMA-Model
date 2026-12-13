@@ -1,0 +1,42 @@
+[2026-11-05 15:34:43,158] [INFO] master_runner: ======================================================================
+[2026-11-05 15:34:43,160] [INFO] master_runner: EXECUTING TASK 1/8: Project Scaffold + Data Pipeline + Windows + Tests
+[2026-11-05 15:34:43,160] [INFO] master_runner: ======================================================================
+[2026-11-05 15:34:43,178] [INFO] master_runner: Loaded configuration for project: 'Volatility-Aware and Risk-Focused Forecasting of Apple Stock: ARIMA–GARCH vs ML/Hybrid Models'
+[2026-11-05 15:34:43,181] [INFO] master_runner: Ticker: AAPL | Sample: 2000-01-03 to 2025-12-12
+[2026-11-05 15:34:43,181] [INFO] master_runner: Step 1: Running Data Acquisition and Processing Pipeline...
+[2026-11-05 15:34:44,509] [INFO] master_runner: Step 2: Initializing Expanding-Window Rolling-Origin Generator...
+[2026-11-05 15:34:44,878] [INFO] master_runner:   - Total Observations: 1354 weeks
+[2026-11-05 15:34:44,878] [INFO] master_runner:   - Initial Training Size: 520 weeks (2000-01-07 to 2009-12-18)
+[2026-11-05 15:34:44,878] [INFO] master_runner:   - Total Rolling Windows: 834 origins
+[2026-11-05 15:34:44,878] [INFO] master_runner:   - Total Re-fit Cycles: 209 (every 4 weeks)
+[2026-11-05 15:34:44,878] [INFO] master_runner:   - Final Test Windows: 156 weeks (starts 2022-12-12)
+[2026-11-05 15:34:44,879] [INFO] master_runner: Step 3: Rendering Publication Data Overview Figure...
+[2026-11-05 15:34:48,036] [INFO] master_runner: Publication overview figure saved to results/figures/data_overview.png (PNG + PDF vector)
+[2026-11-05 15:34:48,037] [INFO] master_runner: Step 4: Executing Automated Pytest Verification Suite...
+[2026-11-05 15:34:49,540] [INFO] master_runner: ======================================================================
+[2026-11-05 15:34:49,540] [INFO] master_runner: TASK 1/8 COMPLETED SUCCESSFULLY WITH ZERO ERRORS.
+[2026-11-05 15:34:49,541] [INFO] master_runner: ======================================================================
+[2026-11-05 22:31:24,164] [INFO] master_runner: ======================================================================
+[2026-11-05 22:31:24,165] [INFO] master_runner: EXECUTING TASK 3/8: Track A GARCH Model Selection
+[2026-11-05 22:31:24,165] [INFO] master_runner: ======================================================================
+[2026-11-05 22:31:43,176] [INFO] master_runner: Task 3 GARCH model selection successfully completed.
+[2026-11-05 22:31:43,177] [INFO] master_runner: ======================================================================
+[2026-11-05 22:31:43,177] [INFO] master_runner: TASK 3/8 COMPLETED SUCCESSFULLY WITH ZERO ERRORS.
+[2026-11-05 22:31:43,177] [INFO] master_runner: ======================================================================
+[2026-11-06 07:47:20,400] [INFO] master_runner: ======================================================================
+[2026-11-06 07:47:20,401] [INFO] master_runner: EXECUTING TASK 6/8: Master Evaluation Suite & Statistical Inference
+[2026-11-06 07:47:20,401] [INFO] master_runner: ======================================================================
+[2026-11-06 07:47:26,402] [INFO] master_runner: Task 6 Evaluation suite successfully completed.
+[2026-11-06 07:47:26,402] [INFO] master_runner: ======================================================================
+[2026-11-06 07:47:26,402] [INFO] master_runner: TASK 6/8 COMPLETED SUCCESSFULLY WITH ZERO ERRORS.
+[2026-11-06 07:47:26,402] [INFO] master_runner: ======================================================================
+[2026-11-06 09:25:57,253] [INFO] master_runner: ======================================================================
+[2026-11-06 09:25:57,253] [INFO] master_runner: EXECUTING TASK 8/8: Manuscript Numbers, Reproducibility & Master Audit
+[2026-11-06 09:25:57,253] [INFO] master_runner: ======================================================================
+[2026-11-06 09:25:57,253] [INFO] master_runner: Step 1: Programmatically compiling all numbers from results/ into results/numbers.json...
+[2026-11-06 09:25:57,415] [INFO] master_runner: Compiled 862 numbers into results\numbers.json and paper/numbers_macros.tex.
+[2026-11-06 09:25:57,416] [INFO] master_runner: Step 2: Executing Comprehensive Study Auditor across all verification dimensions...
+[2026-11-06 09:25:57,926] [INFO] master_runner: Master Audit PASSED with 0 discrepancies. Report written to AUDIT.md.
+[2026-11-06 09:25:57,926] [INFO] master_runner: ======================================================================
+[2026-11-06 09:25:57,926] [INFO] master_runner: TASK 8/8 COMPLETED SUCCESSFULLY WITH ZERO ERRORS.
+[2026-11-06 09:25:57,926] [INFO] master_runner: ======================================================================
